@@ -27,10 +27,10 @@
  },
  {
   "date": "2026-12-07",
-  "slug": "pen-cap-hole-v3",
+  "slug": "pen-cap-hole-v4",
   "topic": "Why pen caps have a hole: ISO 11540 airflow requirement in case a cap is inhaled",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-v3.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-v3-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-v4.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-v4-cover.jpg",
   "sources": [
    "https://www.mentalfloss.com/science/health/surprising-reason-why-pen-caps-have-tiny-holes-top",
    "https://maketecheasier.com/bic-cristal-cap-hole-iso-11540/",
@@ -49,14 +49,15 @@
    "shareability": 5,
    "accuracy": 5,
    "total": 29
-  }
+  },
+  "note": "v4: bigger visuals, depth, motion, faster CTA (daily review 2026-12-07)"
  },
  {
   "date": "2026-12-07",
-  "slug": "knuckle-cracking-v3",
+  "slug": "knuckle-cracking-v4",
   "topic": "What the knuckle-cracking pop really is, and whether it causes arthritis",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-v3.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-v3-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-v4.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-v4-cover.jpg",
   "sources": [
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
    "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
@@ -76,14 +77,15 @@
    "shareability": 5,
    "accuracy": 5,
    "total": 28
-  }
+  },
+  "note": "v4: bigger visuals, depth, motion, faster CTA (daily review 2026-12-07)"
  },
  {
   "date": "2026-12-07",
-  "slug": "lightning-distance-v3",
+  "slug": "lightning-distance-v4",
   "topic": "Flash-to-bang: count seconds between lightning and thunder to estimate distance; if you hear thunder you can be struck",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-v3.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-v3-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-v4.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-v4-cover.jpg",
   "sources": [
    "https://www.noaa.gov/jetstream/lightning-safety",
    "https://www.noaa.gov/jetstream/learning-lesson-determining-distance-to-thunderstorm",
@@ -103,7 +105,8 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 27
-  }
+  },
+  "note": "v4: bigger visuals, depth, motion, faster CTA (daily review 2026-12-07)"
  },
  {
   "date": "2026-12-07",
