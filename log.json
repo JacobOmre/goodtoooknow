@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-07",
+  "slug": "grease-fire-water",
+  "topic": "Why you must never put water on a grease fire (steam expansion) and what to do instead",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/grease-fire-water.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/grease-fire-water-cover.jpg",
+  "sources": [
+   "https://cambridgema.gov/en/cfd/News/2023/05/cookingfiresafety",
+   "https://www.kidde.com/safety-hub/seasonal-safety/cooking-safety",
+   "https://www.cws.com/en/fire-safety/news/extinguish-grease-fire"
+  ],
+  "category": "safety",
+  "experiment": null,
+  "review": null
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "plane-windows",
+  "topic": "Why airplane windows are round (de Havilland Comet, metal fatigue)",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-cover.jpg",
+  "sources": [
+   "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+   "https://aerossurance.com/safety-management/comet-misconceptions/",
+   "https://www.thisdayinaviation.com/tag/flight-781/"
+  ],
+  "category": "design-history",
+  "experiment": null,
+  "review": null
+ }
+]
