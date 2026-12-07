@@ -1,8 +1,24 @@
 {
- "running": {"id": "hook-style", "started": null,
-             "A": "Bold claim: 'X is Y because Z'",
-             "B": "Direct challenge: 'You've been doing X wrong' / 'Stop doing X'",
-             "metric": "views, tiebreak shares/reach"},
- "backlog": ["loop", "length", "voice", "cta", "handle", "speed", "music", "cover", "caption-text", "category", "post-times", "hook-visual"],
+ "running": {
+  "id": "hook-style",
+  "started": "2026-12-07",
+  "A": "Bold claim: 'X is Y because Z'",
+  "B": "Direct challenge: 'You've been doing X wrong' / 'Stop doing X'",
+  "metric": "views, tiebreak shares/reach"
+ },
+ "backlog": [
+  "loop",
+  "length",
+  "voice",
+  "cta",
+  "handle",
+  "speed",
+  "music",
+  "cover",
+  "caption-text",
+  "category",
+  "post-times",
+  "hook-visual"
+ ],
  "finished": []
 }

@@ -28,5 +28,112 @@
   "category": "design-history",
   "experiment": null,
   "review": null
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "knuckle-cracking",
+  "topic": "What the knuckle-cracking pop really is, and whether it causes arthritis",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-cover.jpg",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+   "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+   "https://www.scientificamerican.com/article/crack-research/",
+   "https://www.popsci.com/knuckle-cracking-health-myths/"
+  ],
+  "category": "body",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "B"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 4,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 28
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "earthquake-doorway-myth",
+  "topic": "Why standing in a doorway during an earthquake is outdated advice; Drop, Cover, Hold On",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-cover.jpg",
+  "sources": [
+   "https://www.shakeout.org/dropcoverholdon",
+   "https://ready.alaska.gov/Documents/Earthquake Safety Handout_4 pages.pdf",
+   "https://www.clackamas.us/shakeout/during",
+   "https://dacc.nmsu.edu/about/shake-out/media/ShakeOut_Recommended_Earthquake_Safety_Actions-EN.pdf"
+  ],
+  "category": "safety",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "B"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 4,
+   "pacing": 4,
+   "visual_clarity": 4,
+   "shareability": 4,
+   "accuracy": 5,
+   "total": 26
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "lightning-distance",
+  "topic": "Flash-to-bang: count seconds between lightning and thunder to estimate distance; if you hear thunder you can be struck",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-cover.jpg",
+  "sources": [
+   "https://www.noaa.gov/jetstream/lightning-safety",
+   "https://www.noaa.gov/jetstream/learning-lesson-determining-distance-to-thunderstorm",
+   "https://www.weather.gov/safety/lightning-science-thunder",
+   "https://www.weather.gov/wrn/lightning-sm"
+  ],
+  "category": "everyday-science",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 4,
+   "payoff": 5,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 4,
+   "accuracy": 5,
+   "total": 27
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "pen-cap-hole",
+  "topic": "Why pen caps have a hole: ISO 11540 airflow requirement in case a cap is inhaled",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-cover.jpg",
+  "sources": [
+   "https://www.mentalfloss.com/science/health/surprising-reason-why-pen-caps-have-tiny-holes-top",
+   "https://maketecheasier.com/bic-cristal-cap-hole-iso-11540/",
+   "https://www.yahoo.com/lifestyle/fact-check-posts-claim-ballpoint-180000251.html"
+  ],
+  "category": "design-history",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 5,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 29
+  }
  }
 ]
