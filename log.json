@@ -162,5 +162,23 @@
    "total": 28
   },
   "note": "v4: bigger visuals, depth, motion, faster CTA (daily review 2026-12-07)"
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "use-by-vs-best-before",
+  "format": "carousel",
+  "category": "everyday-science",
+  "topic": "Use by vs best before dates",
+  "slides": 8,
+  "media": "media/2026-12-07/carousels/use-by-vs-best-before/"
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "choking-adult-first-aid",
+  "format": "carousel",
+  "category": "safety",
+  "topic": "What to do if someone is choking",
+  "slides": 8,
+  "media": "media/2026-12-07/carousels/choking-adult-first-aid/"
  }
 ]
