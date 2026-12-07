@@ -1,0 +1,80 @@
+{
+ "slug": "choking-adult-first-aid",
+ "category": "safety",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "SAVE THIS. IT COULD SAVE A LIFE",
+   "title": [
+    "SOMEONE IS",
+    "CHOKING"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "red",
+   "size": 124,
+   "art_y": 790,
+   "art_size": 470,
+   "sub": "What to do, step by step *(adults and children over 1)*"
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "green",
+   "title": "Can they cough? *Let them*",
+   "body": "If they can speak, cry or cough, encourage them to keep coughing. Don't put your fingers in their mouth."
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "amber",
+   "title": "Can't cough or breathe? *5 back blows*",
+   "body": "Bend them forwards. Give up to 5 firm blows between the shoulder blades with the heel of your hand."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "amber",
+   "title": "Still stuck? *5 abdominal thrusts*",
+   "body": "Stand behind them, fist just above the belly button, other hand on top. Pull sharply *inwards and upwards*."
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "red",
+   "title": "Still choking? *Call for an ambulance*",
+   "body": "999 in the UK, 112 in the EU, 911 in the US. Keep repeating 5 back blows and 5 thrusts until help arrives."
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "red",
+   "title": "If they collapse",
+   "body": "Lower them gently to the ground. If they're not breathing, start *CPR*."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "red",
+   "title": "*Not for babies or pregnancy*",
+   "body": "No abdominal thrusts for babies under 1 or pregnant women. They need a different technique."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS.* It takes 30 seconds to learn.",
+   "body": "Send it to someone you eat with.",
+   "follow": "Not a substitute for a first aid course"
+  }
+ ],
+ "sources": [
+  "British Red Cross: Choking",
+  "NHS 111 Wales: Choking",
+  "North East Ambulance Service NHS: Choking"
+ ],
+ "post": {
+  "instagram": "Someone is choking: what do you do? If they can cough, let them. If they can't cough, speak or breathe: up to 5 back blows, then up to 5 abdominal thrusts, then call an ambulance and keep repeating until help arrives. No abdominal thrusts for babies under 1 or pregnant women.\n\nSave this. It takes 30 seconds to learn, and a first aid course is even better. Send it to someone you eat with.\n\nSources: British Red Cross; NHS 111 Wales; North East Ambulance Service NHS.\n\n#goodtoknow #firstaid #choking #safetytips #lifesaving #didyouknow",
+  "tiktok": "What to do if someone is choking (adults and children over 1): let them cough, then 5 back blows, 5 abdominal thrusts, call an ambulance, repeat. Save this.\n\nSources: British Red Cross; NHS.\n\n#goodtoknow #firstaid #choking #safetytips #learnontiktok",
+  "tiktok_title": "What to do if someone is choking"
+ }
+}

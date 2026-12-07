@@ -1,0 +1,80 @@
+{
+ "slug": "use-by-vs-best-before",
+ "category": "everyday-science",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "THEY ARE NOT THE SAME",
+   "title": [
+    "USE BY",
+    "VS",
+    "BEST BEFORE"
+   ],
+   "hot_lines": [
+    2
+   ],
+   "color": "green",
+   "size": 118,
+   "art_y": 860,
+   "art_size": 470,
+   "sub": "One is about *safety*. One is about *taste*.",
+   "sub_y": 1160
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "red",
+   "title": "*Use by* = safety",
+   "body": "After this date, don't eat it, even if it looks and smells fine. You can't smell the bacteria that make you ill."
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "red",
+   "title": "It's on food that *spoils fast*",
+   "body": "Think meat products and ready-to-eat salads."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "green",
+   "title": "*Best before* = quality",
+   "body": "After this date, food is usually still safe. It just might not be at its best."
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "green",
+   "title": "Past best before? *Check it*",
+   "body": "Use your eyes, nose and tongue: mould on bread, stale biscuits or crisps."
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "blue",
+   "title": "Freeze it *before* the use-by",
+   "body": "Bacteria can't grow in the freezer (-18°C). Once defrosted, eat it within *24 hours*."
+  },
+  {
+   "kind": "point",
+   "n": 6,
+   "color": "amber",
+   "title": "Cooked it in time? *48 hours*",
+   "body": "Cook before the use-by, cool it, keep it in the fridge and eat it within 48 hours. Or freeze it."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* for your next fridge clear-out",
+   "body": "Send it to the housemate who bins *everything*."
+  }
+ ],
+ "sources": [
+  "GOV.UK / Food Standards Agency: Best before and use-by dates",
+  "Food Standards Scotland: Date labelling"
+ ],
+ "post": {
+  "instagram": "Use by vs best before: they are not the same thing. Use by is about safety: after that date, don't eat, cook or freeze it. Best before is about quality: the food is usually still safe, it just may not be at its best. Swipe for how to stop binning good food without taking risks.\n\nSave this for your next fridge clear-out, and send it to the housemate who bins everything.\n\nSources: UK Food Standards Agency / GOV.UK; Food Standards Scotland.\n\n#goodtoknow #foodsafety #foodwaste #kitchentips #lifehacks #didyouknow",
+  "tiktok": "Use by vs best before: what's the difference? Use by is about safety, best before is about quality. Swipe and save this for your next fridge clear-out.\n\nSources: UK Food Standards Agency; Food Standards Scotland.\n\n#goodtoknow #foodsafety #foodwaste #kitchentips #learnontiktok",
+  "tiktok_title": "Use by vs best before"
+ }
+}
