@@ -1,10 +1,62 @@
 [
  {
   "date": "2026-12-07",
-  "slug": "knuckle-cracking-v2",
+  "slug": "grease-fire-water-v2",
+  "topic": "Why you must never put water on a grease fire (steam expansion) and what to do instead",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/grease-fire-water-v2.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/grease-fire-water-v2-cover.jpg",
+  "sources": [
+   "https://cambridgema.gov/en/cfd/News/2023/05/cookingfiresafety",
+   "https://www.kidde.com/safety-hub/seasonal-safety/cooking-safety",
+   "https://www.cws.com/en/fire-safety/news/extinguish-grease-fire"
+  ],
+  "category": "safety",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 5,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 29
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "pen-cap-hole-v3",
+  "topic": "Why pen caps have a hole: ISO 11540 airflow requirement in case a cap is inhaled",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-v3.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-v3-cover.jpg",
+  "sources": [
+   "https://www.mentalfloss.com/science/health/surprising-reason-why-pen-caps-have-tiny-holes-top",
+   "https://maketecheasier.com/bic-cristal-cap-hole-iso-11540/",
+   "https://www.yahoo.com/lifestyle/fact-check-posts-claim-ballpoint-180000251.html"
+  ],
+  "category": "design-history",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 5,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 29
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "knuckle-cracking-v3",
   "topic": "What the knuckle-cracking pop really is, and whether it causes arthritis",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-v2.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-v2-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-v3.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/knuckle-cracking-v3-cover.jpg",
   "sources": [
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
    "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
@@ -28,37 +80,10 @@
  },
  {
   "date": "2026-12-07",
-  "slug": "earthquake-doorway-myth-v2",
-  "topic": "Why standing in a doorway during an earthquake is outdated advice; Drop, Cover, Hold On",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-v2.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-v2-cover.jpg",
-  "sources": [
-   "https://www.shakeout.org/dropcoverholdon",
-   "https://ready.alaska.gov/Documents/Earthquake Safety Handout_4 pages.pdf",
-   "https://www.clackamas.us/shakeout/during",
-   "https://dacc.nmsu.edu/about/shake-out/media/ShakeOut_Recommended_Earthquake_Safety_Actions-EN.pdf"
-  ],
-  "category": "safety",
-  "experiment": {
-   "id": "hook-style",
-   "arm": "B"
-  },
-  "review": {
-   "hook": 5,
-   "payoff": 4,
-   "pacing": 4,
-   "visual_clarity": 4,
-   "shareability": 4,
-   "accuracy": 5,
-   "total": 26
-  }
- },
- {
-  "date": "2026-12-07",
-  "slug": "lightning-distance-v2",
+  "slug": "lightning-distance-v3",
   "topic": "Flash-to-bang: count seconds between lightning and thunder to estimate distance; if you hear thunder you can be struck",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-v2.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-v2-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-v3.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/lightning-distance-v3-cover.jpg",
   "sources": [
    "https://www.noaa.gov/jetstream/lightning-safety",
    "https://www.noaa.gov/jetstream/learning-lesson-determining-distance-to-thunderstorm",
@@ -82,36 +107,37 @@
  },
  {
   "date": "2026-12-07",
-  "slug": "pen-cap-hole-v2",
-  "topic": "Why pen caps have a hole: ISO 11540 airflow requirement in case a cap is inhaled",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-v2.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/pen-cap-hole-v2-cover.jpg",
+  "slug": "earthquake-doorway-myth-v3",
+  "topic": "Why standing in a doorway during an earthquake is outdated advice; Drop, Cover, Hold On",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-v3.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-v3-cover.jpg",
   "sources": [
-   "https://www.mentalfloss.com/science/health/surprising-reason-why-pen-caps-have-tiny-holes-top",
-   "https://maketecheasier.com/bic-cristal-cap-hole-iso-11540/",
-   "https://www.yahoo.com/lifestyle/fact-check-posts-claim-ballpoint-180000251.html"
+   "https://www.shakeout.org/dropcoverholdon",
+   "https://ready.alaska.gov/Documents/Earthquake Safety Handout_4 pages.pdf",
+   "https://www.clackamas.us/shakeout/during",
+   "https://dacc.nmsu.edu/about/shake-out/media/ShakeOut_Recommended_Earthquake_Safety_Actions-EN.pdf"
   ],
-  "category": "design-history",
+  "category": "safety",
   "experiment": {
    "id": "hook-style",
-   "arm": "A"
+   "arm": "B"
   },
   "review": {
    "hook": 5,
-   "payoff": 5,
-   "pacing": 5,
+   "payoff": 4,
+   "pacing": 4,
    "visual_clarity": 4,
-   "shareability": 5,
+   "shareability": 4,
    "accuracy": 5,
-   "total": 29
+   "total": 26
   }
  },
  {
   "date": "2026-12-07",
-  "slug": "plane-windows-v2",
+  "slug": "plane-windows-v3",
   "topic": "Why airplane windows are round (de Havilland Comet, metal fatigue)",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-v2.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-v2-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-v3.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-v3-cover.jpg",
   "sources": [
    "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
    "https://aerossurance.com/safety-management/comet-misconceptions/",
@@ -130,32 +156,6 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 28
-  }
- },
- {
-  "date": "2026-12-07",
-  "slug": "grease-fire-water-v2",
-  "topic": "Why you must never put water on a grease fire (steam expansion) and what to do instead",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/grease-fire-water-v2.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/grease-fire-water-v2-cover.jpg",
-  "sources": [
-   "https://cambridgema.gov/en/cfd/News/2023/05/cookingfiresafety",
-   "https://www.kidde.com/safety-hub/seasonal-safety/cooking-safety",
-   "https://www.cws.com/en/fire-safety/news/extinguish-grease-fire"
-  ],
-  "category": "safety",
-  "experiment": {
-   "id": "hook-style",
-   "arm": "A"
-  },
-  "review": {
-   "hook": 5,
-   "payoff": 5,
-   "pacing": 5,
-   "visual_clarity": 4,
-   "shareability": 5,
-   "accuracy": 5,
-   "total": 29
   }
  }
 ]
