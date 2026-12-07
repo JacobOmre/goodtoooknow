@@ -110,10 +110,10 @@
  },
  {
   "date": "2026-12-07",
-  "slug": "earthquake-doorway-myth-v3",
+  "slug": "earthquake-doorway-myth-v4",
   "topic": "Why standing in a doorway during an earthquake is outdated advice; Drop, Cover, Hold On",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-v3.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-v3-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-v4.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/earthquake-doorway-myth-v4-cover.jpg",
   "sources": [
    "https://www.shakeout.org/dropcoverholdon",
    "https://ready.alaska.gov/Documents/Earthquake Safety Handout_4 pages.pdf",
@@ -133,14 +133,15 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 26
-  }
+  },
+  "note": "v4: bigger visuals, depth, motion, faster CTA (daily review 2026-12-07)"
  },
  {
   "date": "2026-12-07",
-  "slug": "plane-windows-v3",
+  "slug": "plane-windows-v4",
   "topic": "Why airplane windows are round (de Havilland Comet, metal fatigue)",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-v3.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-v3-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-v4.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-07/plane-windows-v4-cover.jpg",
   "sources": [
    "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
    "https://aerossurance.com/safety-management/comet-misconceptions/",
@@ -159,6 +160,7 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 28
-  }
+  },
+  "note": "v4: bigger visuals, depth, motion, faster CTA (daily review 2026-12-07)"
  }
 ]
