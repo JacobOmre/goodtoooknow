@@ -13,6 +13,14 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - Captions at y≈1390 (not 1450) so they clear TikTok's bottom UI. (2026-12-07)
 - Voice: ElevenLabs Alice, eleven_v4. (user, 2026-12-07)
 
+## Craft rules (from daily reviews)
+- Main object ≥ 55% of frame width, fill y 380–1300; no large empty areas. (daily review 2026-12-07)
+- Illustrations with depth: gradient fills, soft shadow, highlights, 2–3 tones per object. (2026-12-07)
+- Badges/icons never overlap text; check every frame on the contact sheet. (2026-12-07)
+- Continuous motion on every line; nothing static > 1.5 s. (2026-12-07)
+- Length 24–30 s for now (cold-start completion rate). (2026-12-07)
+- CTA frame complete within 0.4 s; last line loops back to the hook. (2026-12-07)
+
 ## Lessons from data
 (none yet)
 
