@@ -7,3 +7,7 @@
 - lightning-distance-v4 (everyday-science, A, 35.6 s): IG + TT posted; no metrics yet.
 - earthquake-doorway-myth-v4 (safety, B, 34.1 s): scheduled 2026-12-08 13:00.
 - plane-windows-v4 (design-history, A, 38.6 s): scheduled 2026-12-08 16:00.
+
+## 2026-12-08 new reels
+- moon-drifting-away (space-nature, A, 29.9 s, self-review 28): 19:00 IG + TT.
+- nosebleed-head-back (body, B, 27.7 s, self-review 29): 21:00 IG + TT.
