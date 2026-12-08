@@ -1,1 +1,3 @@
 - 2026-12-08: launch – 4 posts scheduled on TikTok (touched-out-bath-time Reel 12:30, drop-off-photo carousel 15:30, bedtime-repair Reel 19:00, were-good-group-chat carousel 21:30).
+- 2026-12-08: Instagram got the same four posts in the same slots (both platforms per slot).
+- 2026-12-08: mental-load-one-thing Reel – published now (~09:40) on Instagram + TikTok, outside the fixed slots; school-age + toddler, two-parent, mental load.
