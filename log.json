@@ -205,13 +205,13 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 28,
-   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33\u201339 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object \u2265 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
+   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33–39 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object ≥ 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
   }
  },
  {
   "date": "2026-12-08",
   "slug": "nosebleed-head-back",
-  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10\u201315 min",
+  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10–15 min",
   "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back.mp4",
   "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back-cover.jpg",
   "sources": [
@@ -232,7 +232,16 @@
    "shareability": 5,
    "accuracy": 5,
    "total": 29,
-   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600\u20131340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10\u201315 min, help sign for 15+)."
+   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600–1340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10–15 min, help sign for 15+)."
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "carbon-monoxide-signs",
+  "format": "carousel",
+  "category": "safety",
+  "topic": "Carbon monoxide: no colour/smell, flu-like symptoms, better-outside clue, CO alarms, servicing, never indoors, what to do",
+  "slides": 9,
+  "media": "media/2026-12-08/carousels/carbon-monoxide-signs/"
  }
 ]

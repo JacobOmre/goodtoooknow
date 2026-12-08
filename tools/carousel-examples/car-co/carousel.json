@@ -1,0 +1,91 @@
+{
+ "slug": "carbon-monoxide-signs",
+ "category": "safety",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "YOU CAN'T SEE OR SMELL IT",
+   "title": [
+    "CARBON",
+    "MONOXIDE"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "red",
+   "size": 124,
+   "art_y": 850,
+   "art_size": 600,
+   "sub": "Signs, clues and *what to do*",
+   "sub_y": 1195
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "red",
+   "title": "No colour. *No smell.*",
+   "body": "You can't tell it's there. It comes from anything that burns fuel: boilers, cookers, fires, heaters, engines."
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "amber",
+   "title": "It can feel like *the flu*",
+   "body": "Headache, dizziness, feeling sick, weakness, tiredness, confusion. The symptoms can come and go."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "amber",
+   "title": "Better *outside*?",
+   "body": "Feel better outside, worse back home? Others in the house, even pets, ill too? Suspect CO."
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "green",
+   "title": "Get a *CO alarm*",
+   "body": "One in every room with a gas, oil, coal or wood appliance, and near where people sleep."
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "green",
+   "title": "Get appliances *serviced*",
+   "body": "Have boilers, heaters, cookers and chimneys checked regularly by a qualified engineer."
+  },
+  {
+   "kind": "point",
+   "n": 6,
+   "color": "red",
+   "title": "*Never* use these indoors",
+   "body": "No barbecue or camping stove in a home or tent. Never leave a car engine running in a garage."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "red",
+   "title": "Suspect CO? *Get out*",
+   "body": "Turn off the appliance if you can, open windows and go outside. Get medical advice before you go back in."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* before winter.",
+   "body": "Send it to someone with a *gas boiler* or *wood burner*.",
+   "follow": "Emergency? Call your local emergency number"
+  }
+ ],
+ "sources": [
+  "NHS: Carbon monoxide poisoning (nhs.uk)",
+  "NHS 111 Wales: Carbon monoxide poisoning",
+  "nidirect (NI Government): Carbon monoxide poisoning",
+  "CDC: Carbon monoxide poisoning basics",
+  "UK Health and Safety Executive: Carbon monoxide",
+  "Public Health Wales: CO poisoning symptoms"
+ ],
+ "post": {
+  "instagram": "Carbon monoxide poisoning: the signs and what to do. CO has no colour and no smell, and its symptoms (headache, dizziness, feeling sick, tiredness, confusion) can feel like the flu. A big clue: you feel better when you leave the house, and others in the home, even pets, feel ill too.\n\nIf you suspect it: turn off the appliance if you can, open windows and doors, go outside and get medical advice. Fit a CO alarm in every room with a gas, oil, coal or wood appliance, and get them serviced regularly.\n\nSave this before the heating goes on, and send it to someone with a gas boiler or wood burner.\n\nSources: NHS; NHS 111 Wales; nidirect; CDC; UK Health and Safety Executive.\n\n#goodtoknow #carbonmonoxide #homesafety #safetytips #winterready #didyouknow",
+  "tiktok": "Carbon monoxide poisoning: the signs and what to do. No colour, no smell, symptoms like the flu, and you feel better outside. Get a CO alarm. Save this before winter.\n\nSources: NHS; nidirect; CDC; UK HSE.\n\n#goodtoknow #learnontiktok #carbonmonoxide #homesafety #safetytips",
+  "tiktok_title": "Carbon monoxide: signs and what to do"
+ }
+}
