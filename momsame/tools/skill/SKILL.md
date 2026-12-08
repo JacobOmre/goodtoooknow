@@ -11,7 +11,7 @@ Every post is its own story with its own illustrations – a carousel never rete
 Artwork is generated per post in one fixed look (colored pencil + matte gouache, cream/plum/terracotta/dusty rose);
 all lettering is typeset by the scripts in DM Serif Text / DM Sans.
 
-Read before any work:
+Read before any work (also `references/reach.md` – what the platforms reward and the hook/SEO rules):
 - `references/brief.md` – the owner's editorial brief. It wins on voice, research and safety.
 - `references/playbook.md` – formulas for both formats, caption template, words to cut, topic filter.
 - `references/visual-style.md` – the look, palette, layout zones and the exact image-generation workflow + STYLE BLOCK.
@@ -61,7 +61,7 @@ Read before any work:
 
 ## Daily batch (via Buffer)
 Inputs from the scheduled task prompt: media repo + subfolder, Pages base URL, Buffer channel ids, slots, volume.
-Default day: 4 posts, 4 different stories, alternating: 12:30 Reel · 15:30 carousel · 19:00 Reel · 21:30 carousel.
+Default day: 4 posts, 4 different stories, alternating: 13:00 Reel · 16:30 carousel · 21:00 Reel · 01:30 (next day) carousel.
 0. **Daily review first** – follow "Daily review" in references/improvement-loop.md (data, craft contact sheets, written review,
    1–3 improvements, craft rules, notes). Commit and push before producing.
 1. Clone, read log.json, playbook-live, experiments.json, notes.md and the latest daily-review file.

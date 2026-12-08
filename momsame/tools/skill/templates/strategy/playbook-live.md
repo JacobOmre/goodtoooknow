@@ -3,7 +3,7 @@
 The daily batch follows these rules. They override the skill's defaults. The weekly review updates them: one line per rule, with the date and the evidence.
 
 ## Current rules
-- Daily output: 2 Reels + 2 carousels, 4 different stories, alternating 12:30 Reel · 15:30 carousel · 19:00 Reel · 21:30 carousel (owner, 2026-12-08). Never reuse a story or illustration across posts (owner, 2026-12-08).
+- Daily output: 2 Reels + 2 carousels, 4 different stories, alternating 13:00 Reel · 16:30 carousel · 21:00 Reel · 01:30 (next day) carousel (owner, 2026-12-08). Never reuse a story or illustration across posts (owner, 2026-12-08).
 - Reel: ~30 s, 60–75 words, 3–5 frames (up to 45 s / ~110 words when the story needs it, owner's decision 2026-12-07), narrator in third person, voice Lisa (ElevenLabs `xSAwJoUcU9uxlTy4raxX`, eleven_v4), soft piano bed. (default)
 - Images: gpt-image-2 (ChatGPT image model via ElevenLabs), quality medium, 4:5. Fallback gemini-3.1-flash-image. (owner's choice, 2026-12-07)
 - Motion: calm motivated camera – gentle opening pull-back, eased glides to what the voice mentions, word-by-word subtitles. No bumps/jitter/punch-ins (owner, 2026-12-07; references/motion.md).

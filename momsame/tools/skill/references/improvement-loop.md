@@ -70,3 +70,9 @@ Redo if any item is below 4 or the total is below 26/30.
 | cover | Cover line on art | Close-up detail + 3-word line | profile visits |
 | stage | Rotation | Double up on best stage | views |
 | post-times | default slots | slots shifted +2 h | views |
+
+## Reach checklist in the daily review (added 2026-12-08, see reach.md)
+For each post and platform, where the data exists: skip rate / 3-s hold (Instagram), average watch time as % of length,
+sends (shares) per reach, saves per reach, likes per reach, follows. Compare: hook wording (did the on-screen line carry the
+topic word?), length band, loop ending yes/no, time slot. Every 3rd day: 1–2 searches for new Instagram/TikTok ranking findings
+and update references/reach.md with dated lines.

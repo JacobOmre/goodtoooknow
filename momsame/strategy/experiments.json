@@ -1,8 +1,26 @@
 {
- "running": {"id": "opening", "started": null, "format": "reel",
-             "A": "Time + physical detail ('6:42 p.m. One kid on her hip…')",
-             "B": "Her unsaid thought first ('I love you. Please don't touch me.')",
-             "metric": "views, tiebreak (shares+saves)/reach"},
- "backlog": ["image-model (gpt-image-2 vs gemini flash)", "animated-hook-clip (image-to-video on frame 0, only if style holds)", "send-line", "turn", "reel-voice", "carousel-length", "text-slide", "cover", "music", "voice", "stage", "post-times"],
+ "running": {
+  "id": "opening",
+  "started": null,
+  "format": "reel",
+  "A": "Time + physical detail ('6:42 p.m. One kid on her hip…')",
+  "B": "Her unsaid thought first ('I love you. Please don't touch me.')",
+  "metric": "Instagram: skip rate (lower) then views; TikTok: views and avg watch time; tiebreak (shares+saves)/reach"
+ },
+ "backlog": [
+  "reel-length (24–30 s vs 36–45 s; metric avg watch % + views)",
+  "tt-carousel-video (TikTok carousel as photo post vs slideshow video with piano bed)",
+  "send-line (with vs without 'Send this to…')",
+  "cover (quote vs topic phrase)",
+  "image-model (gpt-image-2 vs gemini flash)",
+  "animated-hook-clip (image-to-video on frame 0, only if style holds)",
+  "turn",
+  "reel-voice",
+  "carousel-length",
+  "text-slide",
+  "music",
+  "voice",
+  "stage"
+ ],
  "finished": []
 }
