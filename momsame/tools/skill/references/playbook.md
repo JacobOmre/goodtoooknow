@@ -16,6 +16,11 @@ Moms recognise themselves in each other's stories. Each post is ONE scene, ONE f
 | Original content is favoured; reposts and lightly edited content are not. | Every story is written fresh; every illustration is generated for that post. |
 | AI disclosure. | Caption ends with "Voiceover: AI." (Reels) and "Illustrations: AI-assisted." Turn on Instagram's AI label (`isAiGenerated`). Story is labelled "Illustrative story". |
 
+## Every post is its own story
+Never reuse a story, a scene or an illustration across posts – not between a Reel and a carousel, not between days.
+A day's 4 posts are 4 different stories, ideally 4 different themes, stages of motherhood and family setups.
+Posts alternate through the day: 12:30 Reel · 15:30 carousel · 19:00 Reel · 21:30 carousel.
+
 ## Reel formula (30 s default: 60–75 words, 7–10 lines, 3–5 frames; up to 45 s: ~95–110 words, 10–13 lines, 5–6 frames)
 Go past 30 s only when the story needs a beat it can't do without (usually the inside moment before the turn). Never pad.
 1. **Scene (0–5 s)** – time, place, a physical detail. "6:42 p.m. One kid on her hip, one asleep on her chest."

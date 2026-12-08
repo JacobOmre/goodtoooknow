@@ -7,6 +7,7 @@ description: Research, write, illustrate, voice and publish "Mom, Same." (@heymo
 
 Short illustrated stories where moms recognise themselves: one scene, one feeling, one small believable turn.
 Two formats: a 30–45-second Reel/TikTok (3–6 illustrated frames, AI voiceover, subtitles) and a 5–7-slide carousel.
+Every post is its own story with its own illustrations – a carousel never retells a Reel. Reels and carousels alternate through the day.
 Artwork is generated per post in one fixed look (colored pencil + matte gouache, cream/plum/terracotta/dusty rose);
 all lettering is typeset by the scripts in DM Serif Text / DM Sans.
 
@@ -39,14 +40,14 @@ Read before any work:
    `<Pages base>/brand/style-reference.png`, nodes with the image model from playbook-live (default `gpt-image-2`, quality `medium`;
    fallback `gemini-3.1-flash-image`) and an explicit `aspect_ratio: "4:5"` (works for both formats),
    `generations_count: 1`, frame 1 first and checked, later frames wired to frame 1 for the same character.
-   Download each image with curl to `work/<slug>/art/` immediately. 3–6 images per Reel (one set of 4:5 art can serve the Reel and the carousel of the same story) (text-only slides need none).
+   Download each image with curl to `work/<slug>/art/` immediately. 3–6 images per Reel (never shared between posts) (text-only slides need none).
 6. **Voice (Reels only).** Voice = playbook-live (default Lisa `xSAwJoUcU9uxlTy4raxX`, `eleven_v4`). Write for the ear; US spelling (mom, diaper)
    unless the story is set elsewhere; digits in `text`, spoken form in `say`; `"tag": "[softly]"` on line 0 if it helps.
    - Prompt = `python3 -c "import json,sys; sys.path.insert(0,'$SKILL_DIR/scripts'); from align import elevenlabs_script; print(elevenlabs_script(json.load(open('work/<slug>/post.json'))))"`
    - `creative_generate_speech` with that prompt, the voice_id, model `eleven_v4`, `generations_count: 1`. Wait ~20 s, one `creative_get_flow_run_status`;
      save `media[0].words` as `work/voice/<slug>.json` and curl `media[0].url` to `work/voice/<slug>.mp3` right away.
    - `python3 $SKILL_DIR/scripts/align.py work/<slug> work/voice/<slug>.mp3 work/voice/<slug>.json` (4th arg TEMPO ≤ 1.05 only if the take runs 1–3 s over the target; more → cut words).
-   Check `account_get_usage` before a batch (≈ 3,000 credits per post incl. images); never switch voice mid-account to save credits – make fewer Reels and tell the user.
+   Check `account_get_usage` before a batch (Dec 2026: gpt-image-2 with one reference ≈ 480 credits per image; a 5-image Reel + voice ≈ 2,900, a 5-image carousel ≈ 2,400); never switch voice mid-account to save credits – make fewer Reels and tell the user.
 7. **Look before rendering.**
    Reel: first add the motion to post.json (motion.md: `intro` on frame 0, 1–2 `shots` per drawing as eased glides to what the voice mentions).
    `python3 $SKILL_DIR/scripts/reel.py work/<slug> --stills` → Read `build/sheet.png` (cover + every subtitle moment).
@@ -59,20 +60,18 @@ Read before any work:
    alt text, and a separate **Research note** for the editor (sources opened, dates, links, what each supports, uncertainty).
 
 ## Daily batch (via Buffer)
-Inputs from the scheduled task prompt: media repo `OWNER/REPO` (public, GitHub Pages on), Pages base URL, Buffer channel ids (Instagram, TikTok), slots, volume.
-0. `list_posts` (sent, last 7 days, includeMetrics) on the channels; one line per post in `strategy/notes.md`.
-1. `add_repo` with push access, clone, read `log.json`, `strategy/playbook-live.md`, `strategy/experiments.json` (templates if missing).
-   If `brand/style-reference.png` is missing in the repo, copy `$SKILL_DIR/assets/style-reference.png` there, commit, push and wait ~90 s
-   so the style reference has a public URL before you illustrate.
-2. Pick topics per playbook-live (volume, formats, rotation of themes and stages). Assign experiment arms.
-3. Make each post (steps 2–8). If one can't be verified or illustrated well, swap the topic; never publish "Research needed".
-4. `python3 $SKILL_DIR/scripts/publish.py --repo <clone> --pages-base <Pages URL> work/<slug> …` (copies media, writes log + research notes,
-   seeds `brand/` and `strategy/`, prunes media > 14 days, pushes). Wait ~90 s for Pages.
-5. Buffer, per post and channel, at the next free slot, `metadata.instagram.isAiGenerated = true` where available, text = caption + hashtags (no firstComment):
-   - Reel → Instagram type Reel (share to feed on), video = `video_url`, thumbnail = `cover_url`; TikTok video = `video_url`.
-   - Carousel → Instagram carousel with `image_urls` in order; TikTok photo post with the same images if the channel supports it, else skip TikTok and say so.
-   If Buffer rejects a URL, report the exact error and stop. Don't retry with another host.
-6. Report with SendUserMessage (+ PushNotification if available): titles, formats, slots, Buffer status, anything skipped and why, and the research notes' paths.
+Inputs from the scheduled task prompt: media repo + subfolder, Pages base URL, Buffer channel ids, slots, volume.
+Default day: 4 posts, 4 different stories, alternating: 12:30 Reel · 15:30 carousel · 19:00 Reel · 21:30 carousel.
+0. **Daily review first** – follow "Daily review" in references/improvement-loop.md (data, craft contact sheets, written review,
+   1–3 improvements, craft rules, notes). Commit and push before producing.
+1. Clone, read log.json, playbook-live, experiments.json, notes.md and the latest daily-review file.
+   If brand/style-reference.png is missing, copy assets/style-reference.png there, push and wait ~90 s.
+2. Count what's already scheduled for today; plan only the missing posts. Check ElevenLabs credits (see the task prompt's budget rule)
+   and cut volume rather than quality; keep the alternation (drop a carousel before a Reel only if the data says Reels do better).
+3. Pick a new story for every post (topic filter, rotation of themes/stages/households, never repeat log.json). Apply the running experiment.
+4. Make each post (steps 2–8 above), applying today's improvements; self-review each, including `review.applied`.
+5. publish.py → wait for Pages → schedule each post in its slot on every Mom, Same. channel.
+6. Report in Norwegian: the review in 3–5 lines, today's posts with slot/format/score, credits left, anything skipped.
 
 ## Weekly review (Sunday)
 "Weekly review" in improvement-loop.md: metrics → `metrics/<date>.json` → `python3 $SKILL_DIR/scripts/review.py --repo <clone>` → decide →

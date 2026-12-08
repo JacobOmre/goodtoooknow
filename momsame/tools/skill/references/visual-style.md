@@ -49,7 +49,7 @@ Generate artwork WITHOUT lettering, with a clear empty area where the copy will 
    (a hand paused in the air, a hand on an object). If a result has lettering, a glossy look, a gradient, a second accent fighting the first, or the character drifts: regenerate that frame once
    with the fix stated plainly ("no text anywhere", "same red sweater"). If flash still fails, use `gemini-3-pro-image` for that frame (about 3× the cost).
    Max 2 retries per frame.
-7. Cost (measured Dec 2026): gpt-image-2 medium ≈ 250 credits per 1K image (with references: check `estimate_only` once and note it in playbook-live);
+7. Cost (measured Dec 2026): gpt-image-2 medium ≈ 250 credits per 1K image without a reference, ≈ 480 with one reference (wire later frames to frame 1 only, not also to the style reference);
    flash ≈ 400 credits for frame 1, ≈ 600 for each frame wired to a reference; pro ≈ 1,200 alone and ≈ 1,800 with a reference (use it only to rescue a frame, e.g. bad anatomy). Voice ≈ 390 per 30 s take.
    A Reel with 5 images + voice ≈ 3,200 credits; a 5-image carousel ≈ 2,800. Generate at 4:5: the same art then works for both formats.
    Check `account_get_usage` before a batch and make fewer posts rather than cheaper-looking ones; tell the user.

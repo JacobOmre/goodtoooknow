@@ -10,6 +10,24 @@ The account learns from its own numbers every week. Same mechanics as Good to Kn
 - `log.json` – every published post (written by publish.py). `research/<slug>.md` – the editor's research note per post.
 If `strategy/` is missing, publish.py copies `templates/strategy/*` on the first publish.
 
+## Daily review (every run, BEFORE making anything)
+The goal is that every day's posts are better than yesterday's. Be honest and demanding, like a creative director.
+a) **Data.** list_posts (status sent, last 7 days, includeMetrics true) on every Mom, Same. channel. Per post note views, likes,
+   comments, shares, saves, reach and watch time where available. Compare posts with each other and day by day: which theme,
+   stage, opening line, turn, length and format (Reel vs carousel) did better, and per platform.
+b) **Craft.** Look at yesterday's posts as a viewer would: for Reels extract frames at 0.2, 1, 2.5, 5, 10, 20 s and the last
+   second into one contact sheet; for carousels look at the slide sheet. Read them with the Read tool. Judge: does the first
+   frame/slide stop the scroll, is the scene specific, is the copy readable and in the clear area, are hands/faces/characters
+   right and consistent, does the motion feel calm and motivated, does the ending land, is anything generic or repeated?
+c) **Research** (1–2 searches) only when a recurring weakness needs new knowledge, or every 3rd day for new findings on
+   TikTok/Instagram ranking for storytelling accounts.
+d) **Write** strategy/daily-review/<today>.md: Data · What works (keep) · What's weak (fix today) · 1–3 concrete improvements
+   for today's posts. Craft and quality fixes apply right away. Bigger strategic changes (format mix, length, hook style, posting
+   times, themes) go through the running A/B experiment or become the next experiment – never more than one strategic variable
+   at a time. Improvements that should stick become a dated line under "Craft rules" in strategy/playbook-live.md; remove rules
+   the data shows don't work. Append one line per post to strategy/notes.md. Commit and push.
+e) Every post made today must visibly apply today's improvements; each post's self-review says how (`review.applied`).
+
 ## Daily: one experiment, always running
 Exactly one variable at a time. Split the day's posts of the experiment's format evenly between arm A and arm B and alternate the slots
 day by day. Record `"experiment": {"id", "arm"}` in post.json. Decide when each arm has ≥ 8 posts with 72 h of data.
