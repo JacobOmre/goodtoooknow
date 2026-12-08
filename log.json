@@ -180,5 +180,59 @@
   "topic": "What to do if someone is choking",
   "slides": 8,
   "media": "media/2026-12-07/carousels/choking-adult-first-aid/"
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "moon-drifting-away",
+  "topic": "The Moon recedes from Earth about 3.8 cm a year (lunar laser ranging, tides)",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/moon-drifting-away.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/moon-drifting-away-cover.jpg",
+  "sources": [
+   "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/",
+   "https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/",
+   "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html"
+  ],
+  "category": "space-nature",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 5,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 4,
+   "accuracy": 5,
+   "total": 28,
+   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33\u201339 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object \u2265 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "nosebleed-head-back",
+  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10\u201315 min",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back-cover.jpg",
+  "sources": [
+   "https://www.nhs.uk/conditions/nosebleed/",
+   "https://www2.hse.ie/conditions/nosebleed",
+   "https://health.clevelandclinic.org/how-to-stop-a-nosebleed/"
+  ],
+  "category": "body",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "B"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 5,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 29,
+   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600\u20131340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10\u201315 min, help sign for 15+)."
+  }
  }
 ]
