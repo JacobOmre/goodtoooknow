@@ -1,0 +1,85 @@
+{
+ "slug": "touched-out-back-step",
+ "format": "carousel",
+ "topic": "Feeling touched out at the end of the day with a toddler and a baby",
+ "category": "touched-out",
+ "stage": "toddler + baby",
+ "illustrative": true,
+ "character": "Mom: early 30s, brown skin, dark curly hair in a loose messy bun, oversized deep-red knit sweater, pale pink loose trousers, terracotta socks. Partner: tall, short beard, grey t-shirt. Toddler (2): striped pyjamas. Baby in a cream carrier.",
+ "slides": [
+  {
+   "kind": "headline",
+   "text": "She flinched when he went in for a hug.",
+   "image": "art/f1.png",
+   "zone": "top",
+   "alt": "Illustration: a mom holding a toddler on her hip and a sleeping baby in a carrier closes her eyes and turns away as her partner puts a hand on her shoulder."
+  },
+  {
+   "kind": "story",
+   "text": "One kid on her hip. One asleep on her chest. Someone had been touching her since 6 a.m.",
+   "image": "art/f2.png",
+   "zone": "top",
+   "alt": "Close-up: eyes closed, she rests one hand over the baby asleep in the carrier on her chest; at the left edge her partner's arm hangs back by his side."
+  },
+  {
+   "kind": "text",
+   "text": "What she couldn't say out loud: “I love you. Please don't touch me.”",
+   "accent": "terracotta",
+   "alt": "Text slide: What she couldn't say out loud: I love you. Please don't touch me."
+  },
+  {
+   "kind": "story",
+   "text": "He didn't take it personally. He took the toddler. “Go. I've got bath time.”",
+   "image": "art/f3.png",
+   "zone": "top",
+   "alt": "Her partner carries the waving toddler toward the bathroom with a towel over his shoulder while she watches from behind."
+  },
+  {
+   "kind": "story",
+   "text": "Ten minutes on the back step. Nobody needing her body.",
+   "image": "art/f4.png",
+   "zone": "top",
+   "alt": "She sits alone on a wooden back step with a mug, eyes closed; a small sock lies beside her."
+  },
+  {
+   "kind": "headline",
+   "text": "When she came back in, she was the one who reached first.",
+   "image": "art/f5.png",
+   "zone": "top",
+   "wordmark": true,
+   "alt": "She kneels and hugs the toddler, wrapped in a pink towel after the bath."
+  }
+ ],
+ "post": {
+  "caption": "She flinched when he went in for a hug. (Illustrative story)\n\nBeing “touched out” — overwhelmed by physical contact after a whole day of holding, feeding and carrying — isn't uncommon for moms of little ones. Experts quoted by TODAY and HuffPost UK describe it as sensory overload, not a sign you love your family any less.\n\nSend this to the one who takes bath time.\n\nSources: TODAY; HuffPost UK.\nIllustrations: AI-assisted.",
+  "hashtags": [
+   "#momsame",
+   "#touchedout",
+   "#motherhood",
+   "#toddlermom",
+   "#momlife"
+  ]
+ },
+ "research_note": {
+  "sources": [
+   {
+    "title": "What does it mean to be 'touched out'? (TODAY)",
+    "url": "https://www.today.com/parents/moms/touched-out-meaning-rcna105047",
+    "date": null,
+    "supports": "Definition as sensory overload after being touched all day (Dr. Linda Ojo); 'not uncommon'; guilt common; loving parent and touched out can coexist."
+   },
+   {
+    "title": "'My Body Is Craving A Break' (HuffPost UK)",
+    "url": "https://huffingtonpost.co.uk/entry/why-mums-feel-touched-out-and-how-to-cope_uk_64a8211ee4b0b6417636e1fe",
+    "date": null,
+    "supports": "Causes (constant contact, nursing, holding); doesn't mean loving children less; partner taking over childcare and short solo breaks as coping."
+   }
+  ],
+  "uncertainty": "No date/byline visible on either fetched page. No prevalence figure used."
+ },
+ "facts_checked": [
+  "'touched out' definition",
+  "not uncommon",
+  "not a sign of loving family less"
+ ]
+}

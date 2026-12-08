@@ -1,0 +1,205 @@
+{
+ "slug": "touched-out-bath-time",
+ "format": "reel",
+ "topic": "Feeling touched out at the end of the day with a toddler and a baby",
+ "category": "touched-out",
+ "stage": "toddler + baby",
+ "household": "two parents, partner home in the evening",
+ "illustrative": true,
+ "character": "Mom: early 30s, brown skin, dark curly hair in a loose messy bun, oversized deep-red knit sweater, pale pink loose trousers, terracotta socks. Partner: tall, short beard, grey t-shirt. Toddler (2): striped pyjamas. Baby: in a cream carrier on mom's chest. Kitchen with a round wooden table, one white mug.",
+ "voice": {
+  "voice_id": "xSAwJoUcU9uxlTy4raxX",
+  "name": "Lisa",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "6:42 p.m. One kid on her hip, one asleep on her chest.",
+   "say": "Six forty-two. One kid on her hip, one asleep on her chest.",
+   "tag": "[softly]",
+   "frame": 0
+  },
+  {
+   "text": "Her partner leans in for a hug, and she flinches.",
+   "frame": 0
+  },
+  {
+   "text": "“Not now. Please.”",
+   "say": "Not now. Please.",
+   "frame": 1
+  },
+  {
+   "text": "She loves him. She loves them.",
+   "frame": 1
+  },
+  {
+   "text": "Her skin just has nothing left today.",
+   "frame": 1
+  },
+  {
+   "text": "He doesn't make it about him. He takes the toddler.",
+   "frame": 2
+  },
+  {
+   "text": "“Go. I've got bath time.”",
+   "say": "Go. I've got bath time.",
+   "frame": 2
+  },
+  {
+   "text": "Ten minutes on the back step. Nobody touching her.",
+   "frame": 3
+  },
+  {
+   "text": "When she comes back in, she's the one who reaches first.",
+   "frame": 4
+  }
+ ],
+ "frames": [
+  {
+   "image": "art/f1.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "onscreen": "End of a long day.",
+   "zone": "top",
+   "prompt": "Kitchen at dusk. Mom stands by the round table, toddler on her hip, baby asleep in a carrier on her chest; her partner's arm reaches toward her shoulder from the left edge, and her shoulders pull up. Wide shot, figures in the lower two thirds, empty cream wall across the top third for text.",
+   "fit": "pad"
+  },
+  {
+   "image": "art/f2.png",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "onscreen": "Touched out.",
+   "zone": "top",
+   "prompt": "Close-up of the same mom's hand lifting gently to stop her partner's hand at her shoulder; deep-red sweater sleeve, baby's sleeping cheek just visible. Hands carry the emotion. Calm, quiet. Clear cream space in the upper third.",
+   "fit": "pad"
+  },
+  {
+   "image": "art/f3.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "prompt": "The partner carries the toddler in striped pyjamas toward a bathroom doorway, a small towel over his shoulder; the toddler waves back over his shoulder. Mom is seen from behind at the left edge, still holding the sleeping baby. Lower two thirds, open cream space above.",
+   "fit": "pad"
+  },
+  {
+   "image": "art/f4.png",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "onscreen": "Ten minutes.",
+   "zone": "top",
+   "prompt": "The same mom sits alone on a wooden back step at dusk, knees up, hands around a white mug, eyes closed, shoulders finally down. One child's terracotta sock lies on the step beside her. Plenty of open cream sky above her.",
+   "fit": "pad"
+  },
+  {
+   "image": "art/f5.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "prompt": "Close-up: the same mom kneels and wraps her arms around the toddler wrapped in a dusty-rose towel after the bath; her cheek rests on the toddler's damp hair; small smile. Warm, quiet. Cream space in the upper third.",
+   "fit": "pad"
+  }
+ ],
+ "cover": {
+  "text": "When a hug feels like too much",
+  "image": "art/f1.png",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "fit": "pad",
+  "valign": 0.95
+ },
+ "music": true,
+ "shot_list": [
+  {
+   "time": "0:00-0:05",
+   "vo": "Six forty-two. One kid on her hip, one asleep on her chest. Her partner leans in for a hug, and she flinches.",
+   "onscreen": "End of a long day.",
+   "visual": "Wide kitchen, slow push-in toward her raised shoulders."
+  },
+  {
+   "time": "0:05-0:13",
+   "vo": "Not now. Please. She loves him. She loves them. Her skin just has nothing left today.",
+   "onscreen": "Touched out.",
+   "visual": "Cut to the detail: her hand stopping his."
+  },
+  {
+   "time": "0:13-0:19",
+   "vo": "He doesn't make it about him. He takes the toddler. Go. I've got bath time.",
+   "onscreen": "",
+   "visual": "Partner carries the toddler to the bath, toddler waves."
+  },
+  {
+   "time": "0:19-0:24",
+   "vo": "Ten minutes on the back step. Nobody touching her.",
+   "onscreen": "Ten minutes.",
+   "visual": "Back step, mug, eyes closed; slow push-in."
+  },
+  {
+   "time": "0:24-0:30",
+   "vo": "When she comes back in, she's the one who reaches first.",
+   "onscreen": "",
+   "visual": "She hugs the toddler in a towel. Hold."
+  }
+ ],
+ "post": {
+  "caption": "When a hug feels like too much. (Illustrative story)\n\nBeing “touched out” — overwhelmed by physical contact after a whole day of holding, feeding and carrying — isn't uncommon for moms of little ones. A reproductive psychiatrist quoted by TODAY describes it as a kind of sensory overload, and HuffPost UK's experts stress that it doesn't mean you love your family any less.\n\nSometimes what helps is small: someone takes bath time, and you get ten minutes where nobody needs your body.\n\nSend this to the one who takes bath time.\n\nSources: TODAY; HuffPost UK.\nVoiceover: AI. Illustrations: AI-assisted.",
+  "hashtags": [
+   "#momsame",
+   "#touchedout",
+   "#motherhood",
+   "#toddlermom",
+   "#momlife"
+  ]
+ },
+ "research_note": {
+  "sources": [
+   {
+    "title": "What does it mean to be 'touched out'? (TODAY)",
+    "url": "https://www.today.com/parents/moms/touched-out-meaning-rcna105047",
+    "date": null,
+    "supports": "Definition (Dr. Linda Ojo, reproductive psychiatrist): overwhelming discomfort from touch after being touched all day, a type of sensory overload; 'not uncommon' for moms; guilt is common (Saima Toppa, psychotherapist); feeling touched out and being a loving parent can coexist."
+   },
+   {
+    "title": "'My Body Is Craving A Break': This Is What It Feels Like To Be 'Touched Out' (HuffPost UK)",
+    "url": "https://huffingtonpost.co.uk/entry/why-mums-feel-touched-out-and-how-to-cope_uk_64a8211ee4b0b6417636e1fe",
+    "date": null,
+    "supports": "Causes (near-constant contact: nursing, holding, baby-wearing; sensory overload); irritability and wish for space; does not mean the parent loves their children less; coping tips incl. partner taking over childcare and short solo breaks of ~10 minutes."
+   }
+  ],
+  "uncertainty": "Neither page shows a date or byline in the fetched copy; check before publishing. No prevalence figures exist in these sources, so the caption says 'isn't uncommon', not 'most moms'. Story is fictional (labelled). No medical claim made; if a future version mentions persistent aversion or low mood, add a sourced note pointing to a doctor or midwife."
+ },
+ "facts_checked": [
+  "'touched out' = overwhelmed by physical contact after caregiving (TODAY, HuffPost UK)",
+  "not uncommon for moms (TODAY)",
+  "doesn't mean you love your family less (HuffPost UK; TODAY)"
+ ]
+}

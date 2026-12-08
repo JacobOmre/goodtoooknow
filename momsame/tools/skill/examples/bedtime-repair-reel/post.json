@@ -1,0 +1,291 @@
+{
+ "slug": "bedtime-repair",
+ "format": "reel",
+ "topic": "Losing your temper at bedtime and going back in to repair it",
+ "category": "temper-guilt",
+ "stage": "preschool (4)",
+ "household": "solo mom, small rented flat",
+ "illustrative": true,
+ "character": "Mom: late 30s, East Asian, straight black shoulder-length hair tucked behind one ear, oversized dusty-rose cardigan over a cream t-shirt, grey joggers. Daughter Mia, 4: black bob with straight fringe, terracotta pyjamas with small cream stars, soft toy rabbit. Small rented flat, one bedside lamp.",
+ "voice": {
+  "voice_id": "xSAwJoUcU9uxlTy4raxX",
+  "name": "Lisa",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "8:14 p.m. The third glass of water. The second “one more book.”",
+   "say": "Eight fourteen. The third glass of water. The second one more book.",
+   "tag": "[softly]",
+   "frame": 0
+  },
+  {
+   "text": "And she hears herself shout: “Bed. Now.”",
+   "say": "And she hears herself shout: Bed. Now.",
+   "frame": 0
+  },
+  {
+   "text": "The door clicks. The crying starts.",
+   "frame": 0
+  },
+  {
+   "text": "In the hallway, she sits down on the floor next to the laundry basket.",
+   "frame": 1
+  },
+  {
+   "text": "She's done this alone since six this morning. Daycare, work, dinner, bath.",
+   "frame": 1
+  },
+  {
+   "text": "None of that is Mia's fault.",
+   "frame": 1
+  },
+  {
+   "text": "She waits until her voice sounds like hers again.",
+   "frame": 2
+  },
+  {
+   "text": "Then she goes back in and sits on the edge of the bed.",
+   "frame": 3
+  },
+  {
+   "text": "“I'm sorry I yelled. That was about my long day, not about you.”",
+   "say": "I'm sorry I yelled. That was about my long day, not about you.",
+   "frame": 3
+  },
+  {
+   "text": "Mia thinks about it. Then she lifts the covers.",
+   "frame": 4
+  },
+  {
+   "text": "“You can stay for one more book.”",
+   "say": "You can stay for one more book.",
+   "frame": 4
+  }
+ ],
+ "frames": [
+  {
+   "image": "art/b1.png",
+   "fit": "pad",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "onscreen": "Bedtime, round three.",
+   "zone": "top",
+   "intro": {
+    "focus": [
+     0.53,
+     0.68
+    ],
+    "zoom": 1.4,
+    "dur": 2.8
+   },
+   "shots": [
+    {
+     "line": 1,
+     "focus": [
+      0.33,
+      0.45
+     ],
+     "zoom": [
+      1.35,
+      1.39
+     ]
+    },
+    {
+     "line": 2,
+     "focus": [
+      0.75,
+      0.65
+     ],
+     "zoom": [
+      1.4,
+      1.45
+     ]
+    }
+   ],
+   "onscreen_at": 0.0
+  },
+  {
+   "image": "art/b2.png",
+   "fit": "pad",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "onscreen": "Alone since 6 a.m.",
+   "zone": "top",
+   "shots": [
+    {
+     "line": 4,
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": [
+      1.35,
+      1.4
+     ]
+    },
+    {
+     "line": 5,
+     "focus": [
+      0.78,
+      0.62
+     ],
+     "zoom": [
+      1.45,
+      1.5
+     ]
+    }
+   ]
+  },
+  {
+   "image": "art/b3.png",
+   "fit": "pad",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "image": "art/b4.png",
+   "fit": "pad",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "shots": [
+    {
+     "line": 8,
+     "focus": [
+      0.68,
+      0.6
+     ],
+     "zoom": [
+      1.35,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "image": "art/b5.png",
+   "fit": "pad",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "shots": [
+    {
+     "line": 10,
+     "focus": [
+      0.62,
+      0.55
+     ],
+     "zoom": [
+      1.25,
+      1.32
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "text": "She said it louder than she meant to",
+  "image": "art/b1.png",
+  "fit": "pad",
+  "valign": 1.0,
+  "y": 600
+ },
+ "post": {
+  "caption": "She said “Bed. Now.” louder than she meant to. (Illustrative story)\n\nFor moments like this, the American Academy of Pediatrics and the US National Library of Medicine's MedlinePlus give the same simple advice: once you've cooled down, apologize to your child and tell them how you'll handle it next time.\n\nComing back in counts.\n\nSources: American Academy of Pediatrics (HealthyChildren.org); MedlinePlus.\nVoiceover: AI. Illustrations: AI-assisted.",
+  "hashtags": [
+   "#momsame",
+   "#solomom",
+   "#bedtime",
+   "#momguilt",
+   "#preschoolmom"
+  ]
+ },
+ "research_note": {
+  "sources": [
+   {
+    "title": "Disciplining Your Child (American Academy of Pediatrics, HealthyChildren.org)",
+    "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/disciplining-your-child.aspx",
+    "date": "last updated 2018-11-05",
+    "supports": "If you make a real mistake in the heat of the moment: wait to cool down, apologize to your child, and explain how you'll handle it next time; keep the promise. Yelling doesn't work well to correct behavior."
+   },
+   {
+    "title": "Discipline in children (MedlinePlus Medical Encyclopedia, US National Library of Medicine)",
+    "url": "https://medlineplus.gov/ency/article/002211.htm",
+    "date": "reviewed 2024-10-20",
+    "supports": "'Know when to apologize': parenting is hard, you will sometimes lose control; apologize and tell your child you'll respond differently next time."
+   },
+   {
+    "title": "Why is repair important in parent-teen relationships? (Harvard Health, Mindscape)",
+    "url": "https://www.health.harvard.edu/mindscape/for-parents-and-caregivers/giving-and-getting-support/giving-support/repair",
+    "date": null,
+    "supports": "Background only (written for parents of teens): conflicts are unavoidable; repair (cool off, apologize, take responsibility without excuses) builds trust. Not cited publicly because it addresses teens."
+   }
+  ],
+  "uncertainty": "AAP page dates from 2018 but matches MedlinePlus (reviewed 2024). Both are US bodies; the advice is general, not location-specific. Claims kept to 'cool down, apologize, say what you'll do next time'; no claims about effects on the child's brain or long-term outcomes (popular sources make them; the authoritative ones checked here don't). Story is fictional and labelled."
+ },
+ "facts_checked": [
+  "AAP: cool down, apologize, explain how you'll handle it next time",
+  "MedlinePlus: apologize and say you'll respond differently next time"
+ ],
+ "shot_list": [
+  {
+   "time": "0:00-0:12",
+   "vo": "Eight fourteen. The third glass of water. The second one more book. And she hears herself shout: Bed. Now. The door clicks. The crying starts.",
+   "onscreen": "Bedtime, round three.",
+   "visual": "Doorway: mom pointing at the bed, daughter holding out a book, three empty cups. Slow push-in."
+  },
+  {
+   "time": "0:12-0:24",
+   "vo": "In the hallway, she sits down on the floor next to the laundry basket. She's done this alone since six this morning. Daycare, work, dinner, bath. None of that is Mia's fault.",
+   "onscreen": "Alone since 6 a.m.",
+   "visual": "Hallway floor, closed door, laundry basket with a small sock."
+  },
+  {
+   "time": "0:24-0:27",
+   "vo": "She waits until her voice sounds like hers again.",
+   "onscreen": "",
+   "visual": "Close-up: eyes closed, hand on chest, breathing."
+  },
+  {
+   "time": "0:27-0:34",
+   "vo": "Then she goes back in and sits on the edge of the bed. I'm sorry I yelled. That was about my long day, not about you.",
+   "onscreen": "",
+   "visual": "She sits on the bed edge; daughter peeks out under the covers."
+  },
+  {
+   "time": "0:34-0:41",
+   "vo": "Mia thinks about it. Then she lifts the covers. You can stay for one more book.",
+   "onscreen": "",
+   "visual": "Both on the bed under the lamp with a picture book. Hold."
+  }
+ ]
+}
