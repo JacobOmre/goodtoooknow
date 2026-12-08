@@ -20,6 +20,9 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - Continuous motion on every line; nothing static > 1.5 s. (2026-12-07)
 - Length 24–30 s for now (cold-start completion rate). (2026-12-07)
 - CTA frame complete within 0.4 s; last line loops back to the hook. (2026-12-07)
+- Hard cap: ≤ 72 spoken words, 9–10 lines; check the measured take is ≤ 30 s before rendering (posted 12-07 reels ran 33–39 s). (2026-12-08)
+- Every scene has a ground/context plane filling to y≈1300; hero object ≥ 65% of width; never a lone shape or a bare number on navy. (2026-12-08)
+- Hook keyword line ≥ 120 px. (2026-12-08)
 
 ## Lessons from data
 (none yet)
