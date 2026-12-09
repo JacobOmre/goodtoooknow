@@ -205,13 +205,13 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 28,
-   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33–39 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object ≥ 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
+   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33\u201339 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object \u2265 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
   }
  },
  {
   "date": "2026-12-08",
   "slug": "nosebleed-head-back",
-  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10–15 min",
+  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10\u201315 min",
   "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back.mp4",
   "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back-cover.jpg",
   "sources": [
@@ -232,7 +232,7 @@
    "shareability": 5,
    "accuracy": 5,
    "total": 29,
-   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600–1340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10–15 min, help sign for 15+)."
+   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600\u20131340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10\u201315 min, help sign for 15+)."
   }
  },
  {
@@ -243,5 +243,111 @@
   "topic": "Carbon monoxide: no colour/smell, flu-like symptoms, better-outside clue, CO alarms, servicing, never indoors, what to do",
   "slides": 9,
   "media": "media/2026-12-08/carousels/carbon-monoxide-signs/"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "manhole-covers-round",
+  "topic": "Why manhole covers are round: a circle can't fall through its own hole (square drops through on its diagonal)",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/manhole-covers-round.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/manhole-covers-round-cover.jpg",
+  "sources": [
+   "https://www.livescience.com/32441-why-are-manhole-covers-round.html",
+   "https://www.mentalfloss.com/article/60929/why-are-manhole-covers-round",
+   "https://en.wikipedia.org/wiki/Manhole_cover"
+  ],
+  "category": "design-history",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 4,
+   "payoff": 4,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 4,
+   "accuracy": 5,
+   "total": 26,
+   "applied": "Hook beat: lid hovers on the cover frame, slams into the hole at 0.85 s, flips on edge and sticks at 1.6-2.9 s; the square drops through at 6.4 s; 3D road plane fills every scene to y\u22481320."
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "onion-tears",
+  "topic": "Why onions make you cry (cell damage \u2192 enzymes \u2192 syn-propanethial-S-oxide gas) and the sharp-knife / chill fix",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/onion-tears.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/onion-tears-cover.jpg",
+  "sources": [
+   "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+   "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article"
+  ],
+  "category": "everyday-science",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "B"
+  },
+  "review": {
+   "hook": 4,
+   "payoff": 4,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 27,
+   "applied": "Hook beat: blunt knife chops at 0.9 s with a gas burst and red X at 2.2 s; cells burst by 4 s; cutting board + floor under every scene."
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "fall-through-ice",
+  "topic": "If you fall through ice: cold shock passes in ~1 min, the 1-10-1 principle, turn back the way you came, kick horizontal, roll away",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/fall-through-ice.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/fall-through-ice-cover.jpg",
+  "sources": [
+   "https://csbc.ca/1-10-1-principle/",
+   "https://amp.cbc.ca/lite/story/1.4557897"
+  ],
+  "category": "safety",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "B"
+  },
+  "review": {
+   "hook": 4,
+   "payoff": 4,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 27,
+   "applied": "Hook beat: splash + ice shards at 0.95 s, title flips DON'T PANIC \u2192 BREATHE FIRST at 2.2 s; 1-10-1 numbers land by 9 s; water body fills to y\u22481350 on every scene."
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "wrinkly-fingers",
+  "topic": "Wrinkly bath fingers are an active nervous-system response (vessel constriction), not waterlogging; nerve-damaged fingers don't wrinkle; 2013 wet-marble grip study",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/wrinkly-fingers.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/wrinkly-fingers-cover.jpg",
+  "sources": [
+   "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html",
+   "https://www.nature.com/articles/nature.2013.12175",
+   "https://www.scientificamerican.com/article/why-do-our-fingers-and-toes-wrinkle-during-a-bath/"
+  ],
+  "category": "body",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 4,
+   "payoff": 4,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 4,
+   "accuracy": 5,
+   "total": 26,
+   "applied": "Hook beat: nerve pulse runs up the finger and the pad wrinkles at 1.1-1.9 s, 'not water' badge at 2.4 s; the answer (nerves) is in the hook itself; bath water / floor fills every scene."
+  }
  }
 ]

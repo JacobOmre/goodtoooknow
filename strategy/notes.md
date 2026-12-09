@@ -16,3 +16,17 @@
 - use-by-vs-best-before (carousel, 07.12 20:15): TT 263 views, 0 likes/shares, avg watch 2.6 s; IG 0 views/reach reported (looks unsynced). Reels same day on TT: 244–264 views, 2–7 likes. Carousel matches reels on TT reach but gets no likes yet.
 - choking-adult-first-aid (carousel): scheduled 2026-12-08 17:30, no data yet.
 - carbon-monoxide-signs (carousel, safety, 9 slides): 2026-12-08 20:15 IG + TT.
+
+## 2026-12-09 (review of 2026-12-07 reels, Buffer synced 12-08 ~12:00–13:15 UTC)
+- grease-fire-water-v2 (safety, A, 33.0 s): IG 143 views / 125 reach, avg 12.0 s, 0 likes; TT 264 views, 4 likes, avg 7.4 s.
+- pen-cap-hole-v4 (design-history, A, 33.6 s): IG 155 / 139, avg 9.4 s, 1 like; TT 254, 4 likes, avg 5.8 s.
+- knuckle-cracking-v4 (body, B, 33.2 s): IG 33 / 28, avg 8.8 s; TT 251, 7 likes (best TT likes), avg 6.0 s.
+- lightning-distance-v4 (everyday-science, A, 35.6 s): IG 177 / 148, avg 13.7 s, 3 likes, 1 share, 1 save (best IG); TT 244, 2 likes, avg 4.7 s.
+- use-by-vs-best-before (carousel): TT 263 views, avg 2.6 s, 0 likes; IG 0 (unsynced?).
+- 12-08 reels (earthquake, plane, moon, nosebleed): no synced metrics yet.
+
+## 2026-12-09 new reels
+- manhole-covers-round (design-history, A, ~25 s, self-review 26): 13:00 IG + TT.
+- onion-tears (everyday-science, B, ~27 s, self-review 27): 16:00 IG + TT.
+- fall-through-ice (safety, B, ~30 s, self-review 27): 19:00 IG + TT.
+- wrinkly-fingers (body, A, ~29 s, self-review 26): 21:00 IG + TT.

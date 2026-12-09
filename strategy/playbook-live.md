@@ -23,9 +23,12 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - Hard cap: ≤ 72 spoken words, 9–10 lines; check the measured take is ≤ 30 s before rendering (posted 12-07 reels ran 33–39 s). (2026-12-08)
 - Every scene has a ground/context plane filling to y≈1300; hero object ≥ 65% of width; never a lone shape or a bare number on navy. (2026-12-08)
 - Hook keyword line ≥ 120 px. (2026-12-08)
+- Hook has a visible event at 0.6–1.2 s (drop, chop, splash, pulse + SFX) and a second change by ~2.5 s; the cover frame alone is not the hook. Evidence: 12-07 TT avg watch 4.7–7.4 s (13–22 %) and 12-08 reels showed the same frame at 0.2/1/2.5 s. (2026-12-09)
+- The concrete number or "aha" visual lands by ~4–6 s (line 1–2), not in the second half. (2026-12-09)
+- Use k.floor() (or a drawn ground: road, water, board) on every scene; no figure floats over bare navy below y≈1100. (2026-12-09)
 
 ## Lessons from data
-(none yet)
+- Early read (18–24 h, n=4 reels): IG viewers watch ~2× longer than TT (9–14 s vs 5–7 s). TT gives every reel the same ~250-view test pool; none broke out. Lightning (usable rule + number) was best on IG and got the only share/save. Not yet a rule. (2026-12-09)
 
 ## Tried, didn't win
 (none yet)

@@ -170,6 +170,29 @@ def flash(cr, lt, at, dur=0.4, strength=0.6):
         cr.set_source_rgba(1, 1, 1, strength * (1 - (lt - at) / dur)); cr.paint()
 
 
+def floor(cr, t, y=1140, color=(0.16, 0.26, 0.42), glow=None, lines=True, y1=1340):
+    """Lit ground plane from y to y1 (perspective grid, rim light), so scenes never float on bare navy."""
+    g = cairo.LinearGradient(0, y, 0, y1)
+    g.add_color_stop_rgb(0, *[min(1, c * 1.35) for c in color]); g.add_color_stop_rgb(1, *[c * 0.55 for c in color])
+    cr.rectangle(-80, y, W + 160, y1 - y + 60); cr.set_source(g); cr.fill()
+    if lines:
+        cr.set_line_width(2)
+        for n in range(-8, 9):
+            cr.move_to(W / 2 + n * 40, y); cr.line_to(W / 2 + n * 190, y1 + 60)
+        for f in (0.12, 0.3, 0.55, 0.85):
+            yy = y + (y1 - y) * f; cr.move_to(-80, yy); cr.line_to(W + 80, yy)
+        cr.set_source_rgba(1, 1, 1, 0.05); cr.stroke()
+    cr.rectangle(-80, y - 3, W + 160, 6); cr.set_source_rgba(*(glow or (1, 1, 1)), 0.35 if glow else 0.12); cr.fill()
+
+
+def blob(cr, cx, cy, rx, ry, c1, c2, alpha=1.0):
+    """Ellipse with a top-lit radial gradient (2-tone shading)."""
+    cr.save(); cr.translate(cx, cy); cr.scale(rx, ry)
+    g = cairo.RadialGradient(-0.35, -0.45, 0.05, 0, 0, 1.05)
+    g.add_color_stop_rgba(0, *c1, alpha); g.add_color_stop_rgba(1, *c2, alpha)
+    cr.arc(0, 0, 1, 0, 2 * math.pi); cr.set_source(g); cr.fill(); cr.restore()
+
+
 # ---------------- frame furniture
 def background(cr, t):
     g = cairo.LinearGradient(0, 0, 0, H)
