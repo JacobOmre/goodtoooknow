@@ -1,0 +1,90 @@
+{
+ "slug": "scam-message-red-flags",
+ "category": "safety",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "BEFORE YOU TAP THAT LINK",
+   "title": [
+    "IS THIS TEXT",
+    "A SCAM?"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "red",
+   "size": 118,
+   "art_y": 810,
+   "art_size": 520,
+   "sub": "*5 red flags* and what to do",
+   "sub_y": 1215
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "red",
+   "title": "It claims to be *official*",
+   "body": "Your bank, doctor or a government office. Your bank will never call or email asking for your account details."
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "red",
+   "title": "It says *act now*",
+   "body": "“Within 24 hours” or “immediately”. The deadline is there to stop you thinking."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "amber",
+   "title": "It makes you *panic*",
+   "body": "Or excited, or curious. Scammers want you to act before you stop and check."
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "amber",
+   "title": "It's *almost sold out*",
+   "body": "Concert tickets, money, a miracle cure: something in short supply."
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "amber",
+   "title": "It came *out of the blue*",
+   "body": "An invoice you don't recognise, a “problem” with your account, a surprise refund."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "green",
+   "title": "Don't click. *Check another way*",
+   "body": "Contact the company using a number or website you know is real, not the details in the message."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "green",
+   "title": "Forward scam texts to *7726*",
+   "body": "It's free with most UK and US mobile networks, and it reports the sender."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* before the next dodgy text.",
+   "body": "Send it to your *parents* or *grandparents*.",
+   "follow": "Follow @goodtoooknow for more"
+  }
+ ],
+ "sources": [
+  "NCSC (UK National Cyber Security Centre): Spot scams",
+  "NCSC: Report a scam text message",
+  "FTC (US Federal Trade Commission): How to recognize and avoid phishing scams",
+  "FTC consumer alert: Phishing scams can be hard to spot (Dec 2024)",
+  "Report Fraud (UK police): Phishing"
+ ],
+ "post": {
+  "instagram": "How to spot a scam text or email: 5 red flags. Scammers pressure you into acting without thinking. The UK's National Cyber Security Centre lists the signs: it claims to be from someone official, it gives you a deadline (“within 24 hours”), it makes you panic, hopeful or curious, it offers something in short supply, or it's a message you weren't expecting.\n\nWhat to do: don't click the link or call the number in the message. Contact the company using details you know are real, like their official website or the number on the back of your card. Forward scam texts to 7726.\n\nSave this, and send it to your parents or grandparents.\n\nSources: NCSC; US FTC; Report Fraud (UK police).\n\n#goodtoknow #scamawareness #phishing #onlinesafety #fraudprevention #cybersecurity",
+  "tiktok": "How to spot a scam text: 5 red flags from the UK's National Cyber Security Centre. Don't click, check another way, and forward scam texts to 7726. Save this and send it to your parents.\n\nSources: NCSC; US FTC; Report Fraud (UK police).\n\n#goodtoknow #learnontiktok #scamawareness #phishing #onlinesafety",
+  "tiktok_title": "5 signs a text is a scam"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "slug": "leftovers-safety-rules",
+ "category": "everyday-science",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "BEFORE YOU REHEAT THAT",
+   "title": [
+    "LEFTOVER",
+    "RULES"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "green",
+   "size": 124,
+   "art_y": 830,
+   "art_size": 540,
+   "sub": "*6 rules* to keep it safe",
+   "sub_y": 1195
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "amber",
+   "title": "Fridge it within *2 hours*",
+   "body": "Let it cool first (don't put hot food in the fridge), then get it in within 1 to 2 hours of cooking."
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "amber",
+   "title": "Eat it within *2 days*",
+   "body": "UK advice: eat leftovers within 48 hours, or freeze them if you won't get to them."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "red",
+   "title": "Warm *isn't enough*",
+   "body": "Reheat until it's steaming hot all the way through. Warm doesn't kill bacteria. Hot does."
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "red",
+   "title": "Reheat it *only once*",
+   "body": "Heat up just the portion you'll eat. Don't reheat leftovers more than once."
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "blue",
+   "title": "Rice? Chill it *fast*",
+   "body": "Cool it quickly, keep it in the fridge, and never reheat it more than once."
+  },
+  {
+   "kind": "point",
+   "n": 6,
+   "color": "blue",
+   "title": "Defrost in the *fridge*",
+   "body": "Not on the counter, where bacteria can grow. Overnight in the fridge is safest."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "green",
+   "title": "In doubt? *Throw it out*",
+   "body": "Not sure how old it is? Don't risk it."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* for the Christmas leftovers.",
+   "body": "Send it to whoever cooks the *big dinner*.",
+   "follow": "Follow @goodtoooknow for more"
+  }
+ ],
+ "sources": [
+  "UK Food Standards Agency / GOV.UK: How to chill, freeze and defrost food safely",
+  "Food Standards Scotland: Food storage (rice)",
+  "New Zealand Ministry for Primary Industries: Treat your leftovers right",
+  "UK Food Standards Agency research: Reheating leftovers until steaming hot"
+ ],
+ "post": {
+  "instagram": "Leftovers food safety: 6 rules to remember. Let food cool, then get it in the fridge within 1 to 2 hours of cooking. Eat leftovers within 48 hours (UK advice) or freeze them. Reheat until steaming hot all the way through, because warm doesn't kill bacteria, and don't reheat more than once.\n\nRice needs extra care: cool it quickly, keep it in the fridge and never reheat it more than once. Defrost frozen leftovers in the fridge, not on the counter. And if in doubt, throw it out.\n\nSave this for the Christmas leftovers, and send it to whoever cooks the big dinner.\n\nSources: UK Food Standards Agency; Food Standards Scotland; NZ Ministry for Primary Industries.\n\n#goodtoknow #foodsafety #leftovers #kitchentips #christmasleftovers #mealprep",
+  "tiktok": "Leftovers food safety: fridge within 2 hours, eat within 2 days, reheat until steaming hot, and only once. Save this for the Christmas leftovers.\n\nSources: UK Food Standards Agency; Food Standards Scotland; NZ MPI.\n\n#goodtoknow #learnontiktok #foodsafety #leftovers #kitchentips",
+  "tiktok_title": "6 leftover rules to know"
+ }
+}

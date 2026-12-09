@@ -30,3 +30,13 @@
 - onion-tears (everyday-science, B, ~27 s, self-review 27): 16:00 IG + TT.
 - fall-through-ice (safety, B, ~30 s, self-review 27): 19:00 IG + TT.
 - wrinkly-fingers (body, A, ~29 s, self-review 26): 21:00 IG + TT.
+
+## 2026-12-09 carousels vs reels (Buffer metrics synced 12-09 ~11:50–12:16 UTC)
+- use-by-vs-best-before (carousel, 12-07 20:15): TT 582 views / 225 reach (most views of any post), avg 2.0 s, 0 likes; IG 4 views / 1 reach (IG carousel reach looks unreported or tiny).
+- choking-adult-first-aid (carousel, 12-08 17:30): TT 242 views, 4 likes, avg 4.7 s; IG 1 view / 1 reach.
+- carbon-monoxide-signs (carousel, 12-08 20:15): TT 262 views, 4 likes, 2 shares, avg 4.3 s; IG no metrics yet.
+- Reels same days for comparison: TT 244–273 views, 2–14 likes (moon 14 + 1 comment); IG 51–211 views. Carousels ≈ reels on TT reach (one 2× outlier), get shares; IG carousel numbers near zero so far — watch whether IG reports image posts at all.
+
+## 2026-12-09 new carousels
+- scam-message-red-flags (safety, 9 slides): 17:30 IG + TT. Art scaled up ~1.3× vs earlier carousels.
+- leftovers-safety-rules (everyday-science, 9 slides, seasonal Christmas hook): 20:15 IG + TT.

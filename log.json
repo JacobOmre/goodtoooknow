@@ -205,13 +205,13 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 28,
-   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33\u201339 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object \u2265 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
+   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33–39 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object ≥ 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
   }
  },
  {
   "date": "2026-12-08",
   "slug": "nosebleed-head-back",
-  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10\u201315 min",
+  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10–15 min",
   "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back.mp4",
   "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back-cover.jpg",
   "sources": [
@@ -232,7 +232,7 @@
    "shareability": 5,
    "accuracy": 5,
    "total": 29,
-   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600\u20131340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10\u201315 min, help sign for 15+)."
+   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600–1340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10–15 min, help sign for 15+)."
   }
  },
  {
@@ -268,13 +268,13 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 26,
-   "applied": "Hook beat: lid hovers on the cover frame, slams into the hole at 0.85 s, flips on edge and sticks at 1.6-2.9 s; the square drops through at 6.4 s; 3D road plane fills every scene to y\u22481320."
+   "applied": "Hook beat: lid hovers on the cover frame, slams into the hole at 0.85 s, flips on edge and sticks at 1.6-2.9 s; the square drops through at 6.4 s; 3D road plane fills every scene to y≈1320."
   }
  },
  {
   "date": "2026-12-09",
   "slug": "onion-tears",
-  "topic": "Why onions make you cry (cell damage \u2192 enzymes \u2192 syn-propanethial-S-oxide gas) and the sharp-knife / chill fix",
+  "topic": "Why onions make you cry (cell damage → enzymes → syn-propanethial-S-oxide gas) and the sharp-knife / chill fix",
   "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/onion-tears.mp4",
   "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/onion-tears-cover.jpg",
   "sources": [
@@ -320,7 +320,7 @@
    "shareability": 5,
    "accuracy": 5,
    "total": 27,
-   "applied": "Hook beat: splash + ice shards at 0.95 s, title flips DON'T PANIC \u2192 BREATHE FIRST at 2.2 s; 1-10-1 numbers land by 9 s; water body fills to y\u22481350 on every scene."
+   "applied": "Hook beat: splash + ice shards at 0.95 s, title flips DON'T PANIC → BREATHE FIRST at 2.2 s; 1-10-1 numbers land by 9 s; water body fills to y≈1350 on every scene."
   }
  },
  {
@@ -349,5 +349,23 @@
    "total": 26,
    "applied": "Hook beat: nerve pulse runs up the finger and the pad wrinkles at 1.1-1.9 s, 'not water' badge at 2.4 s; the answer (nerves) is in the hook itself; bath water / floor fills every scene."
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "scam-message-red-flags",
+  "format": "carousel",
+  "category": "safety",
+  "topic": "5 red flags of a scam text/email + what to do (NCSC, FTC)",
+  "slides": 9,
+  "media": "media/2026-12-09/carousels/scam-message-red-flags/"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "leftovers-safety-rules",
+  "format": "carousel",
+  "category": "everyday-science",
+  "topic": "Leftovers food safety: 2 h to fridge, 2 days, steaming hot, reheat once, rice, defrost (FSA, FSS, NZ MPI)",
+  "slides": 9,
+  "media": "media/2026-12-09/carousels/leftovers-safety-rules/"
  }
 ]
