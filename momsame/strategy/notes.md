@@ -2,3 +2,7 @@
 - 2026-12-08: Instagram got the same four posts in the same slots (both platforms per slot).
 - 2026-12-08: mental-load-one-thing Reel – published now (~09:40) on Instagram + TikTok, outside the fixed slots; school-age + toddler, two-parent, mental load.
 - 2026-12-09 review: touched-out-bath-time IG 688 views/516 reach, 12.4 s avg (42 %), 7 likes, 1 save; bedtime-repair IG 159 views, 12.8 s (31 %); mental-load-one-thing IG 138 views, 9.5 s (26 %); both carousels IG 0 (metric?); all TikTok posts 0–1 views.
+- 2026-12-09: formula-at-3am Reel 13:00 IG+TT – newborn (7 wk), two moms, feeding pressure; opening arm A; 31 s; hook "3 a.m. formula feeding guilt."; loop ending ("an ounce left"); send-line; self-review 29.
+- 2026-12-09: old-coat-wristband carousel 16:30 IG+TT – toddler (2), two-parent, identity/matrescence; slide 1 "Losing yourself in motherhood…"; turn = she does one thing for herself; self-review 27.
+- 2026-12-09: sick-day-sorry Reel 21:00 IG+TT – preschool (3), separated co-parents, sick day vs work; opening arm B ("Please don't be a fever."); 31.5 s; self-review 28.
+- 2026-12-09: corner-drop-off carousel 01:30 (12-10) IG+TT – tween (12), first tween story; slide 1 "When your tween pulls away…"; send-line; self-review 29.

@@ -42,6 +42,7 @@ Re-check every 3rd day in the daily review (1–2 searches) and update this file
 - Keep the 5-hashtag set specific (#mentalload beats #mom).
 
 ## The owner can help (not automatable)
+- 2026-12-09: TikTok 0–1 views on all first 8 posts. Scheduler-tool help pages and case reports (OneUp help centre, Indie Hackers case, Nestscale, 2026; vendor claims, not TikTok rules) point to new accounts that only post via a scheduler with no native activity: warm up with a few posts made in the TikTok app, follow/like/comment for a few minutes a day, check that posts are public and no review notice sits in the inbox.
 - Reply to comments in the first hour after a post when possible; follow and comment on other motherhood accounts for 10 min/day in the first weeks.
 - Profile: name/bio with search words (e.g. name "Mom, Same. | motherhood stories"); Instagram search-engine indexing on.
 - Optional: trial reels in the Buffer app; TikTok music on carousels by hand.
