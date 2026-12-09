@@ -1,11 +1,12 @@
 {
  "running": {
   "id": "opening",
-  "started": null,
+  "started": "2026-12-09",
   "format": "reel",
   "A": "Time + physical detail ('6:42 p.m. One kid on her hip…')",
   "B": "Her unsaid thought first ('I love you. Please don't touch me.')",
-  "metric": "Instagram: skip rate (lower) then views; TikTok: views and avg watch time; tiebreak (shares+saves)/reach"
+  "metric": "Instagram: skip rate (lower) then views; TikTok: views and avg watch time; tiebreak (shares+saves)/reach",
+  "note": "Alternate slots daily: 2026-12-09 13:00=A, 21:00=B; 2026-12-10 13:00=B, 21:00=A; ..."
  },
  "backlog": [
   "reel-length (24–30 s vs 36–45 s; metric avg watch % + views)",

@@ -175,7 +175,8 @@ def overlay(spec, f, lt, sub_text, sub_alpha, shown=None, card=False):
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     fr = spec["frames"][f]
     if fr.get("onscreen"):
-        a = ease((lt - fr.get("onscreen_at", 0.3)) / 0.5)
+        # frame 0: the hook line is fully readable from the very first frame (2026-12-09 review: a 0.5 s fade left it at 40% at 0.2 s)
+        a = 1.0 if f == 0 else ease((lt - fr.get("onscreen_at", 0.3)) / 0.5)
         if a > 0:
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
             h, w = msk.text_block(d, fr["onscreen"], M, 0, SUB_W, "serif", 68, leading=1.14, measure=True)

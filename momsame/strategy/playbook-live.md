@@ -21,9 +21,12 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 ## Craft rules
 - 2026-12-08: hands – avoid two people's hands touching; check every frame's hands/arms (owner flagged an odd arm).
 - 2026-12-08: motion – calm motivated camera only; no bumps, jitter or punch-ins (owner).
+- 2026-12-09: hook line – frame 0's on-screen line is fully readable from 0.0 s (no fade) and contains the searchable topic word (review: yesterday's 3 Reels had it missing or at 40 % opacity at 0.2 s, and none had the topic word).
+- 2026-12-09: length – aim 26–30 s (≤ 72 words). Instagram avg watch was ~10–13 s at every length; the 29.5 s Reel held 42 % and got 4× the views of the 37–41 s ones (n=3, provisional).
+- 2026-12-09: first 3 s – a camera glide to a new detail starts by ~3 s and the tension is stated before ~12 s (all three Reels held one composition for ~5 s).
 
 ## Lessons from data
-(none yet – first real numbers expected 2026-12-09/10. The very first Reel, mental-load-one-thing, went out 2026-12-08 ~09:40 outside the slots.)
+- 2026-12-09 (day 1, provisional): Instagram Reels 138–688 views; shortest Reel (29.5 s, touched-out) best on views, completion and likes. TikTok 0–1 views on all 8 posts – distribution problem, not content. IG carousels report 0 (metric availability unclear).
 
 ## Tried, didn't win
 (none yet)
