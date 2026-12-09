@@ -202,5 +202,159 @@
   "review": null,
   "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-08/mental-load-one-thing.mp4",
   "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-08/mental-load-one-thing-cover.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "formula-at-3am",
+  "format": "reel",
+  "topic": "Formula feeding guilt: the first bottle of formula at 3 a.m. after weeks of trying to breastfeed",
+  "stage": "newborn (7 weeks)",
+  "category": "feeding-pressure",
+  "sources": [
+   "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/how-to-stop/",
+   "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/",
+   "https://raisingchildren.net.au/babies/breastfeeding-bottle-feeding-solids/breastfeeding-challenges/when-feeding-doesn-t-work",
+   "https://www.nhs.uk/best-start-in-life/baby/baby-basics/caring-for-your-baby/feeding-your-newborn-baby/"
+  ],
+  "experiment": {
+   "id": "opening",
+   "arm": "A"
+  },
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 4,
+   "restraint": 5,
+   "visual": 5,
+   "accuracy": 5,
+   "applied": "Hook line '3 a.m. formula feeding guilt.' fully readable at 0.0 s with the search words; 31 s (cut one line from the take to get there); opening pulls back from the formula tin in the first 2.8 s; tension ('Too fast? Too much? Is this giving up?') lands at 9\u201312 s; loop ending echoes the opening time + 'an ounce left'. Arm A of the opening experiment.",
+   "total": 29
+  },
+  "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/formula-at-3am.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/formula-at-3am-cover.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "old-coat-wristband",
+  "format": "carousel",
+  "topic": "Losing yourself in motherhood: finding a festival wristband in an old coat",
+  "stage": "toddler (2)",
+  "category": "identity-old-self",
+  "sources": [
+   "https://psychology.org.au/Insights/how-psychologists-support-mothers-in-matrescence",
+   "https://www.bacp.co.uk/bacp-journals/coaching-today/2024/articles-july/matrescence-matters-helping-clients-navigate-the-motherhood-transition/",
+   "https://psychologytoday.com/gb/blog/parenting-matters/202407/the-transition-to-motherhood"
+  ],
+  "experiment": null,
+  "review": {
+   "specificity": 5,
+   "recognition": 4,
+   "turn": 4,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "applied": "Slide 1 carries the search phrase 'Losing yourself in motherhood' plus a specific object (2019 wristband); key phrase in caption line 1, hashtag and slide-1 alt text; text on cards where art reached the copy.",
+   "total": 27
+  },
+  "image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-06.jpg"
+  ],
+  "tt_image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-tt-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-tt-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-tt-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-tt-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-tt-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/old-coat-wristband-tt-06.jpg"
+  ],
+  "alt": [
+   "Losing yourself in motherhood: in a narrow hallway a mom holds her old terracotta corduroy coat and stares at a faded festival wristband from its pocket while her toddler pulls shoes off the rack.",
+   "Close-up of her open palm holding a faded striped fabric wristband, the corduroy coat over her arm.",
+   "Text slide: What she thought, and then felt bad for thinking: I miss her.",
+   "She sits on the bottom stair with the coat across her lap, turning the wristband in her fingers, while her toddler stacks wooden blocks nearby.",
+   "She walks alone through a park of bare trees in the terracotta coat, earbuds in, face tilted up, smiling.",
+   "Back in the hallway she hangs the coat on its hook, humming, as her toddler runs toward her with arms up; the wristband peeks out of the pocket."
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "sick-day-sorry",
+  "format": "reel",
+  "topic": "Sick kid on a work day: a co-parenting mom with a feverish 3-year-old and a big meeting",
+  "stage": "preschool (3)",
+  "category": "sick-day-work",
+  "sources": [
+   "https://www.nhs.uk/live-well/is-my-child-too-ill-for-school/",
+   "https://www.hse.ie/babies-children/parenting-advice/caring-for-a-child/knowing-if-your-child-is-well-enough-to-go-to-school-or-childcare/"
+  ],
+  "experiment": {
+   "id": "opening",
+   "arm": "B"
+  },
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 4,
+   "applied": "Hook line 'Sick kid on a work day.' readable at 0.0 s; unsaid thought first ('Please don't be a fever.', arm B); camera glides to Leo's flushed cheeks at 2.7 s; conflict (meeting + 'So sorry') before 18 s; 31.5 s. Accuracy 4: NHS/HSE guidance is UK/Ireland and about school/childcare; caption labels it and points to the daycare's policy.",
+   "total": 28
+  },
+  "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/sick-day-sorry.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/sick-day-sorry-cover.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "corner-drop-off",
+  "format": "carousel",
+  "topic": "When your tween pulls away: drop-off at the corner, then a late-night talk over toast",
+  "stage": "tween (12)",
+  "category": "tween-independence",
+  "sources": [
+   "https://www.healthychildren.org/english/ages-stages/teen/pages/stages-of-adolescence.aspx",
+   "https://medlineplus.gov/ency/article/002003.htm",
+   "https://www.healthlinkbc.ca/healthwise/growth-and-development-ages-11-14-years"
+  ],
+  "experiment": null,
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "applied": "Slide 1 opens on the searchable phrase 'When your tween pulls away' + the line every tween mom has heard; new stage (tween) for the account; written for one recipient ('Send this to the mom of a 12-year-old').",
+   "total": 29
+  },
+  "image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-06.jpg"
+  ],
+  "tt_image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-tt-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-tt-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-tt-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-tt-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-tt-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-09/corner-drop-off-tt-06.jpg"
+  ],
+  "alt": [
+   "When your tween pulls away: a mom watches from her parked car as her 12-year-old son walks off toward school, backpack on one strap, without looking back.",
+   "From the back seat: her hand on the steering wheel as her son walks away down a tree-lined sidewalk.",
+   "Text slide: What she didn't say: I used to be the one you ran to at pickup.",
+   "In an upstairs hallway she stands with a laundry basket outside her son's closed door, a grey hoodie hanging on the doorknob.",
+   "Late at night in the kitchen her son talks with both hands from a stool while she listens by the toaster, a plate of toast between them.",
+   "She leans on the counter, chin in hand, listening while he laughs; the toaster pops up a second round of toast."
+  ]
  }
 ]

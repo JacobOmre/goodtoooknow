@@ -72,7 +72,8 @@ for d in os.listdir(mdir):
 json.dump(log, open(logp, "w"), indent=1)
 if not a.subdir and not os.path.exists(os.path.join(a.repo, ".nojekyll")): open(os.path.join(a.repo, ".nojekyll"), "w").close()
 g = lambda *c: subprocess.run(["git", "-C", a.repo, *c], check=True)
-g("add", "-A"); g("commit", "-m", f"Mom, Same. {today}: " + ", ".join(e["slug"] for e in out))
+g("add", "-A", "--", a.subdir or ".");   # shared repo: stage only this account's folder (2026-12-09)
+g("commit", "-m", f"Mom, Same. {today}: " + ", ".join(e["slug"] for e in out))
 subprocess.run(["git", "-C", a.repo, "pull", "--rebase", "--depth=50"], check=False)   # other jobs may share the repo
 subprocess.run(["git", "-C", a.repo, "-c", "push.negotiate=true", "push"], check=True)
 for e in out: print(json.dumps(e))
