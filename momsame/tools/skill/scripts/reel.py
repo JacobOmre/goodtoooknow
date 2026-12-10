@@ -222,7 +222,7 @@ def render(fr_obj, spec, fs, fe, subs, L, t):
             if WORDS and n < len(WORDS) and WORDS[n]:
                 said = sum(1 for w0, _ in WORDS[n] if w0 <= t + 0.05)
                 shown = round(len(sub.split()) * said / len(WORDS[n]))
-    img.alpha_composite(overlay(spec, f, t - fs[f], sub, sa, shown, card=fr_obj.last_zoom > 1.25))
+    img.alpha_composite(overlay(spec, f, t - fs[f], sub, sa, shown, card=fr_obj.last_zoom > 1.12))   # 2026-12-10: was 1.25; close-up frame 0 art reached the subtitles at zoom ~1.2
     return img.convert("RGB")
 
 

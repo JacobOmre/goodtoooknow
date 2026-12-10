@@ -19,5 +19,5 @@ Tested and rejected for this account: settle-bump after cuts, line boil, fast 2Ã
 6. **End:** last shot holds on the turn with a slow push, ~1.5 s after the last word.
 
 Focus points are in the drawing's own coordinates (0â€“1 across the artwork), also for padded 4:5 art.
-When the camera is zoomed past 1.25, the text automatically gets a flat paper card so art never runs under the copy.
+When the camera is zoomed past 1.12 (was 1.25 until 2026-12-10), the text automatically gets a flat paper card so art never runs under the copy.
 `examples/bedtime-repair-reel/post.json` is the reference setup.
