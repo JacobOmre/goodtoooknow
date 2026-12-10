@@ -372,8 +372,8 @@
   "date": "2026-12-10",
   "slug": "windscreen-hot-water",
   "topic": "Why you shouldn't pour hot water on a frozen windscreen (thermal shock) and what to do instead",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/windscreen-hot-water-v2.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/windscreen-hot-water-v2-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/windscreen-hot-water.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/windscreen-hot-water-cover.jpg",
   "sources": [
    "https://www.rac.co.uk/drive/advice/winter-driving/how-to-keep-your-windscreen-clear-in-winter/",
    "https://www.rac.co.uk/drive/news/motoring-news/are-you-damaging-your-car-windscreen",
@@ -395,14 +395,14 @@
    "total": 28,
    "applied": "Applied 12-10 fixes: 8 distinct compositions (car, thermometer, glass cross-section, chip close-up, inside-car dashboard, wiper switch, scraper sweep, clock); hook crack across the whole windscreen at 0.7 s with flash + shake; car ~85% of width on a snowy ground plane."
   },
-  "safe_zone": "tiktok+reels v2"
+  "safe_zone": "old layout (already posted before the fix)"
  },
  {
   "date": "2026-12-10",
   "slug": "why-sky-blue",
   "topic": "Why the sky is blue and sunsets are red (Rayleigh scattering)",
-  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/why-sky-blue-v2.mp4",
-  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/why-sky-blue-v2-cover.jpg",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/why-sky-blue.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/why-sky-blue-cover.jpg",
   "sources": [
    "https://spaceplace.nasa.gov/blue-sky/",
    "https://www.rmg.co.uk/discover/explore/why-is-the-sky-blue",
@@ -423,7 +423,7 @@
    "total": 26,
    "applied": "Applied 12-10 fixes: 8 compositions (landscape window, colour fan, wave panels, molecule pinball, eye dome, Earth/atmosphere diagram, sunset window, split CTA); hook = grey sky turns vivid blue as the beam bursts into scattered rays by 1.2 s; panels fill 92% width to y\u22481330."
   },
-  "safe_zone": "tiktok+reels v2"
+  "safe_zone": "old layout (already posted before the fix)"
  },
  {
   "date": "2026-12-10",
