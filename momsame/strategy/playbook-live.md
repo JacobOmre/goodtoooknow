@@ -26,6 +26,7 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - 2026-12-09: first 3 s – a camera glide to a new detail starts by ~3 s and the tension is stated before ~12 s (all three Reels held one composition for ~5 s).
 - 2026-12-10: frame 0 is a medium close-up (face + telling object fill the drawing) and a second drawing comes in by ~4–5 s (line 1). Review: both 12-09 Reels looked identical at 0.2/1/2.5/5 s; the pull-back alone doesn't read on a phone.
 - 2026-12-10: carousel slide 2 must work alone as a second hook (topic word + sharpest detail). Instagram may resurface a carousel showing slide 2 (Mosseri via Uppbeat, 2026-11-03).
+- 2026-12-10: captions – no '#' anywhere except the 5 hashtags (Buffer/Instagram parsed 'Fact Sheet #73' as a 6th hashtag). Carousel slides whose art fills the top: regenerate with 'top 45% empty paper' rather than set copy over a face.
 
 ## Lessons from data
 - 2026-12-09 (day 1, provisional): Instagram Reels 138–688 views; shortest Reel (29.5 s, touched-out) best on views, completion and likes. TikTok 0–1 views on all 8 posts – distribution problem, not content. IG carousels report 0 (metric availability unclear).

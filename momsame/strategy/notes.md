@@ -7,3 +7,7 @@
 - 2026-12-09: sick-day-sorry Reel 21:00 IG+TT – preschool (3), separated co-parents, sick day vs work; opening arm B ("Please don't be a fever."); 31.5 s; self-review 28.
 - 2026-12-09: corner-drop-off carousel 01:30 (12-10) IG+TT – tween (12), first tween story; slide 1 "When your tween pulls away…"; send-line; self-review 29.
 - 2026-12-10 review: touched-out IG 1,427 views (growing); sick-day-sorry (B) 644 views, 16.2 s avg (51 %, best hold); formula-at-3am (A) 145 views, 11.1 s, 2 shares (first sends); IG carousels 0–2 reach (4/4); TikTok 0–1 on all. Fixes: close-up frame 0 + new drawing by ~5 s; carousel slide 2 as a second hook.
+- 2026-12-10: beige-plate-grandma Reel 13:00 IG+TT – toddler (3), grandparent nearby, feeding pressure (picky eater); opening arm B ("Please, not the picky eater talk."); 32.7 s / 73 words; close-up frame 0 + new drawing at 4.6 s; loop on "pasta"; send-line; self-review 28.
+- 2026-12-10: pumping-at-work-closet carousel 16:30 IG+TT – baby (5 mo), back to work; slide 1 "Pumping at work, week one…", slide 2 as second hook; turn = manager's note; self-review 29.
+- 2026-12-10: solo-mom-school-concert Reel 21:00 IG+TT – school age (7), solo mom, loneliness; opening arm A ("6:52 p.m. School winter concert."); 28.9 s / 73 words; new drawing at 3.7 s; loop "Did you get that?"; self-review 29.
+- 2026-12-10: second-pregnancy-trains carousel 01:30 (12-11) IG+TT – pregnancy (34 wk) + preschooler (4); slide 1 "Second pregnancy guilt…", slide 2 second hook; send-line; self-review 29.
