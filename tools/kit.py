@@ -212,11 +212,17 @@ def background(cr, t):
     cr.set_source(v); cr.paint()
 
 
+# Safe zone shared by TikTok and Instagram Reels (1080x1920): keep everything inside x 90-960, y 230-1600.
+# TikTok: right ~120 px action rail, bottom ~320 px description, top ~108 px tabs. Reels: top ~210 px, bottom ~310 px, right ~84 px.
+SAFE_CX = 525          # stage centre, nudged left of 540 to clear TikTok's right-hand buttons
+STAGE_SCALE = 0.86     # the 1000 px wide stage (x 40-1040) lands at x 95-955
+BRAND_Y = 236
+
 def brand(cr):
-    rrect(cr, W / 2 - 180, 144, 360, 72, 36); cr.set_source_rgba(*AMBER, 0.97); cr.fill()
-    text(cr, BRAND, W / 2, 192, 33, BG)
+    rrect(cr, SAFE_CX - 165, BRAND_Y, 330, 64, 32); cr.set_source_rgba(*AMBER, 0.97); cr.fill()
+    text(cr, BRAND, SAFE_CX, BRAND_Y + 43, 30, BG)
     if SPEC.get("handle"):                      # experiment "handle": e.g. "@goodtoooknow"
-        text(cr, SPEC["handle"], W / 2, 262, 30, WHITE, 0.75, outline=6)
+        text(cr, SPEC["handle"], SAFE_CX, BRAND_Y + 104, 30, WHITE, 0.75, outline=6)
 
 
 def caption(cr, t):
@@ -232,8 +238,8 @@ def caption(cr, t):
     widths = [cr.text_extents(w).x_advance for w in words]
     space = cr.text_extents(" ").x_advance
     total = sum(widths) + space * (len(words) - 1)
-    sc = min(1.0, 980 / total)
-    cr.save(); cr.translate(W / 2, SPEC.get("caption_y", 1390)); s = sc * (0.82 + 0.18 * p); cr.scale(s, s)
+    sc = min(1.0, 840 / total)                  # stays inside x 90-960 (TikTok/Reels safe zone)
+    cr.save(); cr.translate(SAFE_CX, SPEC.get("caption_y", 1370)); s = sc * (0.82 + 0.18 * p); cr.scale(s, s)
     x = -total / 2
     for (wt, w, col), ww in zip(ch, widths):
         on = t >= wt
@@ -295,7 +301,8 @@ def frame(cr, t, draw):
     z *= 1 + 0.045 * eo(prog(t, last, last + 4.0))
     sy += 7 * math.sin(t * 1.4) + SPEC.get("stage_dy", -45); sx += 4 * math.sin(t * 0.9)   # stage sits a bit higher, clear of captions
     cr.push_group()
-    cr.save(); cr.translate(W / 2 + sx, 900 + sy); cr.scale(z, z); cr.translate(-W / 2, -900)
+    zs = z * SPEC.get("stage_scale", STAGE_SCALE)
+    cr.save(); cr.translate(SAFE_CX + sx, 900 + sy); cr.scale(zs, zs); cr.translate(-W / 2, -900)
     import sys
     draw(cr, t, i, lt, sys.modules[__name__])
     cr.restore()

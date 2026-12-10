@@ -10,7 +10,7 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - Posting slots (Oslo): 13:00, 16:00, 19:00, 21:00. (user, 2026-12-07)
 - Posting mode: auto (user, 2026-12-07: publish 4 a day without approval)
 - Platforms: Instagram reel + TikTok, same video, same slot. TikTok caption: searchable first sentence, 1 fact, CTA, Sources/Voiceover line, 5 hashtags incl. #learnontiktok. (user, 2026-12-07)
-- Captions at y≈1390 (not 1450) so they clear TikTok's bottom UI. (2026-12-07)
+- Shared TikTok + Reels safe zone (user, 2026-12-10): everything inside x 90–960, y 230–1600 of 1080×1920. tools/kit.py does it automatically: stage scaled 0.86 around x=525 (clear of TikTok's right-hand button rail), brand pill at y 236 (below IG's top bar), captions at y≈1370, max width 840. Draw scenes in the usual 1000 px stage (x 40–1040); never place art outside the stage. Check stills against the safe zone before rendering.
 - Voice: ElevenLabs Alice, eleven_v4. (user, 2026-12-07)
 
 ## Craft rules (from daily reviews)
