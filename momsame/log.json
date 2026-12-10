@@ -356,5 +356,160 @@
    "Late at night in the kitchen her son talks with both hands from a stool while she listens by the toaster, a plate of toast between them.",
    "She leans on the counter, chin in hand, listening while he laughs; the toaster pops up a second round of toast."
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "beige-plate-grandma",
+  "format": "reel",
+  "topic": "Picky eater toddler and a grandparent's comment at Sunday lunch",
+  "stage": "toddler (3)",
+  "category": "feeding-pressure",
+  "sources": [
+   "https://healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Picky-Eaters.aspx",
+   "https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/"
+  ],
+  "experiment": {
+   "id": "opening",
+   "arm": "B"
+  },
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 4,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "total": 28,
+   "applied": "Close-up frame 0 (face + pasta bowl fill the drawing) with the picky-eater line readable at 0.0 s; new drawing at 4.6 s; 31 s / 73 words; arm B opening (her unsaid thought); loop ending on 'pasta'; send-line to a named recipient. Minor: Theo's bowl in the last frame shows extra veg \u2013 camera kept on faces."
+  },
+  "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/beige-plate-grandma.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/beige-plate-grandma-cover.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "pumping-at-work-closet",
+  "format": "carousel",
+  "topic": "Pumping at work in a supply closet in the first week back",
+  "stage": "baby (5 months)",
+  "category": "back-to-work",
+  "sources": [
+   "https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers",
+   "https://www.dol.gov/agencies/whd/pump-at-work/faqs",
+   "https://www.healthline.com/health/parenting/pumping-diaries-first-day-back",
+   "https://www.romper.com/p/10-things-i-needed-when-i-was-pumping-at-work-but-was-too-afraid-to-ask-for-75314"
+  ],
+  "experiment": null,
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 4,
+   "restraint": 5,
+   "visual": 5,
+   "accuracy": 5,
+   "total": 29,
+   "applied": "Slide 2 works alone as a second hook ('Three minutes into pumping, someone tries the handle'); topic phrase in slide 1, alt text, caption line 1, hashtag and TikTok title; slide 6 art regenerated so the turn's text sits clear of the face."
+  },
+  "image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-06.jpg"
+  ],
+  "tt_image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-tt-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-tt-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-tt-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-tt-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-tt-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/pumping-at-work-closet-tt-06.jpg"
+  ],
+  "alt": [
+   "Pumping at work: a mom in a terracotta blouse sits on a folding chair in a cramped office supply closet, a closed breast-pump bag on her knees, looking at the door with a paper sign taped to it.",
+   "Close-up: her hand presses the lock button on the closet door handle; a blank paper sign is taped above.",
+   "She sits in the closet holding up a small bottle with a little milk in it, looking tired; a closed laptop rests on a box beside her.",
+   "Text slide: What she didn't say out loud: I feel like I'm hiding to feed my own baby.",
+   "She stands surprised in the closet doorway: a lamp glows on a shelf, a pink cushion sits on the chair and a small white fridge stands on the floor.",
+   "She sits on the cushioned folding chair reading a small terracotta sticky note with a teary smile, a lamp glowing on the shelf beside her."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "solo-mom-school-concert",
+  "format": "reel",
+  "topic": "Single mom alone at the school concert where everyone came in pairs",
+  "stage": "school age (7)",
+  "category": "solo-parenting-loneliness",
+  "sources": [
+   "https://www.mumsnet.com/talk/lone_parents/4933402-i-never-feel-lonely",
+   "https://www.scarymommy.com/lifestyle/school-mom-squad-single-parent",
+   "https://widda.org/web/topic/1055-being-the-only-single-parent-and-sticking-out-like-a-sore-thumb/"
+  ],
+  "experiment": {
+   "id": "opening",
+   "arm": "A"
+  },
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "total": 29,
+   "applied": "Close-up frame 0 (face + phone), topic 'single mom at the school concert' on screen at 0.0 s; new drawing at 3.7 s; 28.9 s / 73 words; arm A opening (time + detail); loop on 'Did you get that?'. Subtitle cards on zoomed frames (kit fix)."
+  },
+  "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/solo-mom-school-concert.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/solo-mom-school-concert-cover.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "second-pregnancy-trains",
+  "format": "carousel",
+  "topic": "Second pregnancy guilt toward the firstborn",
+  "stage": "pregnancy (34 weeks) + preschooler (4)",
+  "category": "guilt-second-child",
+  "sources": [
+   "https://www.romper.com/p/the-most-surprising-emotion-in-a-second-pregnancy-guilt-16978649",
+   "https://www.romper.com/p/pregnant-with-your-second-child-but-worried-about-your-first-15768518",
+   "https://theeverymom.com/second-child-guilt/",
+   "https://www.scarymommy.com/no-longer-be-my-only-child"
+  ],
+  "experiment": null,
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "total": 29,
+   "applied": "Slide 2 is a standalone second hook ('34 weeks pregnant with her second, she counts the lasts'); slide 1 and 6 art regenerated with clear copy space; loop from 'play trains' to the wagon 'for Baby'; send-line to a named recipient."
+  },
+  "image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-06.jpg"
+  ],
+  "tt_image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-tt-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-tt-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-tt-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-tt-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-tt-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-10/second-pregnancy-trains-tt-06.jpg"
+  ],
+  "alt": [
+   "Second pregnancy guilt: a heavily pregnant mom sits on the edge of a pink sofa, hand on her bump, as her four-year-old son kneels by a wooden train track and holds a toy engine up to her.",
+   "At bedtime she sits on the edge of her son's bed with a picture book, her bump resting on her lap; he listens from under the blanket.",
+   "Text slide: What she didn't say out loud: What if I can't love two the way I love one?",
+   "The boy plays alone with the train on the rug while his mom rests on the sofa behind him, eyes closed.",
+   "Mom and son build the wooden train track together on a round kitchen table, she seated on a chair, laughing.",
+   "At the kitchen table her son proudly adds a tiny wagon to the back of the wooden train while she smiles across the table, hand on her bump."
+  ]
  }
 ]
