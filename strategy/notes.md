@@ -47,3 +47,9 @@
 - moon-drifting-away (space-nature, A, 29.9 s): IG 133 / 115, avg 9.5 s, 3 likes; TT 273, 14 likes, 1 comment, 1 share, avg 6.5 s.
 - nosebleed-head-back (body, B, 27.7 s): IG 110 / 102, avg 6.6 s; TT 248, 7 likes, 2 shares, avg 7.0 s.
 - leftovers-safety-rules carousel: Instagram post failed, "flagged as potential spam"; TT posted.
+
+## 2026-12-10 new reels
+- windscreen-hot-water (safety, B, 28.4 s, self-review 28): 13:00 IG + TT. Applied: 8 compositions, full-screen crack at 0.7 s.
+- why-sky-blue (space-nature, A, 28.7 s, self-review 26): 16:00 IG + TT. Applied: 8 compositions, grey→blue sky burst by 1.2 s.
+- a4-paper-ratio (design-history, A, 29.2 s, self-review 27): 19:00 IG + TT. Applied: 8 compositions, fold-and-match at 0.4–1.8 s.
+- brain-freeze-fix (body, B, 28.1 s, self-review 28): 21:00 IG + TT. Applied: 8 compositions, bite + frost + pain bolts at 0.65 s.
