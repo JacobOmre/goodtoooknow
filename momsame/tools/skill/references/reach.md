@@ -18,6 +18,9 @@ Re-check every 3rd day in the daily review (1–2 searches) and update this file
 | TikTok photo posts compete in the same For You feed as videos; small accounts report similar or higher reach for carousels. Buffer can't add TikTok's auto music, so ours go out silent. | Keep TikTok photo carousels; experiment later with a slideshow-video version with our piano bed (backlog: `tt-carousel-video`). |
 | Instagram trial reels (shown to non-followers first) can be scheduled in Buffer's app, but not through the Buffer tool we use. | Not used by the automation. The owner can use it manually. |
 
+| 2026-12-10: Mosseri (Colin and Samir interview, via Uppbeat 2026-11-03): sends per reach is "probably one of the most important metrics" for a new creator; every post gets a fair first test; carousels with music can appear in the Reels viewer; a carousel someone scrolled past may come back showing slide 2. Third-party summary, not official. | Write for sends. Slide 2 must work as a second hook. Our silent (Buffer) IG carousels likely miss the Reels viewer – owner can add music by hand; see playbook-live data. |
+| 2026-12-10: Uppbeat (Mosseri, Nov 2026) says Instagram "leans on watch time less than its competitors"; SocialPilot (Sep 2026, partly unsourced) still ranks watch/completion first for Reels. The sources disagree. | Keep both: short Reels for completion, the turn written for sends. |
+
 ## Hook rules (first 3 seconds)
 1. **On-screen line = topic + tension, ≤ 7 words, readable at frame 0**, and it contains the plain words a mom would search
    ("Mental load at 9:40 p.m.", "Touched out at bath time", "Daycare drop-off tears"). Poetic is fine as long as the topic word is in it.

@@ -6,3 +6,4 @@
 - 2026-12-09: old-coat-wristband carousel 16:30 IG+TT – toddler (2), two-parent, identity/matrescence; slide 1 "Losing yourself in motherhood…"; turn = she does one thing for herself; self-review 27.
 - 2026-12-09: sick-day-sorry Reel 21:00 IG+TT – preschool (3), separated co-parents, sick day vs work; opening arm B ("Please don't be a fever."); 31.5 s; self-review 28.
 - 2026-12-09: corner-drop-off carousel 01:30 (12-10) IG+TT – tween (12), first tween story; slide 1 "When your tween pulls away…"; send-line; self-review 29.
+- 2026-12-10 review: touched-out IG 1,427 views (growing); sick-day-sorry (B) 644 views, 16.2 s avg (51 %, best hold); formula-at-3am (A) 145 views, 11.1 s, 2 shares (first sends); IG carousels 0–2 reach (4/4); TikTok 0–1 on all. Fixes: close-up frame 0 + new drawing by ~5 s; carousel slide 2 as a second hook.
