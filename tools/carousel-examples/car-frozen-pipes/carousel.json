@@ -1,0 +1,89 @@
+{
+ "slug": "frozen-pipes-prevent-thaw",
+ "category": "everyday-science",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "BEFORE THE NEXT BIG FREEZE",
+   "title": [
+    "STOP YOUR PIPES",
+    "FREEZING"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "blue",
+   "size": 112,
+   "art_y": 840,
+   "art_size": 540,
+   "sub": "*5 easy fixes* + how to thaw safely",
+   "sub_y": 1170
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "blue",
+   "title": "Let a tap *drip*",
+   "body": "On freezing nights, let cold water trickle from a tap fed by exposed pipes. Moving water helps stop them *freezing*."
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "blue",
+   "title": "Open the *cupboard doors*",
+   "body": "Let warm room air reach the pipes under kitchen and bathroom *sinks*."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "amber",
+   "title": "Keep the heating *on*",
+   "body": "Same setting day and night. Going away? Don't set it below *55°F (about 13°C)*."
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "blue",
+   "title": "*Insulate* exposed pipes",
+   "body": "Lofts, basements, garages and crawl spaces: insulate *hot and cold* pipes."
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "blue",
+   "title": "*Unhook* garden hoses",
+   "body": "Drain them and store them inside for the winter."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "green",
+   "title": "Only a *trickle*? It may be frozen",
+   "body": "Keep the tap open and warm the pipe with a *hair dryer*, an electric heating pad or towels soaked in hot water."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "red",
+   "title": "*Never* use a flame",
+   "body": "No blowtorch, propane or kerosene heater, or any open flame. Can't find or reach the frozen part? *Call a plumber*."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* before the big freeze.",
+   "body": "Send it to someone in their *first home*.",
+   "follow": "Follow @goodtoooknow for more"
+  }
+ ],
+ "sources": [
+  "American Red Cross: Frozen pipes fact sheet (via Outagamie County, WI)",
+  "International Code Council: Building Safety Month winter water safety brochure (2023)",
+  "Indiana Office of Utility Consumer Counselor: Preventing frozen pipes",
+  "AccuWeather: How homeowners can prevent pipes from freezing"
+ ],
+ "post": {
+  "instagram": "How to stop your pipes freezing, and how to thaw one safely. On freezing nights, let cold water drip from a tap fed by exposed pipes, open the cupboard doors under sinks so warm air reaches the plumbing, and keep the heating at the same setting day and night. If you go away, the American Red Cross says not to set it below 55°F (about 13°C). Insulate pipes in lofts, basements and garages, and unhook garden hoses.\n\nIf you turn on a tap and only a trickle comes out, a pipe may be frozen. Keep the tap open and warm the pipe with a hair dryer, an electric heating pad or towels soaked in hot water. Never use a blowtorch or any open flame. If you can't find or reach the frozen part, call a licensed plumber.\n\nSave this, and send it to someone in their first home.\n\nSources: American Red Cross; International Code Council; Indiana OUCC.\n\n#goodtoknow #frozenpipes #winterhome #homemaintenance #wintertips",
+  "tiktok": "How to stop your pipes freezing: drip a tap, open the cupboard doors under sinks, keep the heating on and never thaw a pipe with a flame. Save this before the next big freeze.\n\nSources: American Red Cross; International Code Council; Indiana OUCC.\n\n#goodtoknow #learnontiktok #frozenpipes #winterhome #lifehacks",
+  "tiktok_title": "Stop your pipes freezing this winter"
+ }
+}

@@ -53,3 +53,15 @@
 - why-sky-blue (space-nature, A, 28.7 s, self-review 26): 16:00 IG + TT. Applied: 8 compositions, grey→blue sky burst by 1.2 s.
 - a4-paper-ratio (design-history, A, 29.2 s, self-review 27): 19:00 IG + TT. Applied: 8 compositions, fold-and-match at 0.4–1.8 s.
 - brain-freeze-fix (body, B, 28.1 s, self-review 28): 21:00 IG + TT. Applied: 8 compositions, bite + frost + pain bolts at 0.65 s.
+
+## 2026-12-10 carousels vs reels (Buffer metrics as of 12-10 ~13:40 UTC)
+- carbon-monoxide-signs (carousel, 12-08 20:15): TT 1,202 views / 235 reach, 5 likes, 2 shares, avg 3.1 s (most-viewed post on the account; views ≫ reach = people swiping back through slides); IG no metrics.
+- choking-adult-first-aid (carousel, 12-08 17:30): TT 686 views / 225 reach, 8 likes, avg 3.6 s; IG 1 view.
+- use-by-vs-best-before (carousel, 12-07 20:15): TT 630 views / 557 reach, 0 likes; IG 4 views.
+- scam-message-red-flags (carousel, 12-09 17:30): TT 21 views so far (partial sync); IG no metrics.
+- leftovers-safety-rules (carousel, 12-09 20:15): TT 273 views, 2 likes, 1 share; IG failed ("flagged as potential spam").
+- Reels for comparison: TT 244–295 views each (moon best: 14 likes); IG 110–211 views. On TT, safety carousels get 2.5–5× a reel's views; IG carousel metrics still ~0 (likely not reported for image posts). Keep safety/how-to topics with a "send to parents" angle.
+
+## 2026-12-10 new carousels
+- stroke-signs-fast (body/safety, 9 slides, F.A.S.T. letter tiles + generic faces): 17:30 IG + TT.
+- frozen-pipes-prevent-thaw (everyday-science, seasonal, 9 slides): 20:15 IG + TT. IG captions kept plain (leftovers IG post was flagged as spam on 12-09).

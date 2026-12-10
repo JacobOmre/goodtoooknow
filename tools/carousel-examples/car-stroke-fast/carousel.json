@@ -1,0 +1,93 @@
+{
+ "slug": "stroke-signs-fast",
+ "category": "body",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "THE 4 CHECKS THAT BUY TIME",
+   "title": [
+    "SPOT A STROKE",
+    "F.A.S.T."
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "red",
+   "size": 120,
+   "art_y": 830,
+   "art_size": 540,
+   "sub": "Learn it once. *It could save a life.*",
+   "sub_y": 1170
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "letter": "F",
+   "color": "red",
+   "title": "*Face:* ask them to smile",
+   "body": "Does one side of the face *droop*? The smile may look uneven."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "letter": "A",
+   "color": "red",
+   "title": "*Arms:* ask them to lift both",
+   "body": "Can they keep both arms up? Or does one *drift down*?"
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "letter": "S",
+   "color": "red",
+   "title": "*Speech:* ask them to repeat a phrase",
+   "body": "Is it *slurred*, strange or hard to understand?"
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "letter": "T",
+   "color": "red",
+   "title": "*Time* to call *999* or *911*",
+   "body": "Call an ambulance right away. Don't drive them to hospital yourself."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "amber",
+   "title": "Also watch for *sudden*:",
+   "body": "Loss of balance, blurred or lost vision, numbness on one side, or a *severe headache* with no known cause."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "amber",
+   "title": "*Note the time* it started",
+   "body": "Tell the ambulance crew when the first sign appeared. It helps doctors choose the *right treatment*."
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "green",
+   "title": "Signs went away? *Still call.*",
+   "body": "Symptoms that stop after a few minutes can be a *mini-stroke* (TIA). Get help straight away."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS*. You'll want it in a hurry.",
+   "body": "Send it to your *parents* and *grandparents*.",
+   "follow": "Follow @goodtoooknow for more"
+  }
+ ],
+ "sources": [
+  "NHS: Stroke symptoms (nhs.uk/conditions/stroke/symptoms)",
+  "CDC: Signs and Symptoms of Stroke",
+  "American Stroke Association: Stroke symptoms, act F.A.S.T.",
+  "British Red Cross: First aid for stroke"
+ ],
+ "post": {
+  "instagram": "How to spot a stroke: remember F.A.S.T. Face: ask them to smile. Does one side droop? Arms: can they lift both arms and keep them up? Speech: is it slurred or strange? Time: call 999 (UK) or 911 (US) straight away.\n\nOther sudden signs include loss of balance, blurred or lost vision, numbness on one side of the body and a severe headache with no known cause. Note the time the first symptom appeared, don't drive them to hospital yourself, and call even if the signs go away: that can be a mini-stroke (TIA).\n\nSave this, and send it to your parents and grandparents.\n\nSources: NHS; CDC; American Stroke Association; British Red Cross.\n\n#goodtoknow #stroke #strokeawareness #firstaid #healthtips",
+  "tiktok": "How to spot a stroke: F.A.S.T. Face drooping, Arm weakness, Speech difficulty, Time to call 999 or 911. Note the time it started and call even if the signs go away. Save this and send it to your parents.\n\nSources: NHS; CDC; American Stroke Association.\n\n#goodtoknow #learnontiktok #stroke #firstaid #healthtips",
+  "tiktok_title": "How to spot a stroke: F.A.S.T."
+ }
+}
