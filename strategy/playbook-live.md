@@ -26,9 +26,14 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - Hook has a visible event at 0.6–1.2 s (drop, chop, splash, pulse + SFX) and a second change by ~2.5 s; the cover frame alone is not the hook. Evidence: 12-07 TT avg watch 4.7–7.4 s (13–22 %) and 12-08 reels showed the same frame at 0.2/1/2.5 s. (2026-12-09)
 - The concrete number or "aha" visual lands by ~4–6 s (line 1–2), not in the second half. (2026-12-09)
 - Use k.floor() (or a drawn ground: road, water, board) on every scene; no figure floats over bare navy below y≈1100. (2026-12-09)
+- ≥ 5 distinct compositions per reel (wide → close-up/cut-away → diagram → comparison → result); never the same drawing at the same scale for > 3 lines. Evidence: 12-09 ice and finger reels showed one drawing on 6/7 sampled frames. (2026-12-10)
+- Hook event by 0.8 s must change ≥ 30 % of the frame (crack, split, fold, flash), not a small nudge. Evidence: 12-09 manhole/onion 1 s frame ≈ 0.2 s frame. (2026-12-10)
+- Hero ≥ 70 % of frame width; stage filled to y≈1320 (supersedes 65 %). (2026-12-10)
 
 ## Lessons from data
 - Early read (18–24 h, n=4 reels): IG viewers watch ~2× longer than TT (9–14 s vs 5–7 s). TT gives every reel the same ~250-view test pool; none broke out. Lightning (usable rule + number) was best on IG and got the only share/save. Not yet a rule. (2026-12-09)
+
+- Day 4 (n=8 reels with IG data): IG 100–210 views per reel, TT capped ~250. Usable rule + number (lightning) and 'wait, really?' facts (moon: 14 TT likes) lead; 38.6 s plane reel had the lowest IG watch % (15 %). Shorter reels keep the same absolute watch time. (2026-12-10)
 
 ## Tried, didn't win
 (none yet)

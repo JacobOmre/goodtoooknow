@@ -40,3 +40,10 @@
 ## 2026-12-09 new carousels
 - scam-message-red-flags (safety, 9 slides): 17:30 IG + TT. Art scaled up ~1.3× vs earlier carousels.
 - leftovers-safety-rules (everyday-science, 9 slides, seasonal Christmas hook): 20:15 IG + TT.
+
+## 2026-12-10 (review of 2026-12-08 reels, Buffer synced 12-09 ~11:50–12:16 UTC; 12-09 reels not synced)
+- earthquake-doorway-myth-v4 (safety, B, 34.1 s): IG 118 / 101, avg 11.2 s, 1 like; TT views unsynced, avg 10.7 s.
+- plane-windows-v4 (design-history, A, 38.6 s): IG 111 / 99, avg 6.0 s (15 %, lowest); TT 247, 6 likes, avg 7.2 s.
+- moon-drifting-away (space-nature, A, 29.9 s): IG 133 / 115, avg 9.5 s, 3 likes; TT 273, 14 likes, 1 comment, 1 share, avg 6.5 s.
+- nosebleed-head-back (body, B, 27.7 s): IG 110 / 102, avg 6.6 s; TT 248, 7 likes, 2 shares, avg 7.0 s.
+- leftovers-safety-rules carousel: Instagram post failed, "flagged as potential spam"; TT posted.
