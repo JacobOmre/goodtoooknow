@@ -205,13 +205,13 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 28,
-   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33–39 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object ≥ 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
+   "applied_today": "Applied 12-08 fixes: 74 words / 29.9 s (was 33\u201339 s); every scene on a stage (starfield + Earth horizon or lunar ground) with hero object \u2265 60% width; hook keyword line 120 px; no bare number on navy (3.8 cm sits on a ruler, 2.5 s on a stopwatch in the laser scene)."
   }
  },
  {
   "date": "2026-12-08",
   "slug": "nosebleed-head-back",
-  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10–15 min",
+  "topic": "Nosebleed first aid: lean forward, don't tilt head back, pinch soft part 10\u201315 min",
   "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back.mp4",
   "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-08/nosebleed-head-back-cover.jpg",
   "sources": [
@@ -232,7 +232,7 @@
    "shareability": 5,
    "accuracy": 5,
    "total": 29,
-   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600–1340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10–15 min, help sign for 15+)."
+   "applied_today": "Applied 12-08 fixes: 74 words / 27.7 s; head + shoulders fill y 600\u20131340 (no dead band above captions), close-up nose fills the frame; hook keyword line 122 px; numbers on visuals (clock for 10\u201315 min, help sign for 15+)."
   }
  },
  {
@@ -268,13 +268,13 @@
    "shareability": 4,
    "accuracy": 5,
    "total": 26,
-   "applied": "Hook beat: lid hovers on the cover frame, slams into the hole at 0.85 s, flips on edge and sticks at 1.6-2.9 s; the square drops through at 6.4 s; 3D road plane fills every scene to y≈1320."
+   "applied": "Hook beat: lid hovers on the cover frame, slams into the hole at 0.85 s, flips on edge and sticks at 1.6-2.9 s; the square drops through at 6.4 s; 3D road plane fills every scene to y\u22481320."
   }
  },
  {
   "date": "2026-12-09",
   "slug": "onion-tears",
-  "topic": "Why onions make you cry (cell damage → enzymes → syn-propanethial-S-oxide gas) and the sharp-knife / chill fix",
+  "topic": "Why onions make you cry (cell damage \u2192 enzymes \u2192 syn-propanethial-S-oxide gas) and the sharp-knife / chill fix",
   "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/onion-tears.mp4",
   "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-09/onion-tears-cover.jpg",
   "sources": [
@@ -320,7 +320,7 @@
    "shareability": 5,
    "accuracy": 5,
    "total": 27,
-   "applied": "Hook beat: splash + ice shards at 0.95 s, title flips DON'T PANIC → BREATHE FIRST at 2.2 s; 1-10-1 numbers land by 9 s; water body fills to y≈1350 on every scene."
+   "applied": "Hook beat: splash + ice shards at 0.95 s, title flips DON'T PANIC \u2192 BREATHE FIRST at 2.2 s; 1-10-1 numbers land by 9 s; water body fills to y\u22481350 on every scene."
   }
  },
  {
@@ -367,5 +367,113 @@
   "topic": "Leftovers food safety: 2 h to fridge, 2 days, steaming hot, reheat once, rice, defrost (FSA, FSS, NZ MPI)",
   "slides": 9,
   "media": "media/2026-12-09/carousels/leftovers-safety-rules/"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "windscreen-hot-water",
+  "topic": "Why you shouldn't pour hot water on a frozen windscreen (thermal shock) and what to do instead",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/windscreen-hot-water.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/windscreen-hot-water-cover.jpg",
+  "sources": [
+   "https://www.rac.co.uk/drive/advice/winter-driving/how-to-keep-your-windscreen-clear-in-winter/",
+   "https://www.rac.co.uk/drive/news/motoring-news/are-you-damaging-your-car-windscreen",
+   "https://www.aviva.co.uk/insurance/motor/car-insurance/knowledge-centre/defrost-windscreen/",
+   "https://www.racv.com.au/royalauto/transport/cars/best-way-to-remove-ice-from-windscreen.html"
+  ],
+  "category": "safety",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "B"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 4,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 28,
+   "applied": "Applied 12-10 fixes: 8 distinct compositions (car, thermometer, glass cross-section, chip close-up, inside-car dashboard, wiper switch, scraper sweep, clock); hook crack across the whole windscreen at 0.7 s with flash + shake; car ~85% of width on a snowy ground plane."
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "why-sky-blue",
+  "topic": "Why the sky is blue and sunsets are red (Rayleigh scattering)",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/why-sky-blue.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/why-sky-blue-cover.jpg",
+  "sources": [
+   "https://spaceplace.nasa.gov/blue-sky/",
+   "https://www.rmg.co.uk/discover/explore/why-is-the-sky-blue",
+   "https://www.weather.gov/fgz/SkyBlue"
+  ],
+  "category": "space-nature",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 4,
+   "payoff": 5,
+   "pacing": 4,
+   "visual_clarity": 4,
+   "shareability": 4,
+   "accuracy": 5,
+   "total": 26,
+   "applied": "Applied 12-10 fixes: 8 compositions (landscape window, colour fan, wave panels, molecule pinball, eye dome, Earth/atmosphere diagram, sunset window, split CTA); hook = grey sky turns vivid blue as the beam bursts into scattered rays by 1.2 s; panels fill 92% width to y\u22481330."
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "a4-paper-ratio",
+  "topic": "Why A4 paper has a square-root-of-2 ratio (ISO 216)",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/a4-paper-ratio.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/a4-paper-ratio-cover.jpg",
+  "sources": [
+   "https://www.cl.cam.ac.uk/~mgk25/iso-paper.html",
+   "https://mathsisfun.com/geometry/paper-sizes.html"
+  ],
+  "category": "design-history",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "A"
+  },
+  "review": {
+   "hook": 5,
+   "payoff": 5,
+   "pacing": 4,
+   "visual_clarity": 4,
+   "shareability": 4,
+   "accuracy": 5,
+   "total": 27,
+   "applied": "Applied 12-10 fixes: 8 compositions (fold, dimensions, \u221a2 vs square cut, A0 grid, A1\u2013A4 halving, 1922 stamp, copier, printer CTA); hook = the sheet folds in half at 0.4\u20130.9 s and the half swings up to fill the dashed A4 outline; desk plane fills the lower stage (sheet itself is portrait, ~48% width, so the desk + labels fill the rest)."
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "brain-freeze-fix",
+  "topic": "What causes brain freeze and how to stop it (press tongue to palate)",
+  "video_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/brain-freeze-fix.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/media/2026-12-10/brain-freeze-fix-cover.jpg",
+  "sources": [
+   "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
+   "https://my.clevelandclinic.org/health/diseases/21478-brain-freeze",
+   "https://www.sciencedaily.com/releases/2017/07/170703201454.htm"
+  ],
+  "category": "body",
+  "experiment": {
+   "id": "hook-style",
+   "arm": "B"
+  },
+  "review": {
+   "hook": 4,
+   "payoff": 5,
+   "pacing": 5,
+   "visual_clarity": 4,
+   "shareability": 5,
+   "accuracy": 5,
+   "total": 28,
+   "applied": "Applied 12-10 fixes: 8 compositions (head + cone, mouth cross-section, vessel clamp, vessel rebound, nerve signal, brain-vs-mouth cards, tongue press, water glass, slushie CTA); hook = bite at 0.3 s, then frost spreads over the forehead with three pain bolts + flash + shake at 0.65 s."
+  }
  }
 ]
