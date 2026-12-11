@@ -26,12 +26,17 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - 2026-12-09: first 3 s – a camera glide to a new detail starts by ~3 s and the tension is stated before ~12 s (all three Reels held one composition for ~5 s).
 - 2026-12-10: frame 0 is a medium close-up (face + telling object fill the drawing) and a second drawing comes in by ~4–5 s (line 1). Review: both 12-09 Reels looked identical at 0.2/1/2.5/5 s; the pull-back alone doesn't read on a phone.
 - 2026-12-10: carousel slide 2 must work alone as a second hook (topic word + sharpest detail). Instagram may resurface a carousel showing slide 2 (Mosseri via Uppbeat, 2026-11-03).
+- 2026-12-11: topic breadth – Reels pick near-universal moments (most moms of any stage have lived it); keep narrow situations for carousels. Evidence (n=7, provisional): only touched-out (1,090 reach) and sick-day-sorry (703) left the ~120-reach first test; both near-universal.
+- 2026-12-11: open question – the first spoken line poses a question/stake that only the last line answers (sick-day-sorry, 55 % hold: "Please don't be a fever.").
+- 2026-12-11: carousel slide 1 ≤ 12 words (quote/unsaid thought + topic word) over a close or medium image; prompts add "no wood grain".
 - 2026-12-10: captions – no '#' anywhere except the 5 hashtags (Buffer/Instagram parsed 'Fact Sheet #73' as a 6th hashtag). Carousel slides whose art fills the top: regenerate with 'top 45% empty paper' rather than set copy over a face.
 
 ## Lessons from data
 - 2026-12-09 (day 1, provisional): Instagram Reels 138–688 views; shortest Reel (29.5 s, touched-out) best on views, completion and likes. TikTok 0–1 views on all 8 posts – distribution problem, not content. IG carousels report 0 (metric availability unclear).
 
 - 2026-12-10 (day 2): IG Reels keep growing for 2+ days (touched-out 688 → 1,427). ≤ 31.5 s Reels hold 36–51 %, ≥ 37 s hold 26–31 % (n=5) – supports the 26–30 s rule. IG carousels: 4/4 at 0–2 reach – not recommended at all on a new account (silent carousels can't enter the Reels viewer). TikTok still 0–1 views on all 16 posts.
+
+- 2026-12-11 (day 3): IG Reels = first test of ~110–130 reach, then only near-universal topics break out (touched-out 1,090, sick-day 703 and growing, 55 % hold). Opening B ahead in 2/2 pairs (provisional). IG carousels 6/6 at 0–2 reach; TikTok 24/24 at 0–1 views.
 
 ## Tried, didn't win
 (none yet)

@@ -11,3 +11,4 @@
 - 2026-12-10: pumping-at-work-closet carousel 16:30 IG+TT – baby (5 mo), back to work; slide 1 "Pumping at work, week one…", slide 2 as second hook; turn = manager's note; self-review 29.
 - 2026-12-10: solo-mom-school-concert Reel 21:00 IG+TT – school age (7), solo mom, loneliness; opening arm A ("6:52 p.m. School winter concert."); 28.9 s / 73 words; new drawing at 3.7 s; loop "Did you get that?"; self-review 29.
 - 2026-12-10: second-pregnancy-trains carousel 01:30 (12-11) IG+TT – pregnancy (34 wk) + preschooler (4); slide 1 "Second pregnancy guilt…", slide 2 second hook; send-line; self-review 29.
+- 2026-12-11 review: sick-day-sorry IG 1,025 views (growing), 17.2 s avg (55 %); touched-out flat at 1,428; beige-plate (B) 168 / 12.6 s; solo-mom (A) 148 / 11.2 s; IG carousels 0–2 (6/6); TikTok 0–1 (24/24). Fixes: near-universal Reel topics, open question in line 1, carousel slide 1 ≤ 12 words.
