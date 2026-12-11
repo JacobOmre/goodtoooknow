@@ -29,11 +29,16 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - ≥ 5 distinct compositions per reel (wide → close-up/cut-away → diagram → comparison → result); never the same drawing at the same scale for > 3 lines. Evidence: 12-09 ice and finger reels showed one drawing on 6/7 sampled frames. (2026-12-10)
 - Hook event by 0.8 s must change ≥ 30 % of the frame (crack, split, fold, flash), not a small nudge. Evidence: 12-09 manhole/onion 1 s frame ≈ 0.2 s frame. (2026-12-10)
 - Hero ≥ 70 % of frame width; stage filled to y≈1320 (supersedes 65 %). (2026-12-10)
+- Safe-zone scale (0.86) shrinks everything: draw the hero ≥ 880 px wide in stage coordinates and check its width in screen pixels on the contact sheet. Evidence: 12-10 v2 heroes were 25–40 % of frame width. (2026-12-11)
+- No full-frame white wash: hook events are coloured bursts/rings + shake; any k.flash ≤ 0.15 s and ≤ 0.35 strength. Evidence: 3 of 4 12-10 reels showed a faded grey frame at 1 s. (2026-12-11)
+- Labels ≥ 44 px (stage) on solid pills, max 3 per scene. Evidence: 12-10 diagram labels rendered at ~15–20 px. (2026-12-11)
 
 ## Lessons from data
 - Early read (18–24 h, n=4 reels): IG viewers watch ~2× longer than TT (9–14 s vs 5–7 s). TT gives every reel the same ~250-view test pool; none broke out. Lightning (usable rule + number) was best on IG and got the only share/save. Not yet a rule. (2026-12-09)
 
 - Day 4 (n=8 reels with IG data): IG 100–210 views per reel, TT capped ~250. Usable rule + number (lightning) and 'wait, really?' facts (moon: 14 TT likes) lead; 38.6 s plane reel had the lowest IG watch % (15 %). Shorter reels keep the same absolute watch time. (2026-12-10)
+
+- Day 5 (12-09 reels, ~20 h): IG avg watch rose to 8.5–11.8 s (29–47 %) after the hook-event + early-number rules, vs 6–11 s (15–33 %) before; views still 130–150. Best: manhole (shortest, clearest 5-step progression). IG carousels: last 3 all rejected as "potential spam". (2026-12-11)
 
 ## Tried, didn't win
 (none yet)

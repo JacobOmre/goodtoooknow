@@ -65,3 +65,10 @@
 ## 2026-12-10 new carousels
 - stroke-signs-fast (body/safety, 9 slides, F.A.S.T. letter tiles + generic faces): 17:30 IG + TT.
 - frozen-pipes-prevent-thaw (everyday-science, seasonal, 9 slides): 20:15 IG + TT. IG captions kept plain (leftovers IG post was flagged as spam on 12-09).
+
+## 2026-12-11 (review of 2026-12-09 reels, Buffer synced 12-10 ~11:17–11:51 UTC; 12-10 reels not synced)
+- manhole-covers-round (design-history, A, ~25 s): IG 147 / 130, avg 11.8 s (47 %, best), 1 like; TT 10 views (partial), avg 3.8 s.
+- onion-tears (everyday-science, B, ~27 s): IG 135 / 124, avg 10.7 s (40 %); TT unsynced (0).
+- fall-through-ice (safety, B, ~30 s): IG 132 / 112, avg 11.0 s (37 %); TT 257, 5 likes, 1 share, avg 5.8 s.
+- wrinkly-fingers (body, A, ~29 s): IG 139 / 118, avg 8.5 s (29 %, one drawing all reel), 1 like; TT 95 (partial), 5 likes, avg 5.0 s.
+- IG carousels stroke-signs-fast and frozen-pipes-prevent-thaw (12-10) failed: "Instagram flagged this post as potential spam" (3rd and 4th in a row incl. leftovers). TT posted.
