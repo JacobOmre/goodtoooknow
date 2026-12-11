@@ -78,3 +78,18 @@
 - turkey-thaw-counter (safety, B, 29.5 s, self-review 27): 16:00. Seasonal (Christmas). Applied: big counter + turkey, red heat glow + cross at 0.75 s, 46–56 px pills.
 - spit-dont-rinse (body, B, 27.0 s, self-review 27): 19:00. Applied: tooth 1.8× close-up, water wave strips the fluoride coat at 0.75 s, 44–56 px pills.
 - tennis-balls-yellow (design-history, A, 29.8 s, self-review 28): 21:00. Applied: 980 px TV hero, grey screen bursts into colour at 0.75 s, 44–60 px pills.
+
+## 2026-12-11 carousels vs reels (Buffer metrics as of 12-11 ~10:18 TT / ~11:51 IG UTC)
+- carbon-monoxide-signs (12-08): TT 1,205 views / 1,125 reach, 5 likes, 2 shares, avg 3.1 s – still the account's top post.
+- choking-adult-first-aid (12-08): TT 717 / 588, 8 likes; IG 1 view.
+- leftovers-safety-rules (12-09): TT 418 / 216, 2 likes, 1 share; IG failed (spam flag).
+- scam-message-red-flags (12-09): TT 21 views (looks stalled/partial); IG 0.
+- stroke-signs-fast (12-10): TT 24 views (partial sync); IG failed (spam flag).
+- frozen-pipes-prevent-thaw (12-10): TT 0 (unsynced); IG failed (spam flag).
+- Reels same window: TT 244–296 views (brain freeze 249/10 likes, sky 244/6, windscreen 266); IG 57–148.
+- Takeaway: the best safety carousels (CO, choking, leftovers) still beat any reel on TT by 1.5–5×; IG carousels have now failed 3 in a row (leftovers, stroke, frozen pipes) while Mom, Same. IG carousels (6 slides, shorter captions) post fine.
+
+## 2026-12-11 new carousels
+- heating-myths-cost-money (everyday-science/money, 8 slides, myth→fact format, new body_hot colour so fixes are green): 17:30 IG + TT.
+- christmas-tree-fire-safety (safety, seasonal, 9 slides): 20:15 IG + TT.
+- IG spam-flag test: 8–9 slides kept, but captions shortened and hashtags cut to 4–5; watch whether IG still rejects.

@@ -1,0 +1,89 @@
+{
+ "slug": "heating-myths-cost-money",
+ "category": "everyday-science",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "BEFORE YOUR NEXT ENERGY BILL",
+   "title": [
+    "5 HEATING MYTHS",
+    "COSTING YOU"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "red",
+   "size": 116,
+   "art_y": 850,
+   "art_size": 560,
+   "sub": "...and what *experts* say instead",
+   "sub_y": 1160
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "red",
+   "title": "*Myth:* turn it up to warm up faster",
+   "body": "It won't heat any faster. A higher setting just heats to a hotter room and uses *more energy*.",
+   "body_hot": "red"
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "red",
+   "title": "*Myth:* low all day is cheaper",
+   "body": "Usually not: homes lose heat all day. Use a *timer*, on about 30 min before you get up.",
+   "body_hot": "green"
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "red",
+   "title": "*Myth:* one degree makes no difference",
+   "body": "22°C to 21°C could save about *£120 a year* in Great Britain. 18–21°C is comfortable for most people.",
+   "body_hot": "green"
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "red",
+   "title": "*Myth:* the sofa can go in front",
+   "body": "Blocked radiators trap heat. Keep furniture about *one radiator's width* away, and curtains off it.",
+   "body_hot": "green"
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "red",
+   "title": "*Myth:* switch off spare rooms fully",
+   "body": "Turn the valve down, not off. A little heat *stops damp* and mould building up.",
+   "body_hot": "green"
+  },
+  {
+   "kind": "point",
+   "n": null,
+   "color": "green",
+   "title": "Free win: *curtains*",
+   "body": "Close curtains and blinds when it gets *dark*. Open them in daylight to let the sun in."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* before your next bill.",
+   "body": "Send it to the one who *cranks the thermostat*.",
+   "follow": "Follow @goodtoooknow for more"
+  }
+ ],
+ "sources": [
+  "Energy Saving Trust: Heating controls (updated 28 Sep 2026)",
+  "Energy Saving Trust: The most economical ways to use your central heating (updated 20 Nov 2026)",
+  "Energy Saving Trust: Five things to prepare your home for winter (updated 20 Nov 2026)",
+  "Citizens Advice: Heat your home efficiently",
+  "Which?: 7 common heating mistakes wasting your money (29 Oct 2026)",
+  "British Gas: Energy saving tips (citing Energy Saving Trust)"
+ ],
+ "post": {
+  "instagram": "Heating myths that cost you money. Turning the thermostat up doesn't heat your home any faster. Leaving the heating on low all day is usually not cheaper either, because homes lose heat all day: a timer that comes on about 30 minutes before you get up works better. The Energy Saving Trust says turning the thermostat down from 22°C to 21°C could save about £120 a year in Great Britain. Most people are comfortable at 18–21°C.\n\nKeep sofas about one radiator's width away from radiators, turn valves in spare rooms down rather than off (a little heat stops damp), and close the curtains when it gets dark.\n\nSave this, and send it to the one who cranks the thermostat.\n\nSources: Energy Saving Trust; Citizens Advice; Which?\n\n#goodtoknow #heatingtips #energybills #savemoney",
+  "tiktok": "Heating myths that cost you money: turning it up doesn't heat faster, low all day usually isn't cheaper, and 1°C lower could save about £120 a year. Save this before your next bill.\n\nSources: Energy Saving Trust; Citizens Advice; Which?\n\n#goodtoknow #learnontiktok #heatingtips #energybills #moneytips",
+  "tiktok_title": "5 heating myths costing you money"
+ }
+}

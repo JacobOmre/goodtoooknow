@@ -1,0 +1,89 @@
+{
+ "slug": "christmas-tree-fire-safety",
+ "category": "safety",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "BEFORE YOU PLUG IN THE LIGHTS",
+   "title": [
+    "IS YOUR TREE A",
+    "FIRE RISK?"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "red",
+   "size": 118,
+   "art_y": 870,
+   "art_size": 560,
+   "sub": "*7 checks* from fire safety experts",
+   "sub_y": 1185
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "blue",
+   "title": "Water it *every day*",
+   "body": "A dry tree catches fire fast. Check the water in the stand daily: a fresh tree *drinks a lot*."
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "red",
+   "title": "*3 feet* from any heat",
+   "body": "That's about *1 metre* from fireplaces, radiators, heaters, vents and candles."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "amber",
+   "title": "Check every *string of lights*",
+   "body": "Throw out any with *frayed wires*, cracked sockets or loose bulbs."
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "amber",
+   "title": "Don't chain *too many*",
+   "body": "Follow the label. North Carolina's fire marshal says *no more than 3* mini-light strings together."
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "blue",
+   "title": "Lights *off* at bedtime",
+   "body": "Turn the tree lights off before you go to bed or *leave home*."
+  },
+  {
+   "kind": "point",
+   "n": 6,
+   "color": "red",
+   "title": "*No* candles on the tree",
+   "body": "Never use lit candles on a tree. Keep candles 3 feet away, or go *flameless*."
+  },
+  {
+   "kind": "point",
+   "n": 7,
+   "color": "green",
+   "title": "Dry tree? *Get it out*",
+   "body": "Needles falling off when you touch it? Get rid of it *after Christmas* or as soon as it's dry."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* for the tree weekend.",
+   "body": "Send it to whoever *puts up the lights*.",
+   "follow": "Follow @goodtoooknow for more"
+  }
+ ],
+ "sources": [
+  "NIST: Holiday fire safety",
+  "North Carolina Office of State Fire Marshal: Christmas trees",
+  "Massachusetts Department of Fire Services: State Fire Marshal reminds residents of Christmas tree fire hazards (10 Dec 2025)",
+  "City of Raleigh: Winter holiday fire safety tips"
+ ],
+ "post": {
+  "instagram": "Christmas tree fire safety: 7 checks before you plug in the lights. A dry tree can catch fire fast, so check the water in the stand every day. Keep the tree at least 3 feet (about 1 metre) from fireplaces, radiators, heaters and vents, check every string of lights for frayed wires or broken bulbs, and turn the lights off before bed or when you leave home.\n\nNever put lit candles on a tree. Follow the label on how many light strings you can connect (North Carolina's fire marshal says no more than 3 mini-light strings), and get rid of the tree once the needles start falling off.\n\nSave this, and send it to whoever puts up the lights.\n\nSources: NIST; NC Office of State Fire Marshal; Massachusetts Dept of Fire Services.\n\n#goodtoknow #christmastree #firesafety #christmasdecor #homesafety",
+  "tiktok": "Christmas tree fire safety: water it every day, keep it 3 feet from heat, check your lights and switch them off at bedtime. Save this for the tree weekend.\n\nSources: NIST; NC Office of State Fire Marshal; Massachusetts Dept of Fire Services.\n\n#goodtoknow #learnontiktok #christmastree #firesafety #christmas",
+  "tiktok_title": "7 Christmas tree fire safety checks"
+ }
+}

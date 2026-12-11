@@ -128,7 +128,7 @@ def content(cr, i, n, slide, art):
             s = min(slide.get("art_size", 560), box_bot - box_top)
             art(cr, i, k, CW / 2, (box_top + box_bot) / 2, s, slide)
         if body:
-            rich(cr, body, body_y, 44, 900, (0.85, 0.9, 1.0), col, lh=1.3, bold=False)
+            rich(cr, body, body_y, 44, 900, (0.85, 0.9, 1.0), k.COLORS.get(slide.get("body_hot"), col), lh=1.3, bold=False)
     elif kind == "end":
         rich(cr, slide.get("title", "*SAVE THIS* for later"), 330, 96, 960, k.WHITE, k.AMBER, lh=1.08, outline=12)
         if not art or art(cr, i, k, CW / 2, 740, 420, slide) is False:
