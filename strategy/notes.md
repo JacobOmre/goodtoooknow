@@ -72,3 +72,9 @@
 - fall-through-ice (safety, B, ~30 s): IG 132 / 112, avg 11.0 s (37 %); TT 257, 5 likes, 1 share, avg 5.8 s.
 - wrinkly-fingers (body, A, ~29 s): IG 139 / 118, avg 8.5 s (29 %, one drawing all reel), 1 like; TT 95 (partial), 5 likes, avg 5.0 s.
 - IG carousels stroke-signs-fast and frozen-pipes-prevent-thaw (12-10) failed: "Instagram flagged this post as potential spam" (3rd and 4th in a row incl. leftovers). TT posted.
+
+## 2026-12-11 new reels (all 4 scheduled IG + TT, Buffer status scheduled)
+- moon-illusion-horizon (space-nature, A, 27.9 s, self-review 28): 13:00. Applied: 1000 px panels, moon snaps to real size + amber ring at 0.75 s (no white flash), 46–50 px pills.
+- turkey-thaw-counter (safety, B, 29.5 s, self-review 27): 16:00. Seasonal (Christmas). Applied: big counter + turkey, red heat glow + cross at 0.75 s, 46–56 px pills.
+- spit-dont-rinse (body, B, 27.0 s, self-review 27): 19:00. Applied: tooth 1.8× close-up, water wave strips the fluoride coat at 0.75 s, 44–56 px pills.
+- tennis-balls-yellow (design-history, A, 29.8 s, self-review 28): 21:00. Applied: 980 px TV hero, grey screen bursts into colour at 0.75 s, 44–60 px pills.

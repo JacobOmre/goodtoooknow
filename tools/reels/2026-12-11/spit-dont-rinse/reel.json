@@ -1,0 +1,180 @@
+{
+ "voice": "elevenlabs-alice",
+ "bpm": 110,
+ "tail": 0.9,
+ "cover_at": 0.15,
+ "lead_in": 0.35,
+ "slug": "spit-dont-rinse",
+ "topic": "Why you should spit, not rinse, after brushing your teeth (fluoride)",
+ "category": "body",
+ "experiment": {
+  "id": "hook-style",
+  "arm": "B"
+ },
+ "lines": [
+  {
+   "text": "Stop rinsing your mouth after you brush your teeth.",
+   "gap": 0.12,
+   "tag": "[thoughtful]"
+  },
+  {
+   "text": "Your toothpaste leaves a layer of fluoride on your teeth.",
+   "gap": 0.08
+  },
+  {
+   "text": "Rinse, and it goes straight down the sink.",
+   "gap": 0.12
+  },
+  {
+   "text": "So just spit out the extra, and leave the rest.",
+   "gap": 0.08
+  },
+  {
+   "text": "It keeps working, helping make your teeth stronger.",
+   "gap": 0.12
+  },
+  {
+   "text": "Same with mouthwash: don't use it straight after brushing.",
+   "gap": 0.08
+  },
+  {
+   "text": "Save it for another time, like after lunch.",
+   "gap": 0.12
+  },
+  {
+   "text": "Brush twice a day, for about 2 minutes.",
+   "gap": 0.12,
+   "say": "Brush twice a day, for about two minutes."
+  },
+  {
+   "text": "Send this to the person who rinses three times.",
+   "gap": 0.6
+  }
+ ],
+ "hot": {
+  "Stop": "red",
+  "rinsing": "red",
+  "fluoride": "blue",
+  "layer": "blue",
+  "Rinse,": "red",
+  "sink.": "red",
+  "spit": "green",
+  "extra,": "green",
+  "leave": "green",
+  "rest.": "green",
+  "stronger.": "green",
+  "mouthwash:": "amber",
+  "don't": "red",
+  "lunch.": "green",
+  "twice": "amber",
+  "2": "amber",
+  "minutes.": "amber",
+  "Send": "amber",
+  "three": "amber",
+  "times.": "amber"
+ },
+ "shakes": [
+  {
+   "line": 0,
+   "at": 0.7,
+   "dur": 0.3,
+   "amp": 10
+  },
+  {
+   "line": 2,
+   "at": 0.5,
+   "dur": 0.3,
+   "amp": 10
+  }
+ ],
+ "cues": [
+  {
+   "type": "impact",
+   "line": 0,
+   "at": 0.7
+  },
+  {
+   "type": "ding",
+   "line": 1,
+   "at": 0.8
+  },
+  {
+   "type": "whoosh",
+   "line": 2,
+   "at": 0.4
+  },
+  {
+   "type": "pop",
+   "line": 3,
+   "at": 0.6
+  },
+  {
+   "type": "ding",
+   "line": 4,
+   "at": 0.7
+  },
+  {
+   "type": "crack",
+   "line": 5,
+   "at": 0.9,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "line": 6,
+   "at": 0.5
+  },
+  {
+   "type": "pop",
+   "line": 7,
+   "at": 0.5
+  },
+  {
+   "type": "pop",
+   "line": 8,
+   "at": 0.2
+  }
+ ],
+ "sources": [
+  "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+  "https://www.kentcht.nhs.uk/leaflet/brushing-your-teeth/",
+  "https://www.oxfordhealth.nhs.uk/wp-content/uploads/2014/08/OH-055.19-Fluoride.pdf"
+ ],
+ "facts_checked": [
+  "NHS: spit out excess toothpaste; don't rinse, it washes away the concentrated fluoride",
+  "Kent NHS: spit, don't rinse; fluoride stays on teeth, helping make them stronger",
+  "NHS: don't use mouthwash straight after brushing; choose a different time, such as after lunch",
+  "NHS: brush twice a day for about 2 minutes",
+  "Adults: at least 1,350 ppm fluoride (NHS); 1,350-1,500 ppm (Kent, Oxford)"
+ ],
+ "post": {
+  "caption": "Should you rinse after brushing your teeth? NHS dentists say no: spit out the extra toothpaste and leave the rest. Rinsing with water washes away the concentrated fluoride left on your teeth, and that fluoride is what helps make them stronger. The same goes for mouthwash, even a fluoride one: use it at a different time, such as after lunch. Brush twice a day for about 2 minutes, last thing at night and one other time, with a toothpaste of at least 1,350 ppm fluoride.\n\nSend this to the person who rinses three times.\n\nSources: NHS; Kent Community Health NHS FT; Oxford Health NHS FT.\nVoiceover: AI",
+  "hashtags": [
+   "#goodtoknow",
+   "#spitdontrinse",
+   "#teeth",
+   "#dentaltips",
+   "#oralhealth",
+   "#fluoride"
+  ],
+  "tiktok_title": "Should you rinse after brushing your teeth?",
+  "tiktok": "Should you rinse after brushing your teeth? No: spit, don't rinse, so the fluoride stays on your teeth. And use mouthwash at a different time. Send this to the person who rinses three times.\nSources: NHS; Kent Community Health NHS FT. Voiceover: AI",
+  "tiktok_tags": [
+   "#goodtoknow",
+   "#learnontiktok",
+   "#spitdontrinse",
+   "#dentaltips",
+   "#teeth"
+  ]
+ },
+ "review": {
+  "hook": 4,
+  "payoff": 5,
+  "pacing": 5,
+  "visual_clarity": 4,
+  "shareability": 4,
+  "accuracy": 5,
+  "total": 27,
+  "applied": "Applied 12-11: tooth scaled 1.8× (close-up filling the panel); hook = water wave sweeps the fluoride coat off + red ring at 0.75 s, no white flash; labels 44–56 px pills; 8 compositions."
+ }
+}

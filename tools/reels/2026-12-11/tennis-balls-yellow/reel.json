@@ -1,0 +1,183 @@
+{
+ "voice": "elevenlabs-alice",
+ "bpm": 110,
+ "tail": 0.9,
+ "cover_at": 0.15,
+ "lead_in": 0.35,
+ "slug": "tennis-balls-yellow",
+ "topic": "Why tennis balls are yellow (colour TV, ITF 1972, Wimbledon 1986)",
+ "category": "design-history",
+ "experiment": {
+  "id": "hook-style",
+  "arm": "A"
+ },
+ "lines": [
+  {
+   "text": "Tennis balls are yellow because of colour TV.",
+   "gap": 0.12,
+   "tag": "[thoughtful]"
+  },
+  {
+   "text": "Until 1972, they were white, or sometimes black.",
+   "gap": 0.12,
+   "say": "Until nineteen seventy-two, they were white, or sometimes black."
+  },
+  {
+   "text": "But tennis was booming on colour TV,",
+   "gap": 0.02
+  },
+  {
+   "text": "and a white ball could vanish on screen.",
+   "gap": 0.12,
+   "cut": false
+  },
+  {
+   "text": "Research showed yellow was easier for viewers to see.",
+   "gap": 0.08
+  },
+  {
+   "text": "So in 1972, the rules brought in yellow balls.",
+   "gap": 0.12,
+   "say": "So in nineteen seventy-two, the rules brought in yellow balls."
+  },
+  {
+   "text": "Wimbledon stuck with white ones...",
+   "gap": 0.05
+  },
+  {
+   "text": "until 1986.",
+   "gap": 0.15,
+   "say": "until nineteen eighty-six.",
+   "cut": false
+  },
+  {
+   "text": "All so you could follow the ball at home.",
+   "gap": 0.08
+  },
+  {
+   "text": "Send this to whoever never misses a tennis final.",
+   "gap": 0.6
+  }
+ ],
+ "hot": {
+  "yellow": "amber",
+  "colour": "green",
+  "TV.": "green",
+  "1972,": "amber",
+  "white,": "white",
+  "black.": "blue",
+  "booming": "green",
+  "TV,": "green",
+  "vanish": "red",
+  "screen.": "red",
+  "easier": "green",
+  "see.": "green",
+  "balls.": "amber",
+  "white": "white",
+  "1986.": "amber",
+  "follow": "green",
+  "home.": "green",
+  "Send": "amber",
+  "final.": "amber"
+ },
+ "shakes": [
+  {
+   "line": 0,
+   "at": 0.7,
+   "dur": 0.3,
+   "amp": 10
+  },
+  {
+   "line": 7,
+   "at": 0.2,
+   "dur": 0.3,
+   "amp": 12
+  }
+ ],
+ "cues": [
+  {
+   "type": "impact",
+   "line": 0,
+   "at": 0.7
+  },
+  {
+   "type": "pop",
+   "line": 1,
+   "at": 0.6
+  },
+  {
+   "type": "whoosh",
+   "line": 3,
+   "at": 0.3
+  },
+  {
+   "type": "ding",
+   "line": 4,
+   "at": 0.8
+  },
+  {
+   "type": "impact",
+   "line": 5,
+   "at": 0.6,
+   "gain": 0.4
+  },
+  {
+   "type": "impact",
+   "line": 7,
+   "at": 0.2,
+   "gain": 0.45
+  },
+  {
+   "type": "pop",
+   "line": 8,
+   "at": 0.5
+  },
+  {
+   "type": "pop",
+   "line": 9,
+   "at": 0.2
+  }
+ ],
+ "sources": [
+  "https://m.itftennis.com/media/2280/balls-history-of-tennis-balls.pdf",
+  "https://en.wikipedia.org/wiki/Tennis_ball",
+  "https://www.nbcnewyork.com/news/sports/tennis/why-tennis-balls-are-yellow/5561395/"
+ ],
+ "facts_checked": [
+  "ITF/Wikipedia: before 1972 balls were white or sometimes black",
+  "ITF: 1972 yellow introduced into the rules, research showed more visible to TV viewers",
+  "AP: colour TV and growing interest in tennis in the late 1960s",
+  "AP (Wimbledon Compendium): white balls got stained green, sometimes almost impossible to see on TV",
+  "ITF/Wikipedia/AP: Wimbledon switched to yellow in 1986"
+ ],
+ "post": {
+  "caption": "Why are tennis balls yellow? Because of colour television. Until 1972 balls were white or sometimes black. As tennis grew on colour TV in the late 1960s, a white ball was hard to follow on screen, and research showed yellow was easier for viewers to see, so the International Tennis Federation brought yellow balls into the rules in 1972. Wimbledon kept white balls until 1986; they were getting stained green by the grass and were sometimes almost impossible to see on TV.\n\nSend this to whoever never misses a tennis final.\n\nSources: International Tennis Federation; Associated Press; Wikipedia.\nVoiceover: AI",
+  "hashtags": [
+   "#goodtoknow",
+   "#tennis",
+   "#tennisball",
+   "#sportshistory",
+   "#didyouknow",
+   "#tennisfacts"
+  ],
+  "tiktok_title": "Why tennis balls are yellow",
+  "tiktok": "Why are tennis balls yellow? Because of colour TV: white balls were hard to see on screen, so yellow came into the rules in 1972. Wimbledon held out until 1986. Send this to whoever never misses a tennis final.\nSources: ITF; Associated Press. Voiceover: AI",
+  "tiktok_tags": [
+   "#goodtoknow",
+   "#learnontiktok",
+   "#tennis",
+   "#sportshistory",
+   "#didyouknow"
+  ]
+ },
+ "review": {
+  "hook": 5,
+  "payoff": 5,
+  "pacing": 5,
+  "visual_clarity": 4,
+  "shareability": 4,
+  "accuracy": 5,
+  "total": 28,
+  "applied": "Applied 12-11: TV hero 980 px stage; hook = grey screen bursts into colour and the ball turns yellow at 0.75 s (amber ring, no white flash); labels 44–60 px pills; 9 compositions."
+ }
+}

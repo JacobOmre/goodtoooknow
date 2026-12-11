@@ -1,0 +1,175 @@
+{
+ "voice": "elevenlabs-alice",
+ "bpm": 110,
+ "tail": 0.9,
+ "cover_at": 0.15,
+ "lead_in": 0.35,
+ "slug": "moon-illusion-horizon",
+ "topic": "Why the Moon looks bigger near the horizon (the Moon illusion)",
+ "category": "space-nature",
+ "experiment": {
+  "id": "hook-style",
+  "arm": "A"
+ },
+ "lines": [
+  {
+   "text": "The huge Moon on the horizon is an illusion.",
+   "gap": 0.12,
+   "tag": "[thoughtful]"
+  },
+  {
+   "text": "It's the same size as when it's high in the sky.",
+   "gap": 0.08
+  },
+  {
+   "text": "Photos taken with the same zoom prove it.",
+   "gap": 0.08
+  },
+  {
+   "text": "Hold out your arm: your fingernail covers it, both times.",
+   "gap": 0.12
+  },
+  {
+   "text": "Your brain thinks the horizon is further away...",
+   "gap": 0.02
+  },
+  {
+   "text": "so it blows the Moon up to match.",
+   "gap": 0.12,
+   "cut": false
+  },
+  {
+   "text": "Even astronauts in orbit see the illusion.",
+   "gap": 0.08
+  },
+  {
+   "text": "And scientists still can't fully explain it.",
+   "gap": 0.15
+  },
+  {
+   "text": "Send this to whoever always photographs the Moon.",
+   "gap": 0.6
+  }
+ ],
+ "hot": {
+  "huge": "amber",
+  "Moon": "amber",
+  "illusion.": "red",
+  "same": "green",
+  "size": "green",
+  "zoom": "blue",
+  "prove": "green",
+  "fingernail": "amber",
+  "both": "green",
+  "times.": "green",
+  "brain": "blue",
+  "further": "amber",
+  "blows": "red",
+  "astronauts": "blue",
+  "orbit": "blue",
+  "can't": "red",
+  "explain": "red",
+  "Send": "amber",
+  "photographs": "amber"
+ },
+ "shakes": [
+  {
+   "line": 0,
+   "at": 0.45,
+   "dur": 0.35,
+   "amp": 12
+  },
+  {
+   "line": 5,
+   "at": 0.3,
+   "dur": 0.3,
+   "amp": 10
+  }
+ ],
+ "cues": [
+  {
+   "type": "impact",
+   "line": 0,
+   "at": 0.45
+  },
+  {
+   "type": "ding",
+   "line": 1,
+   "at": 0.9
+  },
+  {
+   "type": "pop",
+   "line": 2,
+   "at": 0.5
+  },
+  {
+   "type": "pop",
+   "line": 3,
+   "at": 0.9
+  },
+  {
+   "type": "whoosh",
+   "line": 5,
+   "at": 0.2
+  },
+  {
+   "type": "impact",
+   "line": 5,
+   "at": 0.3,
+   "gain": 0.4
+  },
+  {
+   "type": "ding",
+   "line": 7,
+   "at": 0.8,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "line": 8,
+   "at": 0.2
+  }
+ ],
+ "sources": [
+  "https://science.nasa.gov/earth/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+  "https://www.nationalgeographic.com/science/article/moon-illusion-explained-horizon-size-supermoon-space-science"
+ ],
+ "facts_checked": [
+  "NASA: photos prove the Moon is the same width near the horizon as high in the sky",
+  "NG: Moon always ~0.52 degrees, about a thumb tip at arm's length",
+  "NASA: outstretched index fingernail is about the same size as the Moon",
+  "NASA/NG: leading idea = brain perceives horizon as further away (flattened sky dome / Ponzo); NG: no one yet agrees",
+  "NASA: astronauts in orbit also see the Moon illusion",
+  "NASA: we don't really know / no rock-solid explanation"
+ ],
+ "post": {
+  "caption": "Why the Moon looks bigger on the horizon: it isn't. A rising Moon is the same width as the Moon high overhead, about half a degree of sky, roughly a fingertip at arm's length. Cameras with the same zoom show no difference at all. The leading idea is that your brain treats the horizon as further away than the sky overhead, so it scales the Moon up. People have argued about it since Aristotle, and there's still no agreed answer.\n\nTry it tonight with your fingertip, then send this to whoever always photographs the Moon.\n\nSources: NASA; National Geographic.\nVoiceover: AI",
+  "hashtags": [
+   "#goodtoknow",
+   "#moonillusion",
+   "#moon",
+   "#astronomy",
+   "#sciencefacts",
+   "#opticalillusion"
+  ],
+  "tiktok_title": "Why the Moon looks bigger on the horizon",
+  "tiktok": "Why does the Moon look bigger on the horizon? It doesn't: it's the same size as when it's high in the sky, about a fingertip at arm's length. Your brain scales it up. Send this to whoever always photographs the Moon.\nSources: NASA; National Geographic. Voiceover: AI",
+  "tiktok_tags": [
+   "#goodtoknow",
+   "#learnontiktok",
+   "#moonillusion",
+   "#astronomy",
+   "#sciencefacts"
+  ]
+ },
+ "review": {
+  "hook": 4,
+  "payoff": 5,
+  "pacing": 5,
+  "visual_clarity": 5,
+  "shareability": 4,
+  "accuracy": 5,
+  "total": 28,
+  "applied": "Applied 12-11: hero panels 1000 px stage (~80 % of frame); hook event = moon snaps to real size with amber ring at 0.75 s, no white flash; all labels 46–50 px solid pills; 8 compositions."
+ }
+}

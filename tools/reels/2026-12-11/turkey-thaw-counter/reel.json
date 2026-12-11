@@ -1,0 +1,199 @@
+{
+ "voice": "elevenlabs-alice",
+ "bpm": 110,
+ "tail": 0.9,
+ "cover_at": 0.15,
+ "lead_in": 0.35,
+ "slug": "turkey-thaw-counter",
+ "topic": "Why you shouldn't thaw a frozen turkey on the counter, and the safe ways",
+ "category": "safety",
+ "experiment": {
+  "id": "hook-style",
+  "arm": "B"
+ },
+ "lines": [
+  {
+   "text": "Stop thawing your turkey on the kitchen counter.",
+   "gap": 0.12,
+   "tag": "[thoughtful]"
+  },
+  {
+   "text": "The outside warms up while the middle stays frozen.",
+   "gap": 0.08
+  },
+  {
+   "text": "Between 4 and 60 degrees, bacteria multiply fast.",
+   "gap": 0.08,
+   "say": "Between four and sixty degrees, bacteria multiply fast."
+  },
+  {
+   "text": "And some make toxins that cooking may not destroy.",
+   "gap": 0.15
+  },
+  {
+   "text": "Thaw it in the fridge instead.",
+   "gap": 0.08
+  },
+  {
+   "text": "Allow about a day for every 2 kilos.",
+   "gap": 0.12,
+   "say": "Allow about a day for every two kilos."
+  },
+  {
+   "text": "In a rush? Keep it wrapped and sink it in cold water,",
+   "gap": 0.02
+  },
+  {
+   "text": "changing the water every 30 minutes.",
+   "gap": 0.08,
+   "say": "changing the water every thirty minutes.",
+   "cut": false
+  },
+  {
+   "text": "Then cook it straight away.",
+   "gap": 0.12
+  },
+  {
+   "text": "Send this to whoever's cooking Christmas dinner.",
+   "gap": 0.6
+  }
+ ],
+ "hot": {
+  "Stop": "red",
+  "thawing": "blue",
+  "counter.": "red",
+  "outside": "red",
+  "warms": "red",
+  "frozen.": "blue",
+  "4": "amber",
+  "60": "amber",
+  "degrees,": "amber",
+  "bacteria": "red",
+  "fast.": "red",
+  "toxins": "red",
+  "destroy.": "red",
+  "fridge": "green",
+  "day": "amber",
+  "2": "amber",
+  "kilos.": "amber",
+  "cold": "blue",
+  "water,": "blue",
+  "30": "amber",
+  "minutes.": "amber",
+  "straight": "green",
+  "away.": "green",
+  "Send": "amber",
+  "Christmas": "green"
+ },
+ "shakes": [
+  {
+   "line": 0,
+   "at": 0.45,
+   "dur": 0.35,
+   "amp": 12
+  },
+  {
+   "line": 3,
+   "at": 0.5,
+   "dur": 0.3,
+   "amp": 10
+  }
+ ],
+ "cues": [
+  {
+   "type": "impact",
+   "line": 0,
+   "at": 0.45
+  },
+  {
+   "type": "crack",
+   "line": 1,
+   "at": 0.6,
+   "gain": 0.25
+  },
+  {
+   "type": "pop",
+   "line": 2,
+   "at": 0.5
+  },
+  {
+   "type": "pop",
+   "line": 2,
+   "at": 0.9
+  },
+  {
+   "type": "impact",
+   "line": 3,
+   "at": 0.5,
+   "gain": 0.4
+  },
+  {
+   "type": "ding",
+   "line": 4,
+   "at": 0.5
+  },
+  {
+   "type": "pop",
+   "line": 5,
+   "at": 0.6
+  },
+  {
+   "type": "whoosh",
+   "line": 6,
+   "at": 0.8
+  },
+  {
+   "type": "ding",
+   "line": 8,
+   "at": 0.4
+  },
+  {
+   "type": "pop",
+   "line": 9,
+   "at": 0.2
+  }
+ ],
+ "sources": [
+  "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving",
+  "https://extension.illinois.edu/turkey/thawing",
+  "https://www.foodsafety.gov/blog/countdown-food-safe-thanksgiving-day-faqs"
+ ],
+ "facts_checked": [
+  "USDA: thawing on the counter is not safe",
+  "FoodSafety.gov: danger zone 40-140F (4-60C)",
+  "USDA: bacteria grow rapidly between 40 and 140F",
+  "Illinois: bacteria grow as the outside thaws and can make toxins cooking may not destroy",
+  "USDA: fridge ~24 h per 4-5 lb (≈ a day per 2 kg)",
+  "USDA/Illinois: cold water 30 min per lb, in original wrapping, change water every 30 min, cook immediately"
+ ],
+ "post": {
+  "caption": "How to thaw a frozen turkey safely, and why the kitchen counter is the wrong place. On the counter the outside warms into the danger zone (4–60°C / 40–140°F) while the middle is still frozen, and bacteria grow fast there. The fridge is safest: allow about 24 hours for every 2 kg (4–5 lb). Cold water is quicker: keep it in its wrapping, allow about 30 minutes per pound (about an hour per kilo) and change the water every 30 minutes, then cook it straight away. A thawed turkey keeps 1–2 days in the fridge.\n\nSend this to whoever's cooking Christmas dinner.\n\nSources: USDA Food Safety and Inspection Service; University of Illinois Extension; FoodSafety.gov.\nVoiceover: AI",
+  "hashtags": [
+   "#goodtoknow",
+   "#christmasdinner",
+   "#turkey",
+   "#foodsafety",
+   "#kitchentips",
+   "#cookingtips"
+  ],
+  "tiktok_title": "How to thaw a frozen turkey safely",
+  "tiktok": "How to thaw a frozen turkey safely: not on the counter. Use the fridge (about a day per 2 kg) or cold water changed every 30 minutes, then cook it straight away. Send this to whoever's cooking Christmas dinner.\nSources: USDA FSIS; University of Illinois Extension. Voiceover: AI",
+  "tiktok_tags": [
+   "#goodtoknow",
+   "#learnontiktok",
+   "#christmasdinner",
+   "#foodsafety",
+   "#cookingtips"
+  ]
+ },
+ "review": {
+  "hook": 4,
+  "payoff": 5,
+  "pacing": 4,
+  "visual_clarity": 4,
+  "shareability": 5,
+  "accuracy": 5,
+  "total": 27,
+  "applied": "Applied 12-11: turkey ~70 % of width on full-width counter; hook = red heat glow + rising heat lines + cross at 0.75 s, no white flash; labels 46–56 px pills; 9 compositions."
+ }
+}
