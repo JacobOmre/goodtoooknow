@@ -511,5 +511,160 @@
    "Mom and son build the wooden train track together on a round kitchen table, she seated on a chair, laughing.",
    "At the kitchen table her son proudly adds a tiny wagon to the back of the wooden train while she smiles across the table, hand on her bump."
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "school-calls-mom-first",
+  "format": "reel",
+  "topic": "Default parent: the school calls mom even though dad is listed first",
+  "stage": "school age (7)",
+  "category": "default-parent",
+  "sources": [
+   "https://news.byu.edu/intellect/who-you-gonna-call-if-youre-a-school-principal-mom-before-dad-according-to-byu-study",
+   "https://www.maxwell.syr.edu/news/article/buzard-discusses-her-research-on-schools-viewing-mothers-as-the-default-parent-in-the-conversation"
+  ],
+  "experiment": {
+   "id": "opening",
+   "arm": "A"
+  },
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 4,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "applied": "Near-universal topic (default parent, any stage); open question in line 1 ('her phone buzzes. The school.' \u2192 who goes?) answered by the loop ('His phone buzzes'); new drawing at 4.0 s; 71 words.",
+   "total": 28
+  },
+  "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/school-calls-mom-first.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/school-calls-mom-first-cover.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "screen-time-dinner",
+  "format": "carousel",
+  "topic": "Screen time guilt: letting a toddler watch a show so she can cook dinner",
+  "stage": "toddler (2\u00bd)",
+  "category": "screen-time-guilt",
+  "sources": [
+   "https://healthychildren.org/English/family-life/Media/Pages/Healthy-Digital-Media-Use-Habits-for-Babies-Toddlers-Preschoolers.aspx",
+   "https://kidshealth.org/en/parents/how-much-tv.html",
+   "https://mother.ly/child/child-learn-play/limiting-screen-time-for-kids/",
+   "https://mother.ly/child/screen-time-makes-me-feel-guilty-but-some-days-its-the-only-thing-keeping-me-sane"
+  ],
+  "experiment": null,
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 4,
+   "restraint": 5,
+   "visual": 5,
+   "accuracy": 5,
+   "applied": "Slide 1 = 10 words with the search phrase 'screen time guilt' over a medium image; slide 2 works alone (no screens today \u2192 5:40 yes); prompts held 'no wood grain' (flat cream kitchen).",
+   "total": 29
+  },
+  "image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-06.jpg"
+  ],
+  "tt_image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-tt-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-tt-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-tt-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-tt-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-tt-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/screen-time-dinner-tt-06.jpg"
+  ],
+  "alt": [
+   "Screen time guilt: a toddler in pink pyjamas sits on the rug in front of a tablet propped on a sofa cushion while his mom, in a terracotta apron, looks back at him from the stove.",
+   "His mom crouches by the sofa, propping up the tablet with one hand and holding a wooden spoon in the other, while her toddler stares at the screen holding a plush dinosaur.",
+   "Text slide: What she didn't say out loud: What kind of mom needs a cartoon to make dinner?",
+   "She stirs the pot at the stove with her eyes closed and her head tilted toward the living room, listening; her son sits small in the background in front of the tablet.",
+   "Still in her apron, she sits on the rug beside her son, who points excitedly at the tablet.",
+   "Close-up: the toddler leans against his mom and holds up his plush dinosaur, talking; she watches him, not the screen, smiling."
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "mom-never-in-photos",
+  "format": "reel",
+  "topic": "Moms are never in the family photos: she makes the year's photo book and finds herself in three pictures",
+  "stage": "mixed ages (5 and 1)",
+  "category": "mom-invisible-in-photos",
+  "sources": [
+   "https://petapixel.com/2026/03/25/survey-finds-majority-of-mothers-rarely-appear-in-their-own-family-photos/",
+   "https://www.scarymommy.com/why-moms-are-never-in-pictures-family-photos/",
+   "https://www.huffpost.com/entry/hey-mom-get-in-the-picture_b_9018306"
+  ],
+  "experiment": {
+   "id": "opening",
+   "arm": "B"
+  },
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 5,
+   "accuracy": 5,
+   "applied": "Near-universal topic (moms behind the camera) with December photo-book hook; line 1 is an open question ('Am I in any of these?') answered by 'Four.'; arm B; 28.7 s, 64 words; new drawing at 3.0 s.",
+   "total": 30
+  },
+  "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-never-in-photos.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-never-in-photos-cover.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "mom-friend-numbers",
+  "format": "carousel",
+  "topic": "Making mom friends after moving: rehearsing asking another mom for her number",
+  "stage": "baby (9 months)",
+  "category": "making-mom-friends",
+  "sources": [
+   "https://www.scarymommy.com/lifestyle/making-mom-friends-like-dating-more-awkward",
+   "https://coffeeandcrumbs.substack.com/p/getting-her-number",
+   "https://cupofjo.com/2023/05/19/how-to-make-mom-friends",
+   "https://www.mcsweeneys.net/articles/missed-connections-new-mom-seeking-other-new-moms"
+  ],
+  "experiment": null,
+  "review": {
+   "specificity": 5,
+   "recognition": 4,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "applied": "Slide 1 = 10 words with 'making mom friends'; slide 2 stands alone (new town, three Tuesdays); last slide echoes slide 1 (both rehearsed); copy kept clear of faces.",
+   "total": 28
+  },
+  "image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-06.jpg"
+  ],
+  "tt_image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-tt-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-tt-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-tt-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-tt-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-tt-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-11/mom-friend-numbers-tt-06.jpg"
+  ],
+  "alt": [
+   "Making mom friends: a mom in a terracotta beanie sits on a library rug with her baby, glancing across at another mom with a baby in a cream hat.",
+   "Wide view of baby rhyme time: a librarian sings with raised hands; the two moms sit on opposite sides of the circle, each glancing at the other.",
+   "Text slide: What she didn't say out loud: This is exactly like dating. And I was terrible at dating.",
+   "The other mom kneels to zip a grey diaper bag beside her stroller while the first mom, still on the rug with her baby, half raises a hand.",
+   "She pushes her stroller toward the library's glass door.",
+   "Outside the door, the other mom waits by her stroller holding out her phone with a shy smile; the first mom stops with her stroller, starting to smile."
+  ]
  }
 ]
