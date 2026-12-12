@@ -93,3 +93,11 @@
 - heating-myths-cost-money (everyday-science/money, 8 slides, myth→fact format, new body_hot colour so fixes are green): 17:30 IG + TT.
 - christmas-tree-fire-safety (safety, seasonal, 9 slides): 20:15 IG + TT.
 - IG spam-flag test: 8–9 slides kept, but captions shortened and hashtags cut to 4–5; watch whether IG still rejects.
+
+## 2026-12-12 (review of 12-10 reels on IG at ~16–24 h, 12-11 reels on TT; IG 12-11 not synced)
+- windscreen-hot-water (B): IG 122/112, 6.7 s (23 %), 1 save; TT 266, 5.3 s, 4 likes.
+- why-sky-blue (A): IG 57/52 (partial), 7.7 s; TT 244, 7.6 s (best TT watch), 6 likes, 1 comment.
+- a4-paper-ratio (A): IG 122/102, 8.7 s (30 %), 5 likes; TT unsynced.
+- brain-freeze-fix (B): IG 118/110, 7.5 s; TT 249, 6.0 s, 10 likes (TT best).
+- spit-dont-rinse (B): TT 261, 5.1 s, 4 likes, 1 comment. tennis-balls-yellow (A): TT 260, 6.4 s, 2 likes. moon/turkey TT unsynced.
+- IG carousels heating-myths + christmas-tree (12-11) both failed "potential spam" (5 in a row).
