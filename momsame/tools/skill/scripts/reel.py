@@ -179,16 +179,20 @@ def overlay(spec, f, lt, sub_text, sub_alpha, shown=None, card=False):
         a = 1.0 if f == 0 else ease((lt - fr.get("onscreen_at", 0.3)) / 0.5)
         if a > 0:
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-            h, w = msk.text_block(d, fr["onscreen"], M, 0, SUB_W, "serif", 68, leading=1.14, measure=True)
+            fsz = fr.get("onscreen_size", 68)        # 2026-12-12: frame 0 hook can be set larger (e.g. 84) – TikTok Reels lost viewers in ~3 s
+            h, w = msk.text_block(d, fr["onscreen"], M, 0, SUB_W, "serif", fsz, leading=1.14, measure=True)
             y = {"top": 250, "middle": 760}[fr.get("zone", "top")]
             if fr.get("panel") or card: msk.panel(lay, (M - 30, y - 24, M + w + 30, y + h + 14), alpha=0.92); d = ImageDraw.Draw(lay)
-            msk.text_block(d, fr["onscreen"], M, y, SUB_W, "serif", 68, leading=1.14)
+            msk.text_block(d, fr["onscreen"], M, y, SUB_W, "serif", fsz, leading=1.14)
             lay.putalpha(lay.getchannel("A").point(lambda v: int(v * a)))
             ov.alpha_composite(lay)
     if sub_text and sub_alpha > 0:
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
         if fr.get("subs", spec.get("subs", "top")) == "top":
             y0 = SUB_TOP_Y if fr.get("onscreen") else 260
+            if fr.get("onscreen") and fr.get("onscreen_size", 68) > 68:      # larger hook: push the subtitles down under it
+                hh, _ = msk.text_block(d, fr["onscreen"], M, 0, SUB_W, "serif", fr["onscreen_size"], leading=1.14, measure=True)
+                y0 = max(SUB_TOP_Y, 250 + hh + 44)
             if card:                                   # zoomed shot: art may reach the text area, so give the copy a flat paper card
                 h, w = msk.text_block(d, sub_text, M, y0, SUB_W, "sans-medium", 50, leading=1.3, measure=True)
                 msk.panel(lay, (M - 30, y0 - 22, M + w + 30, y0 + h + 22), alpha=0.94); d = ImageDraw.Draw(lay)

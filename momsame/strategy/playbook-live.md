@@ -29,6 +29,9 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - 2026-12-11: topic breadth – Reels pick near-universal moments (most moms of any stage have lived it); keep narrow situations for carousels. Evidence (n=7, provisional): only touched-out (1,090 reach) and sick-day-sorry (703) left the ~120-reach first test; both near-universal.
 - 2026-12-11: open question – the first spoken line poses a question/stake that only the last line answers (sick-day-sorry, 55 % hold: "Please don't be a fever.").
 - 2026-12-11: carousel slide 1 ≤ 12 words (quote/unsaid thought + topic word) over a close or medium image; prompts add "no wood grain".
+- 2026-12-12: frame 0 hook at 84 px (`onscreen_size: 84`), ≤ 6 words, question or unsaid thought + topic word. Review: TikTok Reels averaged 2.9–3.8 s (≈ 10 %) while TikTok carousels held 7.6–9.2 s; the 68 px hook over empty paper was too soft to stop a swipe.
+- 2026-12-12: write the ending for a send – the last line is one a mom would forward to a specific person; the send-line (when used) names that person. Review: 0 shares on all posts since 12-09.
+- 2026-12-12: one accent, small – terracotta on one clothing item/object only; floors, rugs and walls stay cream or pale (mom-friend-numbers rug flooded the slide).
 - 2026-12-10: captions – no '#' anywhere except the 5 hashtags (Buffer/Instagram parsed 'Fact Sheet #73' as a 6th hashtag). Carousel slides whose art fills the top: regenerate with 'top 45% empty paper' rather than set copy over a face.
 
 ## Lessons from data
@@ -37,6 +40,8 @@ The daily batch follows these rules. They override the skill's defaults. The wee
 - 2026-12-10 (day 2): IG Reels keep growing for 2+ days (touched-out 688 → 1,427). ≤ 31.5 s Reels hold 36–51 %, ≥ 37 s hold 26–31 % (n=5) – supports the 26–30 s rule. IG carousels: 4/4 at 0–2 reach – not recommended at all on a new account (silent carousels can't enter the Reels viewer). TikTok still 0–1 views on all 16 posts.
 
 - 2026-12-11 (day 3): IG Reels = first test of ~110–130 reach, then only near-universal topics break out (touched-out 1,090, sick-day 703 and growing, 55 % hold). Opening B ahead in 2/2 pairs (provisional). IG carousels 6/6 at 0–2 reach; TikTok 24/24 at 0–1 views.
+
+- 2026-12-12 (day 4): TikTok started distributing (12-11 posts 33–83 views after 24 posts at 0–1). On TikTok, photo carousels hold 7.6–9.2 s; Reels lose viewers at ~3 s (avg 2.9–3.8 s). IG: opening B best hold again (52 % vs 39 %); IG carousels 8/8 at 0–4 reach.
 
 ## Tried, didn't win
 (none yet)
