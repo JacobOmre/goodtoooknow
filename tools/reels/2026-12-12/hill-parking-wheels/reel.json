@@ -1,0 +1,191 @@
+{
+ "voice": "elevenlabs-alice",
+ "bpm": 110,
+ "tail": 0.9,
+ "cover_at": 0.15,
+ "lead_in": 0.35,
+ "slug": "hill-parking-wheels",
+ "topic": "How to park on a hill: which way to turn your wheels (Highway Code rule 252)",
+ "category": "safety",
+ "experiment": {
+  "id": "hook-style",
+  "arm": "B"
+ },
+ "lines": [
+  {
+   "text": "You're parking on hills wrong.",
+   "gap": 0.1,
+   "tag": "[thoughtful]"
+  },
+  {
+   "text": "If the brake slips, your car rolls away.",
+   "gap": 0.1
+  },
+  {
+   "text": "Turn your wheels so the kerb catches it.",
+   "gap": 0.12
+  },
+  {
+   "text": "Facing downhill? Wheel towards the kerb.",
+   "gap": 0.08
+  },
+  {
+   "text": "The front tyre wedges against it.",
+   "gap": 0.12
+  },
+  {
+   "text": "Facing uphill? Wheel away from the kerb.",
+   "gap": 0.08
+  },
+  {
+   "text": "Roll back, and the tyre stops on the kerb.",
+   "gap": 0.12
+  },
+  {
+   "text": "Handbrake on firmly, and leave it in gear:",
+   "gap": 0.05
+  },
+  {
+   "text": "forward gear uphill, reverse downhill.",
+   "gap": 0.12
+  },
+  {
+   "text": "Send this to the friend who parks on steep streets.",
+   "gap": 0.6
+  }
+ ],
+ "hot": {
+  "wrong.": "red",
+  "slips,": "red",
+  "rolls": "red",
+  "away.": "red",
+  "kerb": "amber",
+  "catches": "green",
+  "downhill?": "blue",
+  "towards": "green",
+  "wedges": "green",
+  "uphill?": "amber",
+  "away": "green",
+  "stops": "green",
+  "Handbrake": "amber",
+  "firmly,": "amber",
+  "gear:": "amber",
+  "forward": "green",
+  "reverse": "green",
+  "Send": "amber",
+  "steep": "amber"
+ },
+ "shakes": [
+  {
+   "line": 0,
+   "at": 0.6,
+   "dur": 0.3,
+   "amp": 10
+  },
+  {
+   "line": 4,
+   "at": 0.7,
+   "dur": 0.25,
+   "amp": 8
+  },
+  {
+   "line": 6,
+   "at": 0.8,
+   "dur": 0.25,
+   "amp": 8
+  }
+ ],
+ "cues": [
+  {
+   "type": "impact",
+   "line": 0,
+   "at": 0.6
+  },
+  {
+   "type": "whoosh",
+   "line": 1,
+   "at": 0.3
+  },
+  {
+   "type": "pop",
+   "line": 2,
+   "at": 0.6
+  },
+  {
+   "type": "whoosh",
+   "line": 3,
+   "at": 0.3
+  },
+  {
+   "type": "impact",
+   "line": 4,
+   "at": 0.7
+  },
+  {
+   "type": "whoosh",
+   "line": 5,
+   "at": 0.3
+  },
+  {
+   "type": "impact",
+   "line": 6,
+   "at": 0.8
+  },
+  {
+   "type": "ding",
+   "line": 7,
+   "at": 0.6
+  },
+  {
+   "type": "pop",
+   "line": 8,
+   "at": 0.3
+  },
+  {
+   "type": "pop",
+   "line": 9,
+   "at": 0.2
+  }
+ ],
+ "sources": [
+  "https://www.gov.uk/highway-code/waiting-and-parking-238-to-252",
+  "https://theorytest.org.uk/hwc/highway-code/rule-252.html"
+ ],
+ "facts_checked": [
+  "Highway Code 252: park close to the kerb and apply the handbrake firmly",
+  "252: forward gear + steering wheel away from the kerb facing uphill",
+  "252: reverse gear + steering wheel towards the kerb facing downhill",
+  "252: use 'park' on an automatic",
+  "239: you MUST apply the handbrake before leaving the vehicle"
+ ],
+ "post": {
+  "caption": "How to park on a hill: which way to turn your wheels. The Highway Code (rule 252) says: facing downhill, turn your steering wheel towards the kerb and select reverse; facing uphill, turn it away from the kerb and select a forward gear. Either way, park close to the kerb and put the handbrake on firmly. If the car ever creeps, the front tyre meets the kerb instead of rolling into the road. Automatic? Use 'park'.\n\nSend this to the friend who parks on steep streets.\n\nSources: The Highway Code, rules 239 and 252 (GOV.UK).\nVoiceover: AI",
+  "hashtags": [
+   "#goodtoknow",
+   "#drivingtips",
+   "#parking",
+   "#highwaycode",
+   "#learnerdriver",
+   "#cartips"
+  ],
+  "tiktok_title": "Which way to turn your wheels on a hill",
+  "tiktok": "Which way do you turn your wheels when parking on a hill? Downhill: towards the kerb, in reverse. Uphill: away from the kerb, in a forward gear. Send this to the friend who parks on steep streets.\nSources: The Highway Code, rule 252 (GOV.UK). Voiceover: AI",
+  "tiktok_tags": [
+   "#goodtoknow",
+   "#learnontiktok",
+   "#drivingtips",
+   "#parking",
+   "#learnerdriver"
+  ]
+ },
+ "review": {
+  "hook": 5,
+  "payoff": 5,
+  "pacing": 5,
+  "visual_clarity": 4,
+  "shareability": 5,
+  "accuracy": 5,
+  "applied": "Applied 12-12: hook line 5 words (line 1 lands 2.35 s); car starts rolling at 0.55 s and keeps rolling + 'ROLLING AWAY' at 1.2 s (lasting state change); 7 of 10 scenes full-bleed, cards only for the gear comparison.",
+  "total": 29
+ }
+}

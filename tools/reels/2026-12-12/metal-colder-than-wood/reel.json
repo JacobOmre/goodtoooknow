@@ -1,0 +1,174 @@
+{
+ "voice": "elevenlabs-alice",
+ "bpm": 110,
+ "tail": 0.9,
+ "cover_at": 0.15,
+ "lead_in": 0.35,
+ "slug": "metal-colder-than-wood",
+ "topic": "Why metal feels colder than wood at the same temperature",
+ "category": "everyday-science",
+ "experiment": {
+  "id": "hook-style",
+  "arm": "A"
+ },
+ "lines": [
+  {
+   "text": "Metal feels colder than wood, but it isn't.",
+   "gap": 0.1,
+   "tag": "[thoughtful]"
+  },
+  {
+   "text": "Leave both in a room, and they're the same temperature.",
+   "gap": 0.1
+  },
+  {
+   "text": "Your hand doesn't feel temperature.",
+   "gap": 0.08
+  },
+  {
+   "text": "It feels how fast heat leaves your skin.",
+   "gap": 0.12
+  },
+  {
+   "text": "Metal pulls heat away much faster than wood.",
+   "gap": 0.1
+  },
+  {
+   "text": "So your hand cools quickly, and your brain says cold.",
+   "gap": 0.12
+  },
+  {
+   "text": "On a hot day, it flips.",
+   "gap": 0.08
+  },
+  {
+   "text": "Sun-baked metal feels hotter than wood at the same temperature.",
+   "gap": 0.12,
+   "say": "Sun-baked metal feels hotter than wood at the same temperature."
+  },
+  {
+   "text": "Send this to whoever swears the metal bench is colder.",
+   "gap": 0.6
+  }
+ ],
+ "hot": {
+  "Metal": "blue",
+  "colder": "blue",
+  "isn't.": "red",
+  "same": "amber",
+  "temperature.": "amber",
+  "doesn't": "red",
+  "fast": "amber",
+  "heat": "red",
+  "leaves": "red",
+  "faster": "amber",
+  "cools": "blue",
+  "cold.": "blue",
+  "hot": "red",
+  "flips.": "amber",
+  "hotter": "red",
+  "Send": "amber",
+  "bench": "amber"
+ },
+ "shakes": [
+  {
+   "line": 0,
+   "at": 0.6,
+   "dur": 0.25,
+   "amp": 8
+  },
+  {
+   "line": 6,
+   "at": 0.5,
+   "dur": 0.3,
+   "amp": 10
+  }
+ ],
+ "cues": [
+  {
+   "type": "impact",
+   "line": 0,
+   "at": 0.6
+  },
+  {
+   "type": "pop",
+   "line": 1,
+   "at": 0.6
+  },
+  {
+   "type": "whoosh",
+   "line": 2,
+   "at": 0.3
+  },
+  {
+   "type": "ding",
+   "line": 3,
+   "at": 0.8
+  },
+  {
+   "type": "whoosh",
+   "line": 4,
+   "at": 0.4
+  },
+  {
+   "type": "pop",
+   "line": 5,
+   "at": 0.8
+  },
+  {
+   "type": "impact",
+   "line": 6,
+   "at": 0.5
+  },
+  {
+   "type": "ding",
+   "line": 7,
+   "at": 0.8
+  },
+  {
+   "type": "pop",
+   "line": 8,
+   "at": 0.2
+  }
+ ],
+ "sources": [
+  "https://van.physics.illinois.edu/ask/listing/1829",
+  "https://www.iflscience.com/why-does-metal-feel-colder-than-wood-even-when-its-actually-the-same-temperature-76819"
+ ],
+ "facts_checked": [
+  "Illinois Physics: metal conducts heat much better than wood; cools your hand faster, that's what you feel",
+  "IFLScience (Derek Muller): you feel the rate at which heat is conducted towards or away from you",
+  "Illinois: if metal and wood are hotter than your hand, metal feels hotter",
+  "IFLScience: two things warmer than your body, the metal will feel hotter even at the same temperature"
+ ],
+ "post": {
+  "caption": "Why does metal feel colder than wood at the same temperature? Because your skin doesn't measure an object's temperature, it senses how fast heat flows into or out of your hand. Metal conducts heat much better than wood, so at room temperature it draws heat out of your fingers faster and feels colder. Above body temperature the effect reverses: sun-warmed metal feels hotter than wood that is just as warm.\n\nSend this to whoever swears the metal bench is colder.\n\nSources: University of Illinois Physics Van; IFLScience.\nVoiceover: AI",
+  "hashtags": [
+   "#goodtoknow",
+   "#physics",
+   "#sciencefacts",
+   "#heat",
+   "#everydayscience",
+   "#learnsomethingnew"
+  ],
+  "tiktok_title": "Why metal feels colder than wood",
+  "tiktok": "Why does metal feel colder than wood at the same temperature? Your hand feels how fast heat leaves your skin, and metal pulls it away faster. Send this to whoever swears the metal bench is colder.\nSources: University of Illinois Physics Van; IFLScience. Voiceover: AI",
+  "tiktok_tags": [
+   "#goodtoknow",
+   "#learnontiktok",
+   "#physics",
+   "#sciencefacts",
+   "#everydayscience"
+  ]
+ },
+ "review": {
+  "hook": 5,
+  "payoff": 5,
+  "pacing": 5,
+  "visual_clarity": 4,
+  "shareability": 4,
+  "accuracy": 5,
+  "applied": "Applied 12-12: frost grows on the metal at 0.55 s and stays; 'COLD?/WARM?' swaps to '20°C = 20°C' at 2.0 s (second beat); 8 of 9 scenes full-bleed, card only for the fast/slow comparison.",
+  "total": 28
+ }
+}

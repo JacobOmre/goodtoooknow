@@ -101,3 +101,9 @@
 - brain-freeze-fix (B): IG 118/110, 7.5 s; TT 249, 6.0 s, 10 likes (TT best).
 - spit-dont-rinse (B): TT 261, 5.1 s, 4 likes, 1 comment. tennis-balls-yellow (A): TT 260, 6.4 s, 2 likes. moon/turkey TT unsynced.
 - IG carousels heating-myths + christmas-tree (12-11) both failed "potential spam" (5 in a row).
+
+## 2026-12-12 new reels (all 4 scheduled IG + TT, Buffer status scheduled)
+- hill-parking-wheels (safety, B, 28.3 s, self-review 29): 13:00. Applied: 5-word hook, car rolls from 0.55 s and keeps rolling, 'ROLLING AWAY' at 1.2 s; 7/10 scenes full-bleed.
+- flamingos-pink-diet (space-nature, A, 30.5 s, self-review 28): 16:00. Applied: bird flushes pink at 0.6 s and stays, grey chick pops in at 1.9 s; 9/10 full-bleed.
+- metal-colder-than-wood (everyday-science, A, 28.8 s, self-review 28): 19:00. Applied: frost grows at 0.55 s, '20°C = 20°C' at 2.0 s; 8/9 full-bleed.
+- chilli-milk-not-water (body, B, 30.8 s, self-review 28): 21:00. Applied: splash makes flames flare at 0.6 s and stay, cross at 1.6 s; 10/10 full-bleed; podium, no invented bar values.

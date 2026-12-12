@@ -1,0 +1,179 @@
+{
+ "voice": "elevenlabs-alice",
+ "bpm": 110,
+ "tail": 0.9,
+ "cover_at": 0.15,
+ "lead_in": 0.35,
+ "slug": "flamingos-pink-diet",
+ "topic": "Why flamingos are pink: carotenoids in their food",
+ "category": "space-nature",
+ "experiment": {
+  "id": "hook-style",
+  "arm": "A"
+ },
+ "lines": [
+  {
+   "text": "Flamingos are pink because of what they eat.",
+   "gap": 0.1,
+   "tag": "[thoughtful]"
+  },
+  {
+   "text": "They hatch fluffy and grey.",
+   "gap": 0.1
+  },
+  {
+   "text": "Then they eat algae and tiny brine shrimp.",
+   "gap": 0.1
+  },
+  {
+   "text": "Both are packed with carotenoids: natural pigments.",
+   "gap": 0.1
+  },
+  {
+   "text": "The same family that makes carrots orange.",
+   "gap": 0.12
+  },
+  {
+   "text": "Their liver turns them into pink pigment,",
+   "gap": 0.05
+  },
+  {
+   "text": "which builds up in every new feather.",
+   "gap": 0.12
+  },
+  {
+   "text": "It takes several years to turn fully pink.",
+   "gap": 0.12
+  },
+  {
+   "text": "Take away the pigment, and new feathers grow in pale.",
+   "gap": 0.12
+  },
+  {
+   "text": "Send this to the friend who says you are what you eat.",
+   "gap": 0.6
+  }
+ ],
+ "hot": {
+  "pink": "red",
+  "eat.": "amber",
+  "grey.": "blue",
+  "algae": "green",
+  "brine": "red",
+  "shrimp.": "red",
+  "carotenoids:": "amber",
+  "pigments.": "amber",
+  "carrots": "amber",
+  "orange.": "amber",
+  "liver": "red",
+  "new": "green",
+  "feather.": "green",
+  "several": "amber",
+  "years": "amber",
+  "pale.": "blue",
+  "Send": "amber"
+ },
+ "shakes": [
+  {
+   "line": 0,
+   "at": 0.6,
+   "dur": 0.25,
+   "amp": 8
+  }
+ ],
+ "cues": [
+  {
+   "type": "pop",
+   "line": 0,
+   "at": 0.6
+  },
+  {
+   "type": "whoosh",
+   "line": 1,
+   "at": 0.3
+  },
+  {
+   "type": "pop",
+   "line": 2,
+   "at": 0.5
+  },
+  {
+   "type": "ding",
+   "line": 3,
+   "at": 0.8
+  },
+  {
+   "type": "pop",
+   "line": 4,
+   "at": 0.5
+  },
+  {
+   "type": "whoosh",
+   "line": 5,
+   "at": 0.4
+  },
+  {
+   "type": "ding",
+   "line": 6,
+   "at": 0.8
+  },
+  {
+   "type": "pop",
+   "line": 7,
+   "at": 0.5
+  },
+  {
+   "type": "whoosh",
+   "line": 8,
+   "at": 0.6
+  },
+  {
+   "type": "pop",
+   "line": 9,
+   "at": 0.2
+  }
+ ],
+ "sources": [
+  "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+  "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+  "https://www.sciencefocus.com/nature/why-are-flamingos-pink/"
+ ],
+ "facts_checked": [
+  "Smithsonian: chicks hatch with white-grey downy feathers; several years to acquire pink",
+  "Smithsonian: algae and brine shrimp; carotenoids are natural red/yellow/orange pigments",
+  "Live Science: chicks drab light grey; algae loaded with beta carotene; deposited in new feathers as they grow",
+  "Live Science: stop eating carotenoids -> new feathers grow in paler",
+  "Science Focus: carotenoids processed in the liver into pigments",
+  "Carrots: orange colour from beta-carotene, a carotenoid (stable knowledge)"
+ ],
+ "post": {
+  "caption": "Why are flamingos pink? Because of their food. Flamingo chicks hatch with white-grey down. The algae and brine shrimp they eat are full of carotenoids, natural red, orange and yellow pigments, which the liver processes and the body lays down in new feathers as they grow. It takes several years to reach full colour, and a flamingo whose diet loses those pigments grows paler new feathers.\n\nSend this to the friend who says you are what you eat.\n\nSources: Smithsonian's National Zoo; Live Science; BBC Science Focus.\nVoiceover: AI",
+  "hashtags": [
+   "#goodtoknow",
+   "#flamingo",
+   "#animalfacts",
+   "#naturefacts",
+   "#birds",
+   "#sciencefacts"
+  ],
+  "tiktok_title": "Why are flamingos pink?",
+  "tiktok": "Why are flamingos pink? They hatch grey; the pink comes from carotenoids in the algae and brine shrimp they eat. Send this to the friend who says you are what you eat.\nSources: Smithsonian's National Zoo; Live Science. Voiceover: AI",
+  "tiktok_tags": [
+   "#goodtoknow",
+   "#learnontiktok",
+   "#flamingo",
+   "#animalfacts",
+   "#naturefacts"
+  ]
+ },
+ "review": {
+  "hook": 4,
+  "payoff": 5,
+  "pacing": 5,
+  "visual_clarity": 5,
+  "shareability": 4,
+  "accuracy": 5,
+  "applied": "Applied 12-12: flamingo flushes pink after the gulp at 0.6 s and stays pink; grey chick pops in at 1.9 s (second beat before line 1); 9 of 10 scenes full-bleed, card only for the pigment/no-pigment comparison.",
+  "total": 28
+ }
+}

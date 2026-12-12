@@ -1,0 +1,189 @@
+{
+ "voice": "elevenlabs-alice",
+ "bpm": 110,
+ "tail": 0.9,
+ "cover_at": 0.15,
+ "lead_in": 0.35,
+ "slug": "chilli-milk-not-water",
+ "topic": "Why milk, not water, cools a chilli burn (Penn State 2019 study)",
+ "category": "body",
+ "experiment": {
+  "id": "hook-style",
+  "arm": "B"
+ },
+ "lines": [
+  {
+   "text": "Stop drinking water after spicy food.",
+   "gap": 0.1,
+   "tag": "[thoughtful]"
+  },
+  {
+   "text": "The burn is capsaicin, and it doesn't dissolve in water.",
+   "gap": 0.1
+  },
+  {
+   "text": "So water barely helps.",
+   "gap": 0.12
+  },
+  {
+   "text": "In a Penn State study, 72 people tried 7 drinks.",
+   "gap": 0.1,
+   "say": "In a Penn State study, seventy-two people tried seven drinks."
+  },
+  {
+   "text": "Milk came out on top, whole or skim.",
+   "gap": 0.1
+  },
+  {
+   "text": "Fizzy drinks did poorly.",
+   "gap": 0.12
+  },
+  {
+   "text": "Milk's protein, casein, is thought to break capsaicin down,",
+   "gap": 0.05
+  },
+  {
+   "text": "like washing-up liquid on grease.",
+   "gap": 0.12
+  },
+  {
+   "text": "Oat or almond milk won't do it: no casein.",
+   "gap": 0.12
+  },
+  {
+   "text": "Send this to the friend who orders extra hot.",
+   "gap": 0.6
+  }
+ ],
+ "hot": {
+  "Stop": "red",
+  "water": "blue",
+  "spicy": "red",
+  "capsaicin,": "red",
+  "doesn't": "red",
+  "barely": "red",
+  "72": "amber",
+  "7": "amber",
+  "Milk": "green",
+  "top,": "green",
+  "Fizzy": "red",
+  "poorly.": "red",
+  "casein,": "green",
+  "grease.": "amber",
+  "Oat": "amber",
+  "almond": "amber",
+  "won't": "red",
+  "Send": "amber",
+  "hot.": "red"
+ },
+ "shakes": [
+  {
+   "line": 0,
+   "at": 0.6,
+   "dur": 0.3,
+   "amp": 10
+  },
+  {
+   "line": 5,
+   "at": 0.5,
+   "dur": 0.25,
+   "amp": 8
+  }
+ ],
+ "cues": [
+  {
+   "type": "impact",
+   "line": 0,
+   "at": 0.6
+  },
+  {
+   "type": "whoosh",
+   "line": 1,
+   "at": 0.4
+  },
+  {
+   "type": "crack",
+   "line": 2,
+   "at": 0.5,
+   "gain": 0.2
+  },
+  {
+   "type": "pop",
+   "line": 3,
+   "at": 0.6
+  },
+  {
+   "type": "ding",
+   "line": 4,
+   "at": 0.6
+  },
+  {
+   "type": "pop",
+   "line": 5,
+   "at": 0.4
+  },
+  {
+   "type": "whoosh",
+   "line": 6,
+   "at": 0.5
+  },
+  {
+   "type": "pop",
+   "line": 7,
+   "at": 0.5
+  },
+  {
+   "type": "pop",
+   "line": 8,
+   "at": 0.6
+  },
+  {
+   "type": "pop",
+   "line": 9,
+   "at": 0.2
+  }
+ ],
+ "sources": [
+  "https://www.sciencedaily.com/releases/2019/06/190625133526.htm",
+  "https://health.clevelandclinic.org/does-milk-help-with-spicy-food/"
+ ],
+ "facts_checked": [
+  "Penn State (ScienceDaily): 72 participants; 7 test drinks: water, cola, cherry Kool-Aid, seltzer, non-alcoholic beer, skim milk, whole milk",
+  "Penn State: largest reductions for whole milk, skim milk and Kool-Aid; skim as effective as whole",
+  "Penn State: carbonated drinks (beer, soda, seltzer) performed poorly",
+  "Cleveland Clinic: capsaicin doesn't dissolve in water; won't do much overall; only milk and Kool-Aid outperformed water",
+  "Cleveland Clinic: casein can break down capsaicin, like dish soap cuts through grease",
+  "Cleveland Clinic: milk substitutes (almond, oat) don't contain casein",
+  "Penn State: protein may be more relevant than fat; mechanism not proven -> 'is thought to'"
+ ],
+ "post": {
+  "caption": "What to drink after spicy food: milk, not water. In a 2019 Penn State study, 72 people sipped a chilli-spiked drink and then tried seven drinks; whole milk, skim milk and (surprisingly) cherry Kool-Aid cut the burn the most, and fizzy drinks did poorly. Skim worked as well as whole, so it's probably milk's protein, not the fat. Capsaicin doesn't dissolve in water, and plant milks have no casein.\n\nSend this to the friend who orders extra hot.\n\nSources: Penn State via ScienceDaily (Physiology & Behavior, 2019); Cleveland Clinic.\nVoiceover: AI",
+  "hashtags": [
+   "#goodtoknow",
+   "#spicyfood",
+   "#chilli",
+   "#foodscience",
+   "#lifehacks",
+   "#didyouknow"
+  ],
+  "tiktok_title": "What to drink after spicy food",
+  "tiktok": "What should you drink after spicy food? Milk, not water: capsaicin doesn't dissolve in water, and in a Penn State study milk cut the burn the most. Send this to the friend who orders extra hot.\nSources: Penn State (2019); Cleveland Clinic. Voiceover: AI",
+  "tiktok_tags": [
+   "#goodtoknow",
+   "#learnontiktok",
+   "#spicyfood",
+   "#foodscience",
+   "#lifehacks"
+  ]
+ },
+ "review": {
+  "hook": 5,
+  "payoff": 5,
+  "pacing": 5,
+  "visual_clarity": 4,
+  "shareability": 5,
+  "accuracy": 4,
+  "applied": "Applied 12-12: water splash makes the flames flare at 0.6 s and they stay big, red cross at 1.6 s (second beat); all 10 scenes full-bleed; podium instead of invented bar heights; casein worded as 'thought to' / 'may'.",
+  "total": 28
+ }
+}
