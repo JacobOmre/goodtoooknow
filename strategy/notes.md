@@ -107,3 +107,17 @@
 - flamingos-pink-diet (space-nature, A, 30.5 s, self-review 28): 16:00. Applied: bird flushes pink at 0.6 s and stays, grey chick pops in at 1.9 s; 9/10 full-bleed.
 - metal-colder-than-wood (everyday-science, A, 28.8 s, self-review 28): 19:00. Applied: frost grows at 0.55 s, '20°C = 20°C' at 2.0 s; 8/9 full-bleed.
 - chilli-milk-not-water (body, B, 30.8 s, self-review 28): 21:00. Applied: splash makes flames flare at 0.6 s and stay, cross at 1.6 s; 10/10 full-bleed; podium, no invented bar values.
+
+## 2026-12-12 carousels vs reels (Buffer metrics: TT synced 12-12 ~09:19 UTC, IG ~11:51 UTC)
+- leftovers-safety-rules (12-09): TT 1,052 views / 345 reach, 5 likes, 1 share, avg 4.4 s – grew from 418 yesterday; now #2 on the account.
+- carbon-monoxide-signs (12-08): TT 1,206 / 1,135, 5 likes, 2 shares – still #1.
+- choking-adult-first-aid (12-08): TT 718 / 665, 8 likes.
+- christmas-tree-fire-safety (12-11): TT 252 views, avg 3.3 s (day 1, reel-level pool so far).
+- heating-myths-cost-money (12-11): TT 0 (unsynced). stroke-signs-fast (12-10): TT 24 / 19, 1 like. frozen-pipes (12-10): TT 1. scam-message (12-09): TT 21 (stalled).
+- IG: the 4 failed carousels (stroke, frozen pipes, heating myths, xmas tree) now also show a 'sent' copy via network ~2 min after the slot, so they did get onto IG after the spam flag; IG reports 0 metrics for image posts.
+- Reels same window: TT 244–296 (brain freeze 249/10 likes, tennis 263, spit 261); IG 117–137 (12-11 reels avg 7.2–8.8 s).
+- Takeaway: carousels are hit-or-miss on TT – the 3 winners (CO, leftovers, choking) are urgent household safety with a "send to family" angle and reach 3–5× a reel; money/seasonal how-to (pipes, heating) stall. Today: two household-safety topics with a parent/family send target.
+
+## 2026-12-12 new carousels
+- button-battery-dangers (safety, 9 slides, Christmas toy angle, "send to every parent"): 17:30 IG + TT.
+- smoke-alarm-rules (safety, 9 slides, "send to your parents"): 20:15 IG + TT. Pills ≥ 36–40 px on all art; no honey/treatment advice (official A&E guidance only).

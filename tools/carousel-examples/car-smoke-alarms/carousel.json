@@ -1,0 +1,92 @@
+{
+ "slug": "smoke-alarm-rules",
+ "category": "safety",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "PRESS THE BUTTON TONIGHT",
+   "title": [
+    "IS YOUR SMOKE",
+    "ALARM WORKING?"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "red",
+   "size": 116,
+   "art_y": 840,
+   "art_size": 540,
+   "sub": "*7 rules* from fire services",
+   "sub_y": 1170
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "amber",
+   "title": "Test it *every month*",
+   "body": "UK fire services: without a working alarm you're around *10 to 11 times* more likely to die in a fire.",
+   "body_hot": "red"
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "blue",
+   "title": "One on *every level*",
+   "body": "Every floor of your home. US fire experts add: *in and outside each bedroom*."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "amber",
+   "title": "Up on the *ceiling*",
+   "body": "The ideal spot is the middle of the ceiling in a room, hallway or *landing*. Check the instructions."
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "red",
+   "title": "*Not* in the kitchen",
+   "body": "Steam and cooking fumes set them off. Use a *heat alarm* in the kitchen instead.",
+   "body_hot": "green"
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "red",
+   "title": "Burnt toast? *Never* pull the battery",
+   "body": "Open a window, wave a towel at it and press the *hush button*.",
+   "body_hot": "green"
+  },
+  {
+   "kind": "point",
+   "n": 6,
+   "color": "amber",
+   "title": "New alarm every *10 years*",
+   "body": "Alarms get *less sensitive* over time. Count 10 years from the date it was made."
+  },
+  {
+   "kind": "point",
+   "n": 7,
+   "color": "green",
+   "title": "Link them *together*",
+   "body": "With interconnected alarms, when one goes off they *all go off*, so you hear it in every room."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* and test yours tonight.",
+   "body": "Send it to *your parents*.",
+   "follow": "Follow @goodtoooknow for more"
+  }
+ ],
+ "sources": [
+  "UK Government Fire Kills campaign: Detect (firekills.campaign.gov.uk)",
+  "U.S. Fire Administration (FEMA): Smoke alarms",
+  "American Red Cross: Fire safety equipment",
+  "Cheshire Fire and Rescue Service: Smoke alarms"
+ ],
+ "post": {
+  "instagram": "Smoke alarm rules: how to check yours is working. Press the test button every month, and have at least one alarm on every level of your home, ideally in the middle of the ceiling of a hallway or landing. UK fire services say you're around 10 to 11 times more likely to die in a fire without a working alarm.\n\nKeep smoke alarms out of the kitchen (use a heat alarm there), never take the battery out for burnt toast, replace the whole alarm every 10 years and link them so they all go off together.\n\nSave this and test yours tonight. Send it to your parents.\n\nSources: Fire Kills (UK Gov); U.S. Fire Administration; American Red Cross; Cheshire Fire and Rescue.\n\n#goodtoknow #smokealarm #firesafety #homesafety #lifehacks",
+  "tiktok": "Smoke alarm rules: test it every month, one on every level, on the ceiling, never pull the battery for burnt toast and replace it every 10 years. Save this and test yours tonight.\n\nSources: Fire Kills (UK Gov); U.S. Fire Administration; American Red Cross.\n\n#goodtoknow #learnontiktok #smokealarm #firesafety #homesafety",
+  "tiktok_title": "7 smoke alarm rules from fire services"
+ }
+}

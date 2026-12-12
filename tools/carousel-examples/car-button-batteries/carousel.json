@@ -1,0 +1,91 @@
+{
+ "slug": "button-battery-dangers",
+ "category": "safety",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "BEFORE CHRISTMAS MORNING",
+   "title": [
+    "THIS TINY BATTERY",
+    "CAN BURN A CHILD"
+   ],
+   "hot_lines": [
+    1
+   ],
+   "color": "red",
+   "size": 112,
+   "art_y": 840,
+   "art_size": 540,
+   "sub": "*7 things* parents should know",
+   "sub_y": 1160
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "color": "amber",
+   "title": "They're *hiding everywhere*",
+   "body": "Car key fobs, slim remotes, toys, musical cards, scales and *flameless candles*."
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "color": "red",
+   "title": "Swallowed, it makes *caustic soda*",
+   "body": "It reacts with saliva to make the chemical used to *unblock drains*. It can burn a hole in the throat."
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "color": "amber",
+   "title": "Signs may *not be obvious*",
+   "body": "Coughing, gagging, drooling, pointing to the throat or tummy. *Act fast even without symptoms.*",
+   "body_hot": "red"
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "color": "red",
+   "title": "*Coin-sized* ones are the worst",
+   "body": "Larger lithium coin cells are the *most dangerous*. Treat every button battery as a hazard."
+  },
+  {
+   "kind": "point",
+   "n": 5,
+   "color": "amber",
+   "title": "*\"Dead\"* ones still burn",
+   "body": "Used batteries can still hurt a small child. *Recycle them straight away*, don't save them up.",
+   "body_hot": "green"
+  },
+  {
+   "kind": "point",
+   "n": 6,
+   "color": "green",
+   "title": "Is the lid *screwed shut*?",
+   "body": "No screw? *Tape it* or keep it out of reach. Store spare batteries up high, never loose."
+  },
+  {
+   "kind": "point",
+   "n": 7,
+   "color": "red",
+   "title": "Swallowed one? *Hospital now*",
+   "body": "Go to A&E or the ER, even if they seem fine. *Don't* let them eat, drink or be sick. Bring the packaging."
+  },
+  {
+   "kind": "end",
+   "title": "*SAVE THIS* before Christmas.",
+   "body": "Send it to every parent with *little ones*.",
+   "follow": "Follow @goodtoooknow for more"
+  }
+ ],
+ "sources": [
+  "GOV.UK / Office for Product Safety and Standards: Button batteries campaign – how to stay safe",
+  "Great Ormond Street Hospital (NHS): Button batteries – using them safely",
+  "National Capital Poison Center (poison.org): Safety tips for button batteries",
+  "Alder Hey Children's Hospital (NHS): What to do if your child swallows a button battery"
+ ],
+ "post": {
+  "instagram": "Button battery safety: what every parent should know before Christmas. The small coin-shaped batteries in car key fobs, slim remotes, toys, musical cards and flameless candles can badly hurt a child who swallows one. The battery reacts with saliva to make caustic soda, which can burn through the throat, and the signs aren't always obvious.\n\nCheck that battery lids are screwed shut, keep spares out of reach and recycle used ones straight away, because 'dead' batteries can still do harm. If you think a child has swallowed one, go to A&E or the ER straight away, even if they seem fine.\n\nSave this, and send it to every parent with little ones.\n\nSources: GOV.UK (OPSS); Great Ormond Street Hospital; National Capital Poison Center.\n\n#goodtoknow #buttonbattery #childsafety #parentingtips #babyproofing",
+  "tiktok": "Button battery safety for parents: they hide in key fobs, remotes and toys, react with saliva to make caustic soda, and even 'dead' ones can burn. Swallowed one? Go to A&E or the ER straight away. Save this before Christmas.\n\nSources: GOV.UK (OPSS); Great Ormond Street Hospital; National Capital Poison Center.\n\n#goodtoknow #learnontiktok #buttonbattery #childsafety #parentingtips",
+  "tiktok_title": "Button batteries: 7 things parents should know"
+ }
+}
