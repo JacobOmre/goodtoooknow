@@ -666,5 +666,160 @@
    "She pushes her stroller toward the library's glass door.",
    "Outside the door, the other mom waits by her stroller holding out her phone with a shy smile; the first mom stops with her stroller, starting to smile."
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "driveway-four-minutes",
+  "format": "reel",
+  "topic": "Sitting alone in the parked car in the driveway before going inside",
+  "stage": "school age (8)",
+  "category": "alone-time-transition",
+  "sources": [
+   "https://www.scarymommy.com/lifestyle/parking-lot-self-care-trend-moms",
+   "https://businessinsider.in/international/news/after-dropping-off-my-kids-i-stay-in-the-car-alone-for-5-minutes-it-helps-me-reset-from-mom-mode-so-i-can-move-on-to-the-next-task-/amp_articleshow/109842176.cms",
+   "https://www.romper.com/p/10-things-all-moms-do-when-theyre-alone-in-their-car-9428493",
+   "https://www.scarymommy.com/parenting/mom-hides-out-minivan"
+  ],
+  "experiment": {
+   "id": "opening",
+   "arm": "B"
+  },
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "applied": "84 px hook 'Sitting in the parked car. Again.' at 0.0 s with the topic words; opening B (her unsaid line); second drawing at 3.2 s; ending written for a send (the friend who also sits in the car) + named in the send-line; terracotta only on the coat/keyring. Visual 4: frame 3 reads as an open window while the voice says 'glass'.",
+   "total": 29
+  },
+  "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/driveway-four-minutes.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/driveway-four-minutes-cover.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "teen-talks-at-11pm",
+  "format": "carousel",
+  "topic": "Raising teens: the teenager who only wants to talk at 11 p.m.",
+  "stage": "teen (15)",
+  "category": "teen-connection",
+  "sources": [
+   "https://www.adn.com/alaska-life/advice/2023/02/25/teens-open-up-at-night-parents-should-embrace-that/",
+   "https://yourteenmag.com/family-life/communication/best-time-talking-to-teens",
+   "https://www.scarymommy.com/parenting/why-teens-talk-at-bedtime"
+  ],
+  "experiment": null,
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 4,
+   "accuracy": 5,
+   "applied": "Slide 1 = 11 words with the search phrase 'Raising teens'; slide 2 works alone as a second hook (dinner 'Fine.' vs 10:58 knock); last slide echoes slide 1 (11 p.m.) with an object turn (light left on); terracotta only on her top; lamp cords trimmed out of the copy area. Visual 4: pyjama bottoms drift (cream vs pink plaid) on slide 5.",
+   "total": 29
+  },
+  "image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-06.jpg"
+  ],
+  "tt_image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-tt-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-tt-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-tt-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-tt-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-tt-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/teen-talks-at-11pm-tt-06.jpg"
+  ],
+  "alt": [
+   "Raising teens: a mom in a terracotta pyjama top lies in bed with a book on her chest as her 15-year-old son leans in the half-open bedroom door, waiting to talk.",
+   "At a small kitchen table, the teenage son eats pasta while looking at his phone; his mom across from him pauses with her fork, watching him.",
+   "Text slide: What she didn't say: Now? I have to be up at six.",
+   "Late at night in a small kitchen, the mom in pyjamas pushes bread into the toaster while her son sits at the counter watching her.",
+   "The son talks with one hand in the air while his mom rests her chin on her hand and listens, plates of toast in front of them.",
+   "An empty kitchen at night with one pendant lamp left on over two plates of toast crumbs and two mugs."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "wrapping-alone-midnight",
+  "format": "reel",
+  "topic": "Wrapping all the Christmas presents alone at midnight \u2013 and finding one for her",
+  "stage": "preschool (5)",
+  "category": "holiday-mental-load",
+  "sources": [
+   "https://bath.ac.uk/announcements/mothers-bear-the-brunt-of-the-mental-load-managing-7-in-10-household-tasks",
+   "https://neurosciencenews.com/moms-mental-load-28244/",
+   "https://theeverymom.com/mental-load-of-the-holidays-on-moms/"
+  ],
+  "experiment": {
+   "id": "opening",
+   "arm": "A"
+  },
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 5,
+   "accuracy": 4,
+   "applied": "84 px hook 'Wrapping presents alone at midnight' at 0.0 s; opening A (time + object) with a stake (one roll of tape) paid off at the end; new drawing at 5.6 s; loop 'Sixteen presents' -> 'Seventeen presents'; ending forwardable to whoever wraps at your house (cover question). Accuracy 4: the 71% figure is general mental load, not holiday-specific \u2013 worded that way.",
+   "total": 29
+  },
+  "video_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/wrapping-alone-midnight.mp4",
+  "cover_url": "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/wrapping-alone-midnight-cover.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "how-are-you-really",
+  "format": "carousel",
+  "topic": "Postpartum: everyone asks about the baby, nobody asks about the new mom",
+  "stage": "newborn (3 weeks)",
+  "category": "postpartum-invisible-mom",
+  "sources": [
+   "https://mother.ly/baby/three-words-new-moms-should-hear/",
+   "https://www.baby-chick.com/new-mothers-everywhere-please-ask-us-how-were-doing/",
+   "https://www.rwjbh.org/blog/2025/january/simple-question-tweaks-to-support-new-moms-in-th/"
+  ],
+  "experiment": null,
+  "review": {
+   "specificity": 5,
+   "recognition": 5,
+   "turn": 5,
+   "restraint": 5,
+   "visual": 5,
+   "accuracy": 4,
+   "applied": "Slide 1 = 10 words with 'Postpartum'; slide 2 second hook ('fine' eleven times); ending written for a send ('Send this to the friend who asked about you'); no hand contact between adults; newborn always held. Accuracy 4: planned baby-blues note dropped because NHS/ACOG pages couldn't be opened today.",
+   "total": 29
+  },
+  "image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-06.jpg"
+  ],
+  "tt_image_urls": [
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-tt-01.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-tt-02.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-tt-03.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-tt-04.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-tt-05.jpg",
+   "https://jacobomre.github.io/goodtoooknow/momsame/media/2026-12-12/how-are-you-really-tt-06.jpg"
+  ],
+  "alt": [
+   "Postpartum: grandparents on the sofa admire a newborn while the new mom, in a terracotta robe, stands apart holding a mug, unnoticed.",
+   "Close-up of the new mom's tired, polite smile, hair slipping from her clip, holding a mug of tea gone cold.",
+   "Text slide: What she didn't say: I haven't showered since Tuesday.",
+   "At the front door, the new mom holds her newborn against her shoulder while her friend Tasha holds a pot of soup and smiles at her.",
+   "At the kitchen table the new mom eats soup with the baby asleep in her arm while Tasha listens across from her.",
+   "Tasha sits on the sofa holding the sleeping newborn; behind her, steam drifts from a half-open bathroom door with a terracotta robe on the hook."
+  ]
  }
 ]
